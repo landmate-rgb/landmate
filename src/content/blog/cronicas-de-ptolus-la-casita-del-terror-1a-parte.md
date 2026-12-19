@@ -7,6 +7,8 @@ tags: ["Crónicas","D&D","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/03/logo_ptolus.webp)
+
 # Servicios públicos 2ª parte
 
 > Adaptación libre de una aventura publicada en la revista _Dungeon Magazine_ y jugada en Enero de 2007

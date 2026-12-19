@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Continuamos con la entrada anterior, con dos interacciones mecánicas que el sistema de 3d10 provocan en la **Iniciativa** y el **Fuego de Supresión**. También introduzco una nueva ventaja asociada a este sistema, y mencionada en la entrada anterior.
 
 * * *

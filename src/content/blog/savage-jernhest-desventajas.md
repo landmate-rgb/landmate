@@ -7,6 +7,8 @@ tags: ["Jernhest","Rol","Savage Worlds"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/12/logo-sw-jernhest.webp)
+
 Seguimos con la creación de personajes. En esta entrada abordaré las Desventajas de Korn, cuales están disponibles, y toda una serie de nuevas desventajas para los personajes de Savage Jernhest.
 
 ## Desventajas del manual básico

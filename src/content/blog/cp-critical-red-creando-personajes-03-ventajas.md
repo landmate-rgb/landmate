@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 ## Ventajas
 
 Las ventajas son objetos, privilegios o contactos útiles a los que tiene acceso un personaje de Cyberpunk en una campaña. Los beneficios pueden ser licencias especiales o símbolos de autoridad, amigos, favores o beneficios adicionales que acumulados durante el desarrollo de una profesión.

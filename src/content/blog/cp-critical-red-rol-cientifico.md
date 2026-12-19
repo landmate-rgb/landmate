@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/08/odyssey_of_the_dragonlords-e1796679171262.webp)
+
 Has estudiado las ciencias con tanta pasión que, si no tienes una titulación universitaria, deberías. Las razones de por qué son muy variadas.
 
 Hay quien sigue esta ruta para escapar del barrio y entrar en el mundo corporativo. Para otros, es la necesidad de comprender la naturaleza del universo o de construir un mañana mejor. Sea como sea, sabes cosas y, como dice el viejo refrán, el conocimiento es poder.

@@ -7,6 +7,8 @@ tags: ["Campañas","Crónicas","D&D","Eberron","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/08/logo_eberron.webp)
+
 _Es martes, y toca recuperar publicaciones y material antiguo. En esta ocasión toca recuperar un blog de 2007 dedicado a una campaña de D&D 3.5 en el mundo de Eberron (uno de mis favoritos) usando de base [Eyes of the Lich Queen](https://en.wikipedia.org/wiki/Eyes_of_the_Lich_Queen)._
 
 ### Introducción

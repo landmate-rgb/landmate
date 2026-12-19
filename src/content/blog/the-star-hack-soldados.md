@@ -7,6 +7,8 @@ tags: ["Rol","Star Wars","The Black Hack"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/02/9ntcr33.webp)
+
 Un soldado es toda persona que lucha, por lo general en un ejército o la marina, en defensa de una organización, gobierno o ideal. Los soldados están bien entrenados y organizados para luchar. No obstante, hay soldados que no sirven a ninguna nación, trabajando por encargo para otro grupo u organización. Los mercenarios han sido contratados por varias facciones, incluyendo la Alianza para Restaurar la República y el Imperio Galáctico. Debido a su increíble fuerza brutal y poca inteligencia, los gamorreanos a menudo se contrataban como mercenarios.
 
 ## Soldado

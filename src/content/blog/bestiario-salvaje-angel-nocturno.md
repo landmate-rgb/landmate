@@ -7,6 +7,8 @@ tags: ["Bestiario","Jernhest","Rol","Savage Worlds"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/07/angel-nocturno-fondo.webp)
+
 Los ángeles nocturnos son criaturas extrañas e inquietantes que se abalanzan planeando sin emitir ruido alguno sobre sus sorprendidas víctimas. Nadie conoce muy bien su origen o su comportamiento, si bien es cierto que produce pavor verlos, sólo aparecen de noche o en lugares oscuros donde nunca da el sol. Se asemejan a grandes murciélagos humanoides sin rostro y sin pelo con una piel negra y grasienta. Tienen dos patas prensiles acabadas en afiladas garras con las que atrapan a sus víctimas y una cola larga que hacen restallar como un cruel látigo.
 
 Normalmente no usan las garras para dañar a sus víctimas sino que las sujetan férreamente para llevárselas volando. Si su víctima fuera un incordio podría dejar que cayera al vacío.

@@ -7,6 +7,8 @@ tags: ["5e","Campañas","D&D","OotDL","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/08/odyssey_of_the_dragonlords-e1796679171262.webp)
+
 Proseguimos con la helenización de las clases para _Odissey of the Dragon Lords_. Siguiendo el orden del nombre pseudo-griego, vamos con una clase que nace de una cosmología muy moderna y muy fantástica, donde existen entidades extraplanares que reparten poder mediante contratos, el brujo.
 
 * * *

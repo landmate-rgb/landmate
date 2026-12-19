@@ -7,6 +7,8 @@ tags: ["Bestiario","Jernhest","Rol","Savage Worlds"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/08/arpia-fondo.webp)
+
 Las arpías son inteligentes criaturas capaces de atraer a los incautos con dulces melodías para después desgarrarlos con sus poderosas garras. Sus extremidades se asemejan a las de un murciélago con dos enormes alas en lugar de brazos. Su torso y cabeza suelen representar a los de una bella mujer de aspecto siniestro. Toda criatura que escuche el canto de una arpía puede caer presa de un encantamiento. Si se cae bajo sus efectos, tal criatura queda completamente inmovilizada, por lo que se convierte en un blanco fácil en combate.
 
 ### En Korn

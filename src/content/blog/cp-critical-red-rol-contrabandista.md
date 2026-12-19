@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Con el advenimiento del dominio corporativo, la quiebra de la autoridad federal, el resurgimiento de los derechos de los estados, la aparición de los estados libres y las zonas del libre mercado, los contrabandistas son fantasmas para el sistema. No son simples traficantes: son arquitectos del caos, navegantes de la red y maestros del sigilo. En un mundo donde cada byte está vigilado y cada calle tiene ojos, ellos se deslizan por las grietas del control como humo entre los dedos.
 
 ![](/landmate/uploads/2025/08/apb-driver-tom-stockwell.webp)

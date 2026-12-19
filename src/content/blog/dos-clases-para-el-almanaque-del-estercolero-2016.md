@@ -7,6 +7,8 @@ tags: ["CDM"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/05/clasicos-del-mazmorreo-logo.webp)
+
 Aunque con una semana de retraso, seguimos con los artículos para el volumen de 2016 de El Almanaque del Estercolero. En esta ocasión tenemos otras dos clases de personaje.
 
 Por un lado tenemos al bárbaro, un tipo de personaje que es habitual en varias ediciones de D&D y en los OSR. En esta ocasión, siendo una versión del guerrero del manual básico de Clásicos del Mazmorreo.

@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Hay mucho territorio por ahí. Los gobiernos tienen que fingir al menos que les importa un bledo que los Reclamadores intenten construir nuevas vidas en los asentamientos fuera de las ciudades. Por eso, te montas en tu moto, y patrullas, para hacer lo que puedes.
 
 Los Ranger más conocidos son la Highway Patrol de los NUSA. A pesar de ser una sombra de su predecesor, los New United States of America (NUSA) aún tienen un vasto territorio que controlar. No obstante, hay diferencias en cuanto al nivel de seguridad que ofrece. Los estados del oeste son básicamente ignorados excepto por dos razones; sirven de lugar de entrenamiento para el ejército, y el control del contrabando.

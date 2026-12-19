@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 En el siglo XXI, a Europa le gusta pensar en sí misma como civilizada. Alemania y sus diversos aliados son lugares eguros, con la estabilidad económica para disfrutar de estilos llamativos y una arquitectura limpia en comparación con el caos de los Nuevos Estados Unidos. Disfrutan manteniendo sus asuntos sucios fuera de la vista; mantienen su cromo discreto e imperceptible, exportan su contaminación a Europa del Este y esperan que sus Solos sean discretos.
 
 ![](/landmate/uploads/2025/12/laoise.webp)

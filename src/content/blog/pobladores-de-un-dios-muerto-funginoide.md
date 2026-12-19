@@ -7,6 +7,8 @@ tags: ["CDM","OSR","Pobladores de un Dios Muerto"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/05/clasicos-del-mazmorreo-logo.webp)
+
 Un funginoide es un insectoide parecido a una seta. Dentro de esta especie hay una increíble diversidad de formas, tamaños, texturas y colores. Todos los funginoides tienen dos brazos, dos o más patas y una cabeza grande.
 
 Al descender de una especie que no era originalmente un insecto, están desconectados del mundo que les rodea. Esto se refleja en la opinión que otras especies tienen de los funginoides, a los que consideran extraños. Muchos dicen de ellos: «Nunca se sabe lo que les pasa por la cabeza».

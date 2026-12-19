@@ -7,6 +7,8 @@ tags: ["Athas","CDM","Dark Sun","Sol Oscuro"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/05/clasicos-del-mazmorreo-logo.webp)
+
 Pues vamos con la segunda entrada dedicada a llevar Sol Oscuro a Clásicos del Mazmorreo. No es algo que tuviera pensado, pero Dark Sun me tira mucho. 
 
 Athas, el mundo de **Dark Sun**, es un lugar árido y despiadado lleno de criaturas extraordinarias. Este escenario de TSR presenta un ecosistema único donde abundan especies adaptadas a las duras condiciones del desierto y la magia corrupta. Entre las razas jugadoras destacan los humanos, elfos veloces que cruzan las dunas, enanos resilientes que buscan objetivos inquebrantables, y los thri-kreen, insectoides ágiles con costumbres tribales. También están los muls, híbridos humano-enano con fuerza excepcional, y los halflings, supervivientes ancestrales de habilidades únicas

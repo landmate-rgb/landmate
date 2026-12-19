@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/08/odyssey_of_the_dragonlords-e1796679171262.webp)
+
 Todo en la vida está en un lugar, y lo más fácil es ir a por el en coche. A veces llegas allí en una furgoneta, un helicóptero, o una zodiac, pero tu regla es que llegarás a tu destino.  Bienvenido al mundo lleno de adrenalina de las autopistas urbanas y las calles iluminadas con neón, donde el rugido de los motores y el chirrido de los neumáticos son la sinfonía de la ciudad.  
   
 Los conductores son los temerarios del asfalto, sus habilidades optimizadas para navegar por las caóticas calles de la ciudad con precisión y delicadeza. Ya sea que estén entregando carga valiosa al amparo de la oscuridad, participando en persecuciones a alta velocidad con las fuerzas del orden o brindando servicios de escape para clientes, los conductores son los reyes indiscutibles de la carretera.

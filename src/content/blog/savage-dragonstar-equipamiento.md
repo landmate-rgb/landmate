@@ -7,6 +7,8 @@ tags: ["Dragonstar","Rol","Savage Worlds"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/11/savage-dragonstart-logo.webp)
+
 > Este apartado es esencialmente la Guía de Género de Ciencia Ficción, por lo que se convierte en imprescindible. El motivo de esto es que tras comparar las secciones de equipo de la GG de Ciencia Ficción y de la _Starfarer's Handbook_, he visto que con la primera se cubre de sobra con el equipo necesario y publicado en Dragonstar
 
 ![1888-bd3rt4](/landmate/uploads/2017/12/1888-bd3rt4-e1512661524834.webp)Al igual que en otras ambientaciones de Ciencia Ficción, la tecnología ayuda a definir Dragonstar. Pero es también una ambientación de fantasía, con sus dragones, magos, magia y monstruos, y es la integración de estos dos mundos lo que hace tan especial a este universo. Ya sea en un distrito comercial de un mundo trono imperial o en puesto de comercio de mala muerte en algún planeta sin nombre en la frontera, los ciudadanos imperiales tienen a sus disposición una vertiginosa variedad de bienes y servicios. Ropa, equipo de supervivencia, computadoras, y electrónicos personales están disponibles en los extensos complejos de tiendas de las principales ciudades, mientras armas, equipo médico y equipo de seguridad estás disponibles a través de innumerables proveedores especializados. Los personajes de Dragonstar comienzan con 1.000 Cr. para adquirir equipo, que puede seleccionarse tanto del manual básico cómo de la Guía de Género de Ciencia Ficción.

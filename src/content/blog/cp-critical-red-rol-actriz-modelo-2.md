@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Estás ahí fuera con una armadura táctica, protegiendo a los ciudadanos de la peor locura que el siglo XXI puede vomitar. Alborotadores, terroristas, drones, mercenarios, ciberpsicópatas: las reglas siguen cambiando y los ciperspiscópatas se vuelven más duros y locos. Lo único en lo que puedes confiar es en tus compañeros de escuadrón. Cuida de ellos y ellos harán lo mismo por ti.
 
 ![](/landmate/uploads/2025/02/tactical-assault-commando.webp)

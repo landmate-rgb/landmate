@@ -7,6 +7,8 @@ tags: ["CDM","OSR","Pobladores de un Dios Muerto"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/05/clasicos-del-mazmorreo-logo.webp)
+
 Un polillar es un insectoide parecido a una polilla. Su aspecto y color pueden ser muy diversos. Por lo general, son una especie pacífica e introvertida a la que le gusta aprender. Esta combinación hace de ellos la especie perfecta para el estudio del conocimiento oculto y la magia.
 
 ![](/landmate/uploads/2025/10/polillar_watercolor.webp)

@@ -7,6 +7,8 @@ tags: ["Rol","Star Wars","The Black Hack"]
 comments: []
 ---
 
+![](/landmate/uploads/2016/12/sw_scoundrels.webp)
+
 Bribones es un termino que se emplea de manera genérica para los individuos que viven fuera de la ley, siguiendo su propio conjunto de reglas. Suelen emplear la bravuconería, el engaño o la astucia para conseguir lo que desean, y muchos no dudarían en mentir, robar o engañar si la situación lo exige. Durante la Gran Guerra Galáctica y la Guerra Fría se aplicó el termino en especial a los contrabandistas que lucharon por la República Galáctica.
 
 ## Bribones

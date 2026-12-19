@@ -7,6 +7,8 @@ tags: ["d6","Star Wars"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/08/tie_striker_in-atmosphere.webp)
+
 El caza de superioridad aérea experimental TIE/sk x1, también denominado caza atmosférico TIE/sk o simplemente TIE striker, es una variante más de la prolífica línea de cazas TIE del Imperio Galáctico. En esta ocasión nos encontramos con un caza especializado, diseñado para operaciones atmosféricas, y es una de las pocas variantes de TIE que es empleado tanto por el Ejército Imperial cómo por la Armada Imperial.
 
 El TIE striker presenta unas alas planas en flecha, diseñadas para alta velocidad y combate atmosférico. Gracias a este diseño, es más veloz que el TIE/ln, siendo capaz de aumentar su velocidad plegando sus alas para pasar de modo vuelo a modo combate. su armamento es bastante pesado, con cuatro láseres dobles, dos cañones laser pesados y un lanzador de bombas de protones. Este es especialmente efectivo contra vehículos, al hacer una gran cantidad de daño en un área extensa.

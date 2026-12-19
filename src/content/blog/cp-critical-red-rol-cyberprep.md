@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 El fenómeno de los ciberpreps es complejo ¿Contra qué se rebelan? Hay un mundo seguro y protegido en el siglo XXI, aunque está al alcance de pocos. Basta con pensar en las cosas que harían los yuppies de hoy si pudieran aumentar sus cuerpos y conectar sus mentes a la red. Diversión cara y decadente.
 
 Un ciberprep tiene mucho dinero para gastar en sí mismo, y no tiene idea de cómo es el mundo real.  Incluso puede ser inteligente y talentoso, pero, por definición, no tiene la dureza de la calle o la crueldad corporativa necesarios para medrar en este mundo. No es probable que los ciberpres tengan problemas físicos significativos; Mamá y papá los arreglaron hace años. En cambio, muchos viven engañados y son bastante ilusos. Cuando se encuentra con el mundo descarnado de las calles, o la frialdad de la sala de juntas, es probable que lo trate como un juego, en el que todos recuperan sus piezas al final de la noche.

@@ -7,6 +7,8 @@ tags: ["Rol","Star Wars","Star Wars d6"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/06/imperial_light_cruiser.webp)
+
 La clase de cruceros de mando Arquitens, también llamados en ocasiones cruceros Imperiales ligeros desciende de la clase Arquitens, cruceros ligeros empleados por la Armada Imperial para tareas de comunicación. En general mantiene el diseño básico de su predecesor, aunque introdujo cambios en el puente y equipamiento.
 
 Está equipado con cuatro torretas láser cuádruples, misiles de impacto, y un proyector de rayo tractor. Dispone de un pequeño hangar en el que puede transportar una nave de desembarco clase Sentinel, dos cazas espaciales de superioridad TIE/ln, dos bombarderos TIE/sa, tres interceptores TIE/IN, o dos TIE/D Defenders.

@@ -7,6 +7,8 @@ tags: ["Jernhest","Rol","Savage Worlds"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/12/logo-sw-jernhest.webp)
+
 Seguimos con la lista de ventajas. En esta ocasión veremos dos grupos, las Extraordinarias y las legendarias
 
 ## Extraordinarias

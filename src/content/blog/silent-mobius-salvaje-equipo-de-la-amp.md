@@ -7,6 +7,8 @@ tags: ["Rol","Savage Worlds","Silent Möbius"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/06/logo_mobius_salvaje.webp)
+
 En principio el equipo de esta entrada está restringido a la AMP, principalmente por motivos legales, ya que además de su naturaleza de equipamiento policial, la AMP ha participado en su desarrollo por lo que tiene derechos comerciales reservados. No obstante, las corporaciones pueden haber tenido acceso a esta misma tecnología, en cuyo caso, cabe la posibilidad de que lo usen fuerzas paramilitares o que acaben en el mercado negro.
 
 ## Armas

@@ -7,6 +7,8 @@ tags: ["Dragonstar","Rol","Savage Worlds"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/11/savage-dragonstart-logo.webp)
+
 El mundo de Dragonstar es muy amplio y diverso, pero puede representarse con facilidad usando sólo el manual básico (aunque el _Science Fiction Companion_, que está en producción es muy útil). Por tanto, con sólo un par de añadidos menores, podemos crear personajes para Savage Dragonstar sin muchos cambios.
 
 ### Arcatecnología (Astucia)

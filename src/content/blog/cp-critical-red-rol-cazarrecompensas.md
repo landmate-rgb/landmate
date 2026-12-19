@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 En el siglo XXI la policía no da abasto con la delincuencia, escapando muchos de su alcance. Los cazarrecompensas actúan allá donde las fuerzas del orden tradicionales no pueden llegar. Las recompensas que se ofrecen por delincuentes de alto rango son desorbitadas. Los cazadores van adonde otros no están dispuestos a llegar para traer de vuelta a sus presas o, aunque sea, un pedazo de ellas.
 
 Estos profesionales, versados en el rastreo, la batalla y las tácticas de guerrilla, dan pie a incontables leyendas novelescas y trepidantes programas de la red.

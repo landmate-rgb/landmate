@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Siempre has sido adicto a la velocidad y a la libertad que te proporciona el vuelo. Jugabas a cada videojuego de combates aéreos que veías en el ordenador de tus amigos y luego ibas al salón de videojuegos a reventar la puntuación de cada simulador de vuelo que encontrabas.
 
 Servir al Gobierno (o a una corporación) te permitió volar de verdad: probar AVs, helis e incluso cazas de última generación. Estás en el cielo como un pez en el agua. Te llaman As del aire, piloto de combate y también muchas cosas peores. Por supuesto, tenías que volar según las normas de tu servicio que atan tus alas más de lo que te gustaría, así que acabaste siendo independiente.

@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Esta es una entrada breve, ya que es para corrgir una pequeña omisión.
 
 Desde hace meses estoy publicando mi propia versión de la creación de personajes para Cyberpunk Red, a través de, como siempre, una serie de entradas.

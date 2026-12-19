@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Hace años, las corporaciones expulsaron a tu familia de la granja. Sus empleados llegaron, os quitaron la tierra y pusieron polis de alquiler por todas partes. Pero eso era antes de la guerra. Erais unos sin techo solitarios, hasta que creasteis una tribu de nómadas de casi doscientos miembros. Por aquel entonces, tu tribu estaba apiñada en una enorme y destartalada flota de coches, furgonetas, autobuses y otros vehículos que vagaban por las carreteras en busca de suministros, trabajos ocasionales y piezas de recambio en un mundo roto.
 
 [![](/landmate/uploads/2026/08/nomada_89be1-1.webp)](/landmate/uploads/2026/08/nomada_89be1-1.webp)

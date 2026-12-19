@@ -7,6 +7,8 @@ tags: ["Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 ### Que es Cyberpunk Critical Red
 
 _Un mod de reglas de Cyberpunk Red, la última edición del juego de R. Talsorian, y que modifica la creación de personajes y la resolución de acciones._

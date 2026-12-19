@@ -7,6 +7,8 @@ tags: ["CDM","OSR","Pobladores de un Dios Muerto"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/05/clasicos-del-mazmorreo-logo.webp)
+
 Los aránicos son insectoides parecidos a las arañas; rápidos y silenciosos a pesar de su gran abdomen. Con sus ocho ojos y ocho patas, se cuentan entre las especies más ágiles. Lo ven todo y pueden moverse con asombroso sigilo. También pueden trepar por las paredes y tejer telarañas o hilos para ir casi adonde quieran. 
 
 Los aránicos suelen destacar en las profesiones cualificadas, a menudo como artesanos, médicos o músicos. También tienen fama de ser excelentes ladrones, asesinos y cazadores. A diferencia de otras especies de la Tierra del Dios Muerto, son solitarios por naturaleza. Les resulta tan difícil relacionarse con los miembros de su propia especie como con los de otras.   

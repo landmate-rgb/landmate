@@ -7,6 +7,8 @@ tags: ["Cyberpunk 2077","Mecha","Rol","Savage Worlds"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/05/savageworlds-banner.webp)
+
 > Hoy toca mechas, que hace mucho que no publico uno en el blog. Y dado que llevamos unas cuantas entradas dedicada a _Cyberpunk RED_, ¿que tal si adaptamos un mecha de _Cyberpunk 2077_? Aunque cómo Cyberpunk Red aún no tiene un reglamento de vehículos, y adaptar _Maximum Metal_ de CP 2020 va a ser complicado, me he decidido por usar otro sistema.
 > 
 > Mi primera opción es siempre _Silhouette_, ya sea para _Heavy Gear_ o para _Silcore_. Pero como hace tiempo que no publico nada para _Savage Worlds_, y siendo sinceros, _Silhouette_ nunca ha sido especialmente popular, le toca en esta ocasión al juego de _Pinnacle_ (aunque seguramente le dedique una segunda entrada para _Silcore_ en fechas posteriores)

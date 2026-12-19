@@ -7,6 +7,8 @@ tags: ["5e","Campañas","D&D","OotDL","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/08/odyssey_of_the_dragonlords-e1796679171262.webp)
+
 _"Vi a uno de esos colosos de los bosques plantar cara a un cíclope. Con un rugido, derribó a la bestia y la sometió con una sola mano, mientras alzaba su gigantesco martillo con la otra. En sus ojos no había locura, sino la certeza de que ningún dios podría moverlo de su sitio."_ — **De las _Crónicas de Thylea_**
 
 Algunas personas nacen con una fuerza aparentemente imposible, exhibiendo músculos impresionantes incluso antes de aprender a hablar o caminar. Tales hombres y mujeres aprenden rápidamente que todo lo bueno de este mundo se puede obtener mediante el ejercicio de un poder abrumador. Algunos los consideran una bendición de los antiguos titanes, mientras que otros los temen o los desprecian.

@@ -7,6 +7,8 @@ tags: ["Rol","The Black Hack"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/06/640px-environments-04-shaman-hut-inside-b.webp)
+
 Siguen apareciendo cositas interesantes para _The Black Hack._ En esta ocasión traigo la traducción de una nueva clase, el Chamán, publicada originalmente en inglés en el blog _[The Lizard Man Diaries](http://lizardmandiaries.blogspot.com.es/2017/06/shaman-character-class-black-hack.html)_ Imagen de cabecera de Wikimedia Commons, By David Revoy / Blender Foundation (Own work) \[CC BY 3.0 (http://creativecommons.org/licenses/by/3.0)\], via Wikimedia Commons
 
 ## El Chamán

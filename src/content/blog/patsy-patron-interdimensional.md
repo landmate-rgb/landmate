@@ -7,6 +7,8 @@ tags: ["CDM"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/05/clasicos-del-mazmorreo-logo.webp)
+
 ## Almanaque del Estercolero 2016
 
 Si que ha costado traducir este artículo, si... Entre trabajo y otras complicaciones nos hemos ido a un mes largo (vale, puede que también haya influido por el medio una Switch). Pero superados los obstáculos, seguimos con el Almanaque de 2016 de CDM. Al igual que con las entradas anteriores, es una versión beta sin maquetación ni ilustraciones.

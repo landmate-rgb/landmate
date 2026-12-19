@@ -7,6 +7,8 @@ tags: ["Bestiario","The Witcher"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/10/witcher_logo.webp)
+
 Dado que estamos en Samain, vamos a publicar una entrada de horror, terror y pavor. Volvemos a The Witcher, aunque con el juego de rol oficial, con una criatura típica de las historias de miedo, el zombi.
 
 Pero es un poco complicado en el caso de The Witcher, ya que en su universo no existen los zombis tradicionales, ya que se inspira en el folklore eslavo. No obstante, se dan dos circunstancias curiosas, para el primer juego se diseñaron para incluiros (aunque se descartaron). Y segundo, en una de las novelas, _Estación de Tormentas_, si hay una referencia a los zombis, por lo que tampoco es tan descabellado introducirlos en el juego.

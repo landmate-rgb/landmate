@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 ## Habilidades
 
 Las habilidades de Critical Red son las mismas que Cyberpunk RED, aunque con la desaparición de los Capacidades especiales de los roles, es necesario adaptar varias de ellas como habilidades

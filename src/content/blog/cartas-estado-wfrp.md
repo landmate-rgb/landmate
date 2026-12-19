@@ -7,6 +7,8 @@ tags: ["ayudas","cartas","Rol","Warhammer","WFRP"]
 comments: []
 ---
 
+![](/landmate/uploads/2022/07/wfrp-593841.webp)
+
 Warhammer Fantasy RP siempre me ha cautivado, aunque encontrase su reglamento un poco extraño y poco optimizado (_streamlined_ que dirían en la lengua de Albión). Posteriormente vino su segunda edición, que para mí representaba una sustancial mejora con respecto a su predecesora (en lo que respecta a reglas, lo del mundo, bueno, ya hablaré en otra ocasión de ello).
 
 Me voy a saltar tercer edición, porque no viene al cuento, y llegamos a la cuarta, edición actual, y que para mi sorpresa, la encuentro en general más ágil que su segunda edición.

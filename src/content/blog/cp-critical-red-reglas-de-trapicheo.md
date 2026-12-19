@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","reglas","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 > Para cambiar un poco de paso y de tanto rol de personaje, en esta entrada vamos a adelantar un poco la sección de reglas.
 
 ```

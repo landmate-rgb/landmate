@@ -7,6 +7,8 @@ tags: ["Bestiario","Jernhest","Rol","Savage Worlds"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/08/automatas.webp)
+
 Los autómatas son constructos creados por la magia y la arcanotecnología. Suelen tener aspecto humanoide y están hechos de metal, cables, engranajes y quizás baterías de maná u otros componentes. Son creados para una tarea en particular y hay autómatas de trabajo, para la servidumbre (los SAM) o como defensa (guardias autómatas que pueden llevar armas acopladas).
 
 Dependiendo de la dificultad de la tarea para la que han sido fabricados, los autómatas pueden recibir órdenes más o menos complejas y pueden actuar por su cuenta, ser comandados por una persona o recibir órdenes de cualquiera. Su coste de fabricación es extremadamente alto y comprar un autómata no está al alcance de todo el mundo (de 300-500 O).

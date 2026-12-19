@@ -7,6 +7,8 @@ tags: ["D&D","Eberron","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/08/logo_eberron.webp)
+
 Personalmente nunca he sido muy fan de las clases arcanas, y no suelo jugarlas. No obstante, el sorcerer de 3.5 es una clase que si la he jugado en más de una ocasión. Dado que la idea del grupo de jugadores era ser una compañía mercenaria, cuando de ellos me preguntó sobre que me parecía la posibilidad de llevar a uno, me pareció una opción muy acertada.
 
 ## Niowen

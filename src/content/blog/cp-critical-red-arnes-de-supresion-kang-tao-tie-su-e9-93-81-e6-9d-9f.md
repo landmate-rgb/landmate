@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Para la entrada de hoy de Critical Red, volvemos al universo animado de _Cyberpunk: Edgerunners 2_. En esta ocasión es una adaptación al sistema Cyberpunk RED de una pieza de equipo de retención de prisioneros.
 
 Al igual que el resto de las adaptaciones del blog, este material es contenido _fan made_ no oficial y se encuentra actualmente en **fase de pruebas**, por lo que las estadísticas y mecánicas pueden ser revisadas a medida que haga más pruebas. Si lo llevas a tu partida y ves que rompe el juego (o se queda corta frente al ciberware de tus PJ), déjamelo en los comentarios para ir puliendo el sistema en futuras entradas.  

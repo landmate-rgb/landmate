@@ -7,6 +7,8 @@ tags: ["5e","Campañas","D&D","OotDL","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/08/odyssey_of_the_dragonlords-e1796679171262.webp)
+
 Las ninfas son espíritus feericos, manifestaciones vivas de la belleza de las fuerzas elementales de la creación. Hay varios tipos de ninfas — Driades en los bosques, Nayades en los ríos, Oréades en las montañas y Nereidas en el mar. Han caminado la tierra por milenios, desde el momento en que la Diosa Madre las despertó a partir de los árboles, las aguas, las rocas y la brisa.
 
 Las ninfas se sienten en casa cuando están en la naturaleza, pero se sabe que algunas se han disfrazado para vivir entre mortales, presas de una curiosidad imperiosa acerca del mundo civilizado.

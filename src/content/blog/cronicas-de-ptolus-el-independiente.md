@@ -7,6 +7,8 @@ tags: ["Crónicas","D&D","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/03/logo_ptolus.webp)
+
 > Más entradas recuperadas. En esta ocasión le toca una pequeña introducción al Independiente, un pequeño periódico que usé para liberar posibles ganchos de partida, y que además, registraría y haría públicas las hazañas de nuestros héroes.
 
 “El Independiente” es uno de los "folletos de noticias" (Broadsheet) más conocidos (que no reputados) de Ptolus.

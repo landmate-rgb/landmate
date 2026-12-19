@@ -7,6 +7,8 @@ tags: ["5e","Campañas","D&D","OotDL","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/08/odyssey_of_the_dragonlords-e1796679171262.webp)
+
 Llevamos mucho tiempo con Cyberpunk, y aunque seguirá en el blog, vamos a retomar mi helenización de la campaña _Odissey of the Dragon Lords_. Tras las especies y linajes , vamos a comenzar con las clases.  
   
 Los barbaros, como clase, no me terminan de encajar y en especial en una campaña inspirada en Grecia (aunque sea de fantasía). Para los griegos antiguos, un bárbaro (bárbaros) era simplemente cualquiera que no hablara griego (el término es una onomatopeya que imita el sonido "bar-bar" de los idiomas extranjeros. Es por tanto, una condición social (abordaremos esto en la sección de reglas). Por ello, he adaptado las mecánicas a un nuevo trasfondo, que considero más adecuado

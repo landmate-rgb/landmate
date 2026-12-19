@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 No puedes estar quieto. Si hay algún cacharro cerca de ti más de cinco minutos lo desmontas y creas algo nuevo. Siempre llevas al menos dos destornilladores y una llave inglesa en los bolsillos. ¿La computadora se estropea? No hay problema ¿No funciona el quemador de hidrógenos de tu Metrocar? No hay problema ¿Quieres que el video funcione con tus conectores interface? No hay problema.
 
 [![](https://landmate.wordpress.com/wp-content/landmate/uploads/2026/11/tech_role_infobox_cpred.webp?w=582)](https://landmate.wordpress.com/wp-content/landmate/uploads/2026/11/tech_role_infobox_cpred.webp)

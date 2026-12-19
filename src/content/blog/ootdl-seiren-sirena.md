@@ -7,6 +7,8 @@ tags: ["5e","Campañas","D&D","OotDL","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/08/odyssey_of_the_dragonlords-e1796679171262.webp)
+
 Las sirenas son una raza de humanoides alados que suelen rondar los precipicios y acantilados que dan al mar. Son famosas por sus bellas voces, que utilizan para cantar inquietantes lamentaciones, con las que cautivan a sus oyentes y los arrastran hasta eras pasadas. Rara vez se las encuentra tierra adentro, prefiriendo la tranquilidad de las costas, el rugido del mar y el arrullo de las olas, que tienen un efecto estabilizador sobre sus volubles emociones.
 
 ![](/landmate/uploads/2025/08/sirena.webp)

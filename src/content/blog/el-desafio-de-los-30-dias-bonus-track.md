@@ -7,6 +7,8 @@ tags: ["30 días","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/12/desafio_30_dias_banner.webp)
+
 Último día del año 2017, en el que he mantenido el ritmo de seguir escribiendo a pesar de numerosos problemas, y al que he acabado sumando la locura de participar en el Desafío de los 30 días. De hecho, esta última entrada iba a ser una reflexión sobre la experiencia de participar en el, aunque no fue un desafío muy complejo, al programarlas en dos o tres días. Así que en cambio voy a recopilar mis respuestas a tres listas sobre juegos de rol que he visto en G+
 
 ### 2017 rolero

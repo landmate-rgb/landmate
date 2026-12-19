@@ -7,6 +7,8 @@ tags: ["Rol","Variante"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/06/armas_137.webp)
+
 _Siguiendo con la versión gótica de la Sombra del Rey Demonio, en esta ocasión le tocan a las armas de fuego. Cómo con las anteriores, este es una obra en curso, sujeta a posibles revisiones._
 
 * * *

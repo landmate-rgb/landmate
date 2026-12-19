@@ -7,6 +7,8 @@ tags: ["Jernhest","Rol","Savage Worlds"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/12/logo-sw-jernhest.webp)
+
 Seguimos con la lista de ventajas. Para esta entrada abordaremos el grupo de las de Trasfondo.
 
 ## De Trasfondo

@@ -7,6 +7,8 @@ tags: ["D&D","Eberron","Rol"]
 comments: [{"author":"Ander Garcia Martinez","date":"2017-10-18 23:55:17","content":"Hola Rafael. Viendo que nos mueve la misma pasión por la fantasía y los juegos, aprovecho la ocasión para informarte de que estoy contactando con aquellos seguidores con los cuales he tenido algún contacto especial, para seguir leyéndonos y compartir la nueva web de “Ander one dream” que estamos a punto de lanzar. Como es fuera de WordPress necesitaría tu email para avisarte del lanzamiento. Va haber un montón de sorpresas nuevas. Gracias de antemano y un fuerte abrazo:)) Espero que nos leamos pronto!!"}]
 ---
 
+![](/landmate/uploads/2017/08/logo_eberron.webp)
+
 Llegamos al último de los integrantes de este curioso grupo mercenario. Al igual que con el resto, su jugador tuvo libertad plena para hacerse el personaje, así que tras hablarlo, y ver que concepto tenía en mente, acabo decidiéndose por una combinación de Rogue y Ranger.
 
 ## Vaelas Vadallia

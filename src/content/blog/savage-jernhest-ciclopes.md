@@ -7,6 +7,8 @@ tags: ["Jernhest","Rol","Savage Worlds"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/12/logo-sw-jernhest.webp)
+
 ![Cyclopskin.JPG](/landmate/uploads/2017/12/cyclopskin.webp)De donde proceden los cíclopes es algo que se ha olvidado, no se sabe si son una de las razas primigenias o surgieron poco antes del Ragnarök. Los cíclopes son altos y robustos, pero no cómo los monstruos gigantescos bestiales. Su principal rasgo es que únicamente poseen un ojo en el centro de su frente. Los cíclopes niegan toda relación con las grandes bestias del mismo nombre pero en realidad, el parentesco es más profundo de lo que quieren admitir. La gran mayoría de los cíclopes viven a los pies de su montaña sagrada, Kilikgronja (la teta de Gronja), en el continente de Pythia aunque se les puede encontrar vagando por otras partes del mundo. La principal razón para encontrar a un cíclope fuera de su nación es su ansia de conocimiento, el conocimiento para poder librarse de su maldición.
 
 ## Cíclopes

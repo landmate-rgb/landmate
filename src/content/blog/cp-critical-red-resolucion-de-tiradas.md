@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 El sistema original de _Interlock_ emplea una tirada de **1d10**, un método rápido y sencillo, pero que introduce un grado de aleatoriedad muy elevado.
 
 En la práctica, un personaje experto puede fracasar por una mala tirada con la misma facilidad que un inexperto puede obtener un resultado excepcional gracias a un golpe de suerte. Aunque esta imprevisibilidad forma parte del estilo del juego, también puede reducir la importancia de las habilidades y hacer que los resultados dependan demasiado del azar.

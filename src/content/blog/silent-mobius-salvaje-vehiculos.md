@@ -7,6 +7,8 @@ tags: ["Rol","Savage Worlds","Silent Möbius"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/06/logo_mobius_salvaje.webp)
+
 En el 2029, los combustibles fósiles han dado paso a la electricidad como fuente de potencia, pero la auténtica revolución es la gravedad. La inducción de la gravedad se basa en el fenómeno descrito en la Teoría de la Relatividad de Einstein: La masa de un objeto se aproxima al infinito a medida que su velocidad se aproxima a la velocidad de la luz. Si se emplea un ciclotrón para acelerar una partícula subatómica a una velocidad cercana la de la luz, el generador de gravedad crea gravitones entre la partícula y la masa que la rodea. Así, usando bobinas de conducción, pueden redirigirse los gravitones para generar elevación. Así nacieron los _spinners_, aerodeslizadores que usan los gravitones para mantener la altitud, y motores de empuje vectorial para propulsarse y maniobrar. No son vehículos asequibles, por lo que solo los organismos oficiales, o las grandes corporaciones tienen acceso a ellos.
 
 > Para las estadísticas de ambos vehículos he empleado como base las publicadas en la Guía de Género de Ciencia Ficción, aunque las he modificado para ajustarme lo más posible a los vehículos del manga.

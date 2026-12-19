@@ -7,6 +7,8 @@ tags: ["Rol","Star Wars","Star Wars d6"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/05/saltador-quad.webp)
+
 Los espaciopuertos orbitales son lugares concurridos, donde cada segundo que se invierte en mover un contenedor se traduce en perdidas en el balance final de una naviera. Los saltadores quad colocan abrazaderas magnéticas bajo los contenedores de carga, tras lo cual emplean sus cuatro enormes propulsores para trasladarlos a donde indique el jefe de carga. La cabina es un enorme ventanal, que otorga al piloto la máxima visibilidad posible para el caótico escenario de un puerto espacial. Los restantes asientos se reservan normalmente para pilotos de reserva, ingenieros o funcionarios del puerto.
 
 Aunque los saltadores quad se venden como remolcadores, su potencia, maniobrabilidad y capacidad para funcionar en los modos de vuelo atmosférico y espacial los hacen atractivos para exploradores y contrabandistas. Para ello es necesario modificaciones especiales para aumentar la capacidad de carga y combustible del quad, pero sus puntos de conexión dorsal pueden emplearse fácilmente para conectar tanques de combustible, soportes de armas y paquetes de sensores estándar.

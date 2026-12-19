@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Los Talentos son capacidades innatas que no pueden ser aprendidas de manera natural, cómo el sentido de la dirección o ver mejor en la oscuridad. La lista de Talentos que figura a continuación es  de carácter general; quedando a discreción del Director cuales están disponibles para su campaña.
 
 Cada uno de estos talentos cuesta 3 puntos de habilidad. Si el talento tiene niveles (indicado por una X), cada nivel adicional cuesta otros  3 puntos de habilidad. Estos talentos sólo se puede adquirir durante la creación de personajes.

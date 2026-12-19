@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Si vives por el rock, aquí es donde encajas. Los Rockeros son poetas de la calle, la conciencia social y la rebeldía del siglo XXI. Con la llegada de los estudios digitales portátiles y las grabaciones de garaje en disco láser, cada Rockero podía hacer llegar su mensaje a la calle, llevarlo a las tiendas de discos y emitirlo hacia los satélites de comunicaciones.
 
 [![](/landmate/uploads/2026/11/rocker_lilayah_adrian-marc.webp)](/landmate/uploads/2026/11/rocker_lilayah_adrian-marc.webp)

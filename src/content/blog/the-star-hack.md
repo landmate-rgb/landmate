@@ -7,6 +7,8 @@ tags: ["Rol","Star Wars","The Black Hack"]
 comments: []
 ---
 
+![](/landmate/uploads/2016/12/slave_i_airlock.webp)
+
 _Seguimos con material para The Black Hack, que con su sistema minimalista permite adaptarlo a múltiples ambientaciones. En este caso abordamos cómo jugar en el universo de Star Wars, gracias a [Wrathofzombie's Blog](https://wrathofzombie.wordpress.com) y que amablemente me ha dado permiso para traducir y adaptar varias clases._ Los asesinos son seres o máquinas entrenadas para matar por contrato o por beneficio político. En la galaxia existen diversas órdenes de asesinos como el Gremio de Asesinos, el Loag, los Envenenadores Malkitas y el GenoHaradan. A los miembros de esta profesión se les llama con varios eufemismos: "solucionadores de problemas" en la Autoridad del Sector Corporativo, "exterminadores" en los Territorios del Borde Exterior y simplemente "asesinos" en los Mundos del Núcleo. Sea cual sea su nombre, los asesinos profesionales solo se preocupan por los créditos. Muchos cazarrecompensas no tienen problemas para matar a sus objetivos, por lo que no es infrecuente que acepten este tipo de encargos.
 
 ## Asesino

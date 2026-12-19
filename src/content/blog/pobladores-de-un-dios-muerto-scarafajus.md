@@ -7,6 +7,8 @@ tags: ["CDM","OSR","Pobladores de un Dios Muerto"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/05/clasicos-del-mazmorreo-logo.webp)
+
 Un scarafajus es un insectoide parecido a un escarabajo. Son criaturas duras y fuertes, de seis patas, con una robusta armadura y potentes mandíbulas.  
   
 Dada su fuerza y resistencia, suelen dedicarse a duros trabajos físicos o a la lucha.

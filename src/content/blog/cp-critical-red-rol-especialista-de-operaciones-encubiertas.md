@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 El Especialista de misiones encubiertas engloba varios tipos de papeles desarrollados por las “Fuerzas Especiales”. Sus misiones varían desde operaciones de comando hasta intrusión/ espionaje pasando por operaciones con rehenes o de guerra psicológica.
 
 Estos especialistas llevan a cabo misiones especiales por todo el mundo. Los gobiernos despliegan a las fuerzas especiales cuando se necesita discreción (algo muy común en la guerra encubierta que libran las diferentes naciones y corporaciones) y cuando las fuerzas de seguridad o mercenarias corrientes simplemente no bastan. Un soldado de las fuerzas especiales recibe el mejor entrenamiento, el mejor equipo y las misiones más importantes y se exige tanto a sí mismo como le exigen los suyos.

@@ -7,6 +7,8 @@ tags: ["Dragonstar","Rol","Savage Worlds"]
 comments: [{"author":"Nirkhuz","date":"2015-09-26 19:26:58","content":"¡Que bichos más duros! Me molan, me molan."}]
 ---
 
+![](/landmate/uploads/2017/11/savage-dragonstart-logo.webp)
+
 La unión de un dragón con otra criatura (generalmente humanos o elfos), los semidragones son relativamente comunes en el Imperio Dragón, y considerados cómo nobles. ![semidragon](/landmate/uploads/2015/09/semidragon.webp)La mayor parte de ellos se dedican a vivir una vida de lujos, disfrutando de los privilegios de su nacimiento. Aunque para muchos son simples bastardos, su posición no es discutida por nadie en público, pues nadie quiere arriesgarse a que le escuchen y sus palabras le lleguen a sus progenitores dracónicos. No obstante, algunos semidragones buscan labrarse su propio destino (especialmente los hijos de Qesemet), por lo que se les puede encontrar en posiciones alejadas de los palacios nobiliarios. Muchos acaban convirtiéndose en funcionarios o mercaderes influyentes (al fin y al cabo, son descendiente de los Señores del Imperio), aunque se conoce al menos un puñado de casos de semidragones que viven al margen de la nobleza, cómo piratas o señores del crimen.
 
 ### Semidragones

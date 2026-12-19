@@ -7,6 +7,8 @@ tags: ["30 días","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/12/desafio_30_dias_banner.webp)
+
 Bueno, vamos con el segundo intento de completar el Desafío de los 30 días que promueven desde el blog [La torre de Ébano](http://torrebano.blogspot.com.es/2017/11/el-desafio-de-los-30-dias-4-edicion.html), recogiendo el testigo de Trasgotauro. Digo segundo porque ya lo intenté en otra ocasión, pero lo abandoné (por desidia...), así que para esta ocasión probaré a programar entradas para evitar que suceda de nuevo. Dicho esto, ¡al turrón!   ![Preguntas\_30\_dias](/landmate/uploads/2017/12/sin-tc3adtul.webp)
 
 ### 1 Librojuegos, ¿te iniciaste con ellos?, ¿cuales tienes?, ¿cuál te gusta más?

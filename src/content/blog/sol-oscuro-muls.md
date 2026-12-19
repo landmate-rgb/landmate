@@ -7,6 +7,8 @@ tags: ["Rol","Savage Worlds","Sol Oscuro"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/08/logo_soloscuro.webp)
+
 ![mul](/landmate/uploads/2017/09/mul.gif)Nacidos de la improbable unión de enanos y humanos, los mules combinan la estatura y naturaleza adaptable de los humanos con la musculatura y resistencia de los enanos. Los mules disfrutan de rasgos que son exclusivamente suyos, como un metabolismo robusto y una capacidad prácticamente inagotable para trabajar. Estos mestizos tienen que soportar la carga del estigma de haber sido creados para una vida en esclavitud. Los humanos y enanos no se sienten mutua atracción normalmente, por lo que la única razón que tienen los mules de ser tan comunes en la Altiplanicie es a causa de su valor como peones y gladiadores: los vendedores de esclavos fuerzan las uniones de enanos y humanos para comerciar con los mules, dado que los mules son estériles. Mientras que la práctica de la reproducción de mules es exorbitantemente lucrativa, es a menudo letal tanto para la madre como para el bebé. La concepción es difícil y poco práctica, a menudo son necesarios varios meses para conseguirla. Incluso una vez concebido, el mul tarda doce meses completos en desarrollarse y los problemas durante este periodo son altos. En ocasiones, capataces demasiado impacientes sacan a los mules del cuerpo agonizante sus madres.
 
 ## Mules

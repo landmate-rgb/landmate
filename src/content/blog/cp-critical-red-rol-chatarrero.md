@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Un chatarrero es un experto encontrar cosas valiosas entre la basura, las zonas contaminadas, los subterráneos olvidados y los polígonos industriales abandonados.
 
 A veces esos tesoros son piezas y partes para ser recicladas, como cables de cobre, placas de circuitos y chatarra. Otras veces, será algún equipo roto que, con un poco de cariño, se transformará en una pieza de equipo totalmente utilizable.

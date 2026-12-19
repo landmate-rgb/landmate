@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Sus servicios son algo menos populares de lo que fueron a lo largo de toda la historia, debido a los avances de la tecnología de la realidad virtual y la danza cerebral, pero para algunos no hay nada como lo genuino. Por supuesto, con las técnicas modernas de escultura corporal, lo "genuino" es subjetivo. Si pueden permitírselo, la mayoría de los/las profesionales gastan mucho dinero en cirugía estética lo necesiten o no (va bien para tener un aspecto actual). De hecho, la aparición del ciberequipo, los exóticos y la conversión corporal total ha conducido a fetichismos inimaginables hasta ahora. Aunque uno de los fetichismos más lucrativos es todo lo contrario, bailarinas "naturales", sin implantes o bioesculturas.
 
 ![](/landmate/uploads/2025/03/stripper-1096897.webp)

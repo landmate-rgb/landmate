@@ -7,6 +7,8 @@ tags: ["Star Wars","The Black Hack"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/01/sw_diplomats.webp)
+
 Mientras que los mercenarios emplean rifles blaster y explosivos para respaldar sus decisiones, los diplomáticos la hacen con ingenio rápido y una lengua aguda. Los diplomáticos proceden de diferentes lugares y orígenes, todos han respondido a la llamada de la política. Mientras algunos entran en el teatro político para acumular poder y prestigio, otros lo hacen para ayudar a los pueblos de la galaxia. Independientemente de su motivación, un diplomático es muy consciente de que sus palabras (y su voto) pueden ayudar a una economía mundial a prosperar, o puede contribuir a derribarla, llevando al mundo a la ruina.
 
 ## Diplomáticos

@@ -7,6 +7,8 @@ tags: ["CDM","OSR","Pobladores de un Dios Muerto"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/05/clasicos-del-mazmorreo-logo.webp)
+
 En el mundillo de los suplementos OSR muchas veces se encuentran los productos más interesantes del mercado, y _Pobladores de un dios muerto_ (PDUDM) es un ejemplo de ellos. Quizás su idea no sea la más original, ya que la idea de vivir en una criatura gigante posiblemente haya aparecido en otro suplemento o algún libro, cómic o película, pero esto no le quita el resto está valora este producto.ancestrales de habilidades únicas
 
 ![](/landmate/uploads/2025/10/a-watercolor-illustr.webp)

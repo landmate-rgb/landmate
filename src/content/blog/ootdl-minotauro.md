@@ -7,6 +7,8 @@ tags: ["5e","Campañas","D&D","OotDL","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/08/odyssey_of_the_dragonlords-e1796679171262.webp)
+
 Odyssey incluye el minotauro como especie jugable, pero no me termina de convencer, y he buscado otra versión, más cercana a la criatura de los mitos helénicos.
 
 Hace más de mil años, una tribu de humanos llegó a la costa de Thylea y llegó a vivir en las colinas del sur de la península de Aresia. Aquí, sentaron las bases de una ciudad y la llamaron Minos. Pero ni un solo hombre o mujer entre ellos tenía la fuerza para labrar la tierra dura y rocosa. El destino quiso que descubrieran un magnífico toro que podía tirar de un arado por cualquier terreno durante días sin descansar. Utilizando la gran fuerza del toro, fueron capaces de producir cosechas abundantes con las que sobrevivir al primer invierno.

@@ -7,6 +7,8 @@ tags: ["Rol","Star Wars","Star Wars d6"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/02/u-wing-sw_battlefront.webp)
+
 _Mientras le doy vueltas a cómo representar de manera adecuada las naves y el combate espacial en The Star Hack (esto es, manteniendo la sencillez de TBH), no he podido resistirme a seguir con el tema de Star Wars, y con una nave. En esta ocasión con el Ala-U de Rogue One para Star Wars d6_ El UT-60D es un modelo de transporte / cañonera fabricado por Incom Corporation y utilizado por la Alianza para Restaurar la República durante la Guerra Civil Galáctica. Usado para transportar tropas a la batalla, y proporcionarles fuego de apoyo, las Alas-U fueron cruciales en el transporte y la protección de las fuerzas terrestres de la Alianza Rebelde durante la Batalla de Scarif. Sus dos láminas en forma de ala, o láminas-S, son retráctiles y pueden colocarse orientadas hacia delante o hacia atrás según la situación. La configuración hacia atrás, o de vuelo, se utiliza en situaciones de combate, ya que aumenta el área de cobertura de los escudos deflectores y ayuda a irradiar el exceso de calor del motor. El aumento de la envergadura, sin embargo, se convierte en un problema en condiciones de atmosféricas difíciles, ya que reducen el perfil aerodinámicos, por lo que se reserva esta configuración de vuelo para operaciones a alta altitud y operaciones interestelares. Las Alas-U están armadas con un par de cañones láser Taim & Bak KX7 de posición fija. En las puertas de carga existen montajes de armas de infantería, para proporcionar apoyo a  las tropas.
 
 ## Ala-U

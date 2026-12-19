@@ -7,6 +7,8 @@ tags: ["Bestiario","Rol","Savage Worlds","The Witcher"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/07/tw3_fighting_ice_elemental.webp)
+
 _Pensé para mis adentros: ¿qué hace un pedazo de hielo en medio de un laboratorio?. Y resultó que ese pedazo de hielo se levantó y me partió las piernas._
 
 — Yannick Lovt, ladrón

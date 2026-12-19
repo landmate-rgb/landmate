@@ -7,6 +7,8 @@ tags: ["5e","Campañas","D&D","OotDL","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/08/odyssey_of_the_dragonlords-e1796679171262.webp)
+
 Los sátiros son una raza de criaturas feéricas con un fuerte vínculo con Feywild y todas las criaturas y razas que provienen de ese lugar. Prefieren la naturaleza boscosa, pero no tienen miedo de entrar en pueblos y ciudades para disfrutar de la compañía y otros beneficios de la civilización.
 
 Los sátiros no tienen la misma relación tensa con las razas civilizadas de Thylea que los centauros. Los sátiros se pueden encontrar en muchas ciudades y pueblos de Thylea, así como en la gran ciudad de Mytros. Se sienten atraídos por la abundancia de experiencias que proporciona la civilización: la comida, el vino y, sobre todo, la música.

@@ -7,6 +7,8 @@ tags: ["Crónicas","D&D","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/03/logo_ptolus.webp)
+
 > Bueno, pues por fin entramos con las entradas dedicadas a las aventuras. No conservo un relato o descripción de todas, ya que con algunas probamos a grabarlas (un desastre por el ruido), pero es lo que hay.
 > 
 > También hubo entradas adicionales con ayudas de juego. Algunas las publicaré, mientras que otras no, ya sea por haber perdido relevancia o porque vinculaban a recursos _online_ que ya no existen.

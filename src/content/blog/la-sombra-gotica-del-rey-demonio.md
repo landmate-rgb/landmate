@@ -7,6 +7,8 @@ tags: ["Rol","Variante"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/05/bloodborne_001.webp)
+
 La Sombra del Rey Demonio, recientemente editado por [Summum Creator](http://summumcreator.es/), nos lleva a un nuevo mundo de fantasía, amenazado por una entidad interdimensional, y que lo está abocando lentamente al caos. El entorno de juego se podría decir que es medieval o renacentista, con diversas innovaciones que lo acercan a periodos históricos reales. No obstante, la tecnología, al igual que el mundo no está muy definida, dando mucho margen a los directores de juego. Yo, en mi caso, he querido "adelantar" aún mas la civilización, llevándolo a un nivel preindustrial, con tintes más góticos (con referencias cómo [Masque of the Red Death](https://en.wikipedia.org/wiki/Masque_of_the_Red_Death_\(Ravenloft\)), Iron Kingdoms, [Innistrad](http://magic.wizards.com/es/story/planes/innistrad-0), La estación de la calle Perdido, Solomon Kane, El pacto de los lobos o Bloodborne) Mi idea es no modificar mucho el manual a nivel de reglas, ya que creo que es innecesario. En general mi idea es que los cambios sean principalmente estéticos. En esta entrada comenzaré con el de tecnología, que creo que ayuda a definir el resto. A medida que vaya avanzando con la "actualización", publicaré más entradas. _El siguiente texto sustituye al apartado de Ciencia y Tecnología (página 150) del manual básico._
 
 * * *

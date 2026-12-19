@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Las idols son un fenómeno cultural que pervive en el tiempo, y que se aplica a celebridades que han alcanzado fama principalmente por su apariencia. Se espera que desempeñen una amplia gama de actividades como figuras públicas, incluyendo ser personalidades de televisión y modelos para revistas y anuncios publicitarios. A menudo, los idols son reclutados por agencias de talento y entrenados en canto, actuación y baile antes de debutar como artistas.
 
 Es importante mencionar que, aunque los idols son muy populares, a veces se les considera como músicos y actores sin "seriedad" debido a la percepción de que su popularidad se basa más en su imagen que en su talento. Sin embargo, muchos idols trabajan duro para perfeccionar sus habilidades y convertirse en artistas respetados en la industria del entretenimiento. Tienen una fuerte influencia en las personas de su red que los siguen y pueden influir en las opiniones o el consumo de sus seguidores.

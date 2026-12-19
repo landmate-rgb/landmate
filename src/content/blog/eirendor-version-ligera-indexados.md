@@ -7,6 +7,8 @@ tags: ["ayudas","Descargas","Rol","TBH"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/01/download_banner.webp)
+
 A principios de año compartí una versión de los manuales de Eirendor con los marcadores añadidos. Pero tras un comentario en el canal de Telegram del juego, he añadido los marcadores a una versión más ligera del PDF, para que la puedan manejar sin problemas tablets y otros dispositivos de menores prestaciones. Al igual que en la anterior entrada, las comparto con permiso del sello editorial [YipiKaYei](http://yipikayei.com/). Y al igual que aquellos manuales, estos también los podeis descargar de manera totalmente gratuita desde su web.
 
 ### Eirendor Libro 1

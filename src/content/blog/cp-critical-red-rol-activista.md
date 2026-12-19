@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Allá donde hay injusticias en acción, pueblos oprimidos que defender o intereses personales, hay activistas. Tienes una causa y luchas por ella. Puede ser política o social, tener carácter internacional, nacional o local, pero sea cual sea esa causa, es tu motivación principal. Quizás ni siquiera sea la verdad, mientras para ti sea la Verdad.
 
 ![](/landmate/uploads/2025/02/helghast-terrorist.webp)

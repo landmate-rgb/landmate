@@ -7,6 +7,8 @@ tags: ["5e","Campañas","D&D","OotDL","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/08/odyssey_of_the_dragonlords-e1796679171262.webp)
+
 Esta es una especie que no es original de Odyssey, sino de Immorem, en los Reinos de Hierro. Pero la historia de esta especie están trágica, que no desentonarían en las historias griegas, por lo que con unos pequeños cambios, son ideales para mi helenizada Odyssey. 
 
 Las satyxis son temibles mujeres de la isla de Styx, un lugar legendario escondido en algún lugar entre el nebuloso archipiélago Scharde. La suya es una raza antigua, conocida por su crueldad y destreza en el combate. Una vez fueron humanas, pertenecientes a una de las oleadas de colonizadores, pero por desgraciada, sus naves llegaron a una isla estaba contaminada por el veneno usó Lutheria para atacar a sus hermanos (lo que marcaría el comienzo de la Guerra de los Titanes). Esta ponzoña habría llegado hasta la isla Styx por culpa de la gigantesca tormenta desatada por su hermano Sydon.

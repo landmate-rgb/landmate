@@ -7,6 +7,8 @@ tags: ["Rol","Variante"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/05/arlinn-kord-wallpaper.webp)
+
 La moda o cómo visten los personajes ayudan a la hora de introducir una ambientación. Al igual que con las anteriores, está centrada en el Imperio.
 
 * * *

@@ -7,6 +7,8 @@ tags: ["Bestiario","Rol","Savage Worlds","The Witcher"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/06/witcher_vran.webp)
+
 _—Bien. Y ahora escuchar, gentes. Dónde aniden éstos, ya lo sabemos. En el monte, cabe los pastos de las ovejas, hay cuevas en los roquedales. Ende allí los bandidos nos atacaban y allí los habremos de atrapar. Paja y támaras hemos de llevar en los carros, los vamos a ahumar como a tejones. Cortaremos el camino a los malnacidos, no huirán. Tal me recomendara el caballero llamado Korin. Y yo mismo, bien sabéis, no soy virgen en tales luchas. Antes de que asentárame en Las Llaves, en los tiempos de la guerra, hostigábamos a los vranes con el voievoda Menazas._
 
 — Camino sin retorno, Andrzej Sapkowski

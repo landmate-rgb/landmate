@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Crearse un personaje que encaje en el universo vibrante pero con sombras como es el del futuro distópico de Cyberpunk puede ser una tarea abrumadora para algunos.
 
 Para ayudarte en esta tarea existen los roles, plantillas que representan tipos de personajes habituales de las historias noir y cyberpunk. En cada una de ellas verás una pequeña introducción sobre que representa y cuál es su lugar en el mundo, además de una lista de habilidades, talentos y ventajas sugeridas para crearlo siguiendo las reglas de Cyberpunk: Critical RED.  Debes tomarlos como son, cómo consejos para guiarte en la creación, no son unas lista de limitaciones.

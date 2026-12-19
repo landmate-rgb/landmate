@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 La pérdida de humanidad es parte de la vida cotidiana en Night City. La instalación de cyberequipo no es la única circunstancia que la provoca.
 
 Los incidentes traumáticos y los efectos ambientales a largo plazo (medidos al comienzo de cada mes) de vivir en condiciones terribles, como la indigencia, el hambre o la sobrecarga de información opresiva de una gran ciudad, pueden afectarte de la misma manera que la instalación de un brazo cibernético. Camina con cuidado y cuida tu mente.

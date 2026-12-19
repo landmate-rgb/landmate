@@ -7,6 +7,8 @@ tags: ["CDM"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/05/clasicos-del-mazmorreo-logo.webp)
+
 Vamos a cambiar un poco de tercio, y darle un poco de amor a Clásicos del Mazmorreo. Esta vez, con una adaptación libre de la magia de Sol Oscuro (Dark Sun) a las mecánicas de CDM. No intenta ser una adaptación fiel, sino una reimaginación que recoja el espíritu de esta ambientación oscura. 
 
 La mecánica de profanación es fundamental para el sabor oscuro y brutal de _Athas_ en _Dark Sun_. Adaptarlo a Dungeon Crawl Classics (DCC) implica abrazar las mecánicas caóticas y de alto riesgo de DCC, al tiempo que enfatiza el costo moral y ambiental de profanar la magia.

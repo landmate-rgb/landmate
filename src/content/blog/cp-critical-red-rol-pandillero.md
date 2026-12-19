@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Has pasado toda tu vida en orfanatos, familias de acogida o reformatorios, o si no, directamente en la calle. Lo más probable es que seas huérfano, o que tus padres te hayan abandonado hace tiempo. Es común que tengas un sentimiento de rabia hacia la sociedad, y que por eso te hayas decantado por una vida delictiva.    
  
 

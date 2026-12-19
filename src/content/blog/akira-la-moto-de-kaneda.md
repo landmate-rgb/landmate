@@ -7,6 +7,8 @@ tags: ["Akira","CP2020","Cyberpunk 2020","Interlock","Mecha","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/08/akira-kaneda2.webp)
+
 > En este blog siempre hay espacio para un mecha más... o motocicleta en este caso. Hoy toca un vehículo que se ha convertido en todo un icono de su obra, Akira. En Cyberpunk ya aparecieron "versiones" o adaptaciones, pero siempre me parecieron un tanto exageradas. Por cierto, que recorre las calles de Neo-Tokio del 2019...
 
 Aunque posiblemente sea una de los vehículos más icónicos del anime y de la cultura pop, la verdad es que no tenemos mucha información sobre la moto de Shotaro Kaneda. Como líder de una banda de moteros, y acorde a su posición, su caballo de batalla es la más avanzada tecnológicamente y la más estética sin duda.  Se desconoce su fabricante o modelo, y durante mucho tiempo se especuló si sería una BMW, pues tiene una pegatina similar al logotipo de la marca, pero lo más probable es que sea un diseño _custom_. Sin duda es una moto de altas prestaciones, de 200 caballos de potencia, frenos con antibloqueo (ABS), y transmisión de doble rotor de disco cerámico.

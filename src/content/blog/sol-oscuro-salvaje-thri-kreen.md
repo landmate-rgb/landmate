@@ -7,6 +7,8 @@ tags: ["Rol","Savage Worlds","Sol Oscuro"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/08/logo_soloscuro.webp)
+
 ![thrikre2](/landmate/uploads/2017/09/thrikre2.gif)Los Thri-kreen son una raza de insectos grandes e inteligentes a los que se suele llamar "guerreros mantis". Se encuentran en la mayoría de las áreas de Athas y prefieren vagar por las llanuras donde tienen territorios de caza. Los adultos alcanzan una estatura de más de dos metros; de su cuerpo sobresalen 6 extremidades, dos se emplean para caminar y los otros cuatro terminan en manos. Gracias a su caparazón, no necesitan armadura, aunque a menudo usan arneses e incluso algunas piezas de ropa. Los thri-kreen se organizan en manadas siguiendo un estricto orden basado en el dominio. El miembro más duro es el líder, el segundo más poderoso es el segundo en el mando, y así sucesivamente. Un thri-kreen puede desafiar a un superior para hacerse con el mando, luchando hasta que uno se rinde o muere. Es famosa su predilección por la carne de los elfos.
 
 ## Thri-kreen

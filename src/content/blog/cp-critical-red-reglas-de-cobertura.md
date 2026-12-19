@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 En **Cyberpunk RED**, la cobertura funciona como un obstáculo físico entre el atacante y el objetivo. No hace más difícil impactar al personaje, sino que **los disparos golpean la cobertura primero** si el objetivo está protegido detrás de ella. Son reglas sencillas, la cobertura es binaria: **o estás cubierto o no lo estás**. Pero a costa de una opción tradicional de los juegos tácticos: el personaje puede exponerse parcialmente para ser un objetivo más difícil.
 
 [![](/landmate/uploads/2026/10/cyberpunk-police-shooting-nt.webp)](/landmate/uploads/2026/10/cyberpunk-police-shooting-nt.webp)

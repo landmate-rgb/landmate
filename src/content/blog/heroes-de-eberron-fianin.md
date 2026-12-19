@@ -7,6 +7,8 @@ tags: ["D&D","Eberron","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/08/logo_eberron.webp)
+
 Seguimos con el elenco de protagonistas de esta campaña. Aunque el concepto de grupo no me convencía, los personajes si tenían un diseño basado en una idea y no sólo en maximizar estadísticas.
 
 ## Fianin

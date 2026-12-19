@@ -7,6 +7,8 @@ tags: ["Rol","Star Wars","The Black Hack"]
 comments: []
 ---
 
+![](/landmate/uploads/2016/12/forwardreconnaissance-hal.webp)
+
 Los exploradores son personas que dedican su vida a a trazar nuevas rutas hiperespaciales y explorar planetas desconocidos, así como los planetas o zonas planetarias ocupados por fuerzas enemigas, ya sea trabajando para el gobierno, una corporación, o como un agente independiente. La mayoría de los gobiernos importantes, incluyendo la República Galáctica, el Imperio Galáctico y la Nueva República tienen o han tenido sus propios servicios de exploradores. En el 4.000 ABY , el gobierno de la República reorganizó a los exploradores del gobierno para formar el Equipo de Astrogación e Inspección de la República, dependiente de la Administración de Ciencias y Cultura. Durante la época imperial, el servicio fue militarizado, por lo que muchos de sus miembros desertaron para unirse a la Alianza Rebelde. Tras la fundación de la Nueva República se formó un nuevo servicio de exploración, a la semejanza del antiguo republicano con el objetivo de explorar el Espacio Salvaje y las Regiones Desconocidas.
 
 ## Exploradores

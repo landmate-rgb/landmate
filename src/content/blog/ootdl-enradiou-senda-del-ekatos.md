@@ -7,6 +7,8 @@ tags: ["5e","Campañas","D&D","OotDL","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/08/odyssey_of_the_dragonlords-e1796679171262.webp)
+
 _«Que cuenten nuestras bajas; no saben que la tierra nos sostiene y que nuestra lanza muerde con la fuerza del Dios de la Batalla. Que vengan mil monstruos; somos los Cien de Estoria y ningún escudo cederá mientras la sangre de Pythos arda en nuestras venas. ¡Por los Ekatos, mantened la línea!»_ — **Anónimo**
 
 Todas las polis mantienen guarniciones, pero Estoria es una de las más conocidas por su academia de guerreros enraizados.

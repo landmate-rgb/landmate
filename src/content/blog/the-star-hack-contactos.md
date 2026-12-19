@@ -7,6 +7,8 @@ tags: ["Star Wars","The Black Hack"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/01/sw_contacts.webp)
+
 _Tras varios incidentes, volvemos a la carga. En este caso, una regla para la adaptación de TBH a Star Wars_
 
 ## Contactos

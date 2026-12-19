@@ -7,6 +7,8 @@ tags: ["Crónicas","D&D","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/03/logo_ptolus.webp)
+
 # Personajes jugadores
 
 > Cómo cada quince días, toca recuperar entradas perdidas de las etapas anteriores del blog. Con la de hoy comienza una pequeña serie en la que veremos las fichas de los personajes, acompañada de un pequeño comentario sobre ella. La primera entrega corresponde a la ficha que tenía pensado publicar cómo la última. Tuve que cambiarlo ya que cuando escribí la entrada, no tenía una copia de todas las fichas de los personajes jugadores. De hecho, esta no estaba terminada al 100%, quedando unos detalles menores por cubrir (alineamiento y equipo)

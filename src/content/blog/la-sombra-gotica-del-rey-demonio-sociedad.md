@@ -7,6 +7,8 @@ tags: ["Rol","Variante"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/04/innistrad2.webp)
+
 Sigo con la actualización del Rey Demonio a la época similar a la [Regencia](https://es.wikipedia.org/wiki/Per%C3%ADodo_Regencia), una era pre-industrial y antecesora de la Era Victoriana. En esta entrada amplío la sección sobre la organización de la sociedad.
 
 * * *

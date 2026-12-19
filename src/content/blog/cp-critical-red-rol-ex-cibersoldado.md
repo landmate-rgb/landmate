@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Con el progresivo avance en cibernética, los militares decidieron probar su aplicación en el combate, por lo que muchos soldados recibieron implantes, en algunos casos para suplantar miembros perdidos o restaurar heridas de guerra, pero en otros casos fueron los soldados quienes se presentaron voluntarios para aumentar sus capacidades.
 
 Tras el final de la guerra, a muchos soldados se les permitió mantener los ciberimplantes, aunque en algunos casos con sus capacidades reducidas.

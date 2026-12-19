@@ -7,6 +7,8 @@ tags: ["CDM","OSR","Pobladores de un Dios Muerto"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/05/clasicos-del-mazmorreo-logo.webp)
+
 Un caballero de tierra es un insectoide parecido a un gusano. Su aspecto es esbelto y sus extremidades largas y flexibles. Son aceptados en la sociedad, pero tienen un estatus inferior porque son físicamente diferentes de los demás insectos y porque suelen estar asociados a trabajos que los demás consideran deshonrosos o vulgares.
 
 ![](/landmate/uploads/2025/12/caballero_watercolor.webp)

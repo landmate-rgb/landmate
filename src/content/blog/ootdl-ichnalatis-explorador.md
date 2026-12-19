@@ -7,6 +7,8 @@ tags: ["5e","Campañas","D&D","OotDL","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/08/odyssey_of_the_dragonlords-e1796679171262.webp)
+
 Proseguimos con la helenización de las clases para _Odissey of the Dragon Lords_. Con esta entrada comenzamos con una clase basada conceptualmente en el arquetipo del cazador, rastreador y protector de las fronteras salvajes, el explorador.
 
 * * *

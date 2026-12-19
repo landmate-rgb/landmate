@@ -7,6 +7,8 @@ tags: ["5e","Campañas","D&D","OotDL","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/08/odyssey_of_the_dragonlords-e1796679171262.webp)
+
 Los seres serpentinos conocidos como hijas de las gorgonas remontan su linaje a una viajera maldita llamada Medusa. Una vez amada y respetada, fue transformada por un pacto con las Moiras, sus cabellos se convirtieron en serpientes y su mirada adquirió el poder de convertir a los vivos en piedra. Este temible legado fluye por las venas de los sangre gorgona, entrelazado con el amargo resentimiento de Medusa hacia los titanes y los dioses. En sus enclaves ocultos, adornados con las formas petrificadas de aquellos que se atrevieron a traspasar, las hijas de las gorgonas están gobernadas por una línea de poderosas matriarcas. Traman su venganza contra lo divino, tejiendo intrincados planes nacidos de las brasas de la antigua injusticia.
 
 La sociedad de las Gorgontheras está gobernada por leyes estrictas y una lealtad inquebrantable a sus matriarcas. Desde una edad temprana, se les entrena en las artes del tiro con arco, el tejido de maldiciones y las intrincadas historias de los reinos en los que buscan influir desde las sombras.

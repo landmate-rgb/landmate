@@ -7,6 +7,8 @@ tags: ["Dragonstar","Rol","Savage Worlds"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/11/savage-dragonstart-logo.webp)
+
 El crédito (cr) es la moneda estándar del Imperio Dragón. En principio, los créditos están respaldados por oro y plata- los vastos e inconmensurables tesoros acumulados durante milenios por los señores de Qesement y Asamet. En realidad, los créditos son una unidad ficticia electrónica y en papel respaldado por poco más que la buena fe y la prosperidad económica del Imperio. Mientras que todo el mundo acepte el crédito, seguirá siendo una moneda legítima. ![l3kjO2MF1s1ssvgo1\_1280](/landmate/uploads/2017/11/l3kjo2mf1s1ssvgo1_1280.webp)
 
 ### Bancos

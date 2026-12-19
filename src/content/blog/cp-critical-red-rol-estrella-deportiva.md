@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Los acontecimientos deportivos son tradiciones consagradas en las que compiten ciudades, países o incluso planetas enteros. Las mayores estrellas deportivas son leyendas, héroes entre los suyos, titanes. Poseen una influencia y poderío que pocos líderes políticos pueden igualar, derivados de su capacidad para realizar increíbles proezas atléticas. Con los avances de la ingeniería genética y la cibernética, los atletas profesionales ostentan un físico y unas capacidades que las personas corrientes solo pueden imaginar. 
 
 ![](/landmate/uploads/2025/11/cyberpunk_boxer.webp)

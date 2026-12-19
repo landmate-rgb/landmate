@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Tu capacidad para llevar equipo está determinada por el TCO, que refleja la masa muscular y la resistencia. Consulta la tabla a continuación para ver las restricciones que tienes para transportar equipo. Además, puede levantar fácilmente la cantidad indicada sin una prueba, ignorando el equipo que llevas actualmente, ya que nadie quiere averiguar exactamente cuánto pesa toda esa basura. Cualquier cosa que desee llevar que exceda la capacidad de su equipo cuenta para su límite de levantar peso.
 
 [![](/landmate/uploads/2026/09/carrying_cargo.webp)](/landmate/uploads/2026/09/carrying_cargo.webp)

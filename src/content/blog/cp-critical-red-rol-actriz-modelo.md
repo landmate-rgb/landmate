@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Un actor o actriz no es siempre la gran estrella de Hollywood a la que todos estamos acostumbrados; de hecho, raramente lo es. Lo más común es que trabajes de forma esporádica, cogiendo lo que salga, ya sea un anuncio de televisión, una pequeña obra de teatro o un trabajo como secundario en alguna película de serie B.
 
 Los que se dedican a este mundillo suelen ser muy versátiles, ya que están acostumbrados a no echar raíces en ninguna parte y a viajar cuando el trabajo lo requiere.

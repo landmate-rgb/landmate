@@ -7,6 +7,8 @@ tags: ["Crónicas","D&D","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/03/logo_ptolus.webp)
+
 Nuestros intrépidos héroes disfrutan al fin de un merecido descanso. Podrán dedicarse a atender a su familia, realizar las tareas del hogar, leerla prensa relajadamente... Y precisamente con la prensa es como comienza la aventura propiamente dicha. Una mañana (12 -5 - 721) se encuentran en la puerta de sus casa el nuevo ejemplar de ["El Independiente"](/landmate/uploads/2018/09/diario_ptolus_03.pdf "diario_ptolus_03"), junto con una nota en la que se pedía amablemente que se presentasen en las oficinas del periódico de forma rápida y discreta.
 
 En la oficina, Nysran Marista (como ya conocemos, el ajetreado dueño del periódico), les pide como favor que acudan a proteger a una señorita, Ceseli Tuner Drumdal, hija de un antiguo colaborador de "El Independiente".

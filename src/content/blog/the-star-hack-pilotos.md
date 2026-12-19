@@ -7,6 +7,8 @@ tags: ["Rol","Star Wars","The Black Hack"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/01/sw_piloto.webp)
+
 Prácticamente cualquiera puede hacer volar una nave espacial y dirigirla en la dirección correcta, pero para los pilotos es algo natural. Sólo ellos son capaces de maniobrar sus naves a través de graves peligros con movimientos increibles. Durante la Rebelión, los pilotos de la Alianza provenían de una gran variedad de especies, planetas y culturas. Algunos pilotos rebeldes eran desertores que habían sido entrenados en alguna Academia Imperial, mientras que otros eran antiguos exploradores, piratas, contrabandistas, comerciantes independientes o pilotos del Borde Exterior. Los pilotos rebeldes eran famosos por su valentía, necesaria pues casi siempre eran superados en número durante las batallas.
 
 ## Piloto

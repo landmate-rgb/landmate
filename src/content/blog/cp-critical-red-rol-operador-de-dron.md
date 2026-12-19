@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Los pilotos de drones se conectan mediante interfaz  neuronal, al sistema de control de un pequeño vehículo de manera remota. Esto les permite maniobrar el vehículo a gran distancia de manera más rápida y precisa que con los controles manuales. No obstante, muchos de los drones pueden manejarse con controles manuales si hiciera falta.
 
 [![](/landmate/uploads/2026/08/cyberpunk-red-drone-pilot-001.webp)](/landmate/uploads/2026/08/cyberpunk-red-drone-pilot-001.webp)

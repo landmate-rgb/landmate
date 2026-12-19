@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Los negocios son los negocios, desde los centros comerciales más elegantes hasta los callejones y esquinas más sucios. Algunos dicen que no tienes un negocio real, pero proporcionas productos que los clientes demandan.
 
 Por supuesto, no está de más que tu producto cree un público cautivo, ya que es una buena estrategia comercial. Mejor tú que una megacorporación desalmada que quiere acabar con la competencia prohibiendo tus drogas y vendiendo sus propias sustancias adictivas.

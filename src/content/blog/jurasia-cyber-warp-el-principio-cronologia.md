@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logotipo-jurasia-cyber-warp.webp)
+
 ## Antecedentes: décadas de 2020 y 2030
 
 Durante la década de 2020, una pequeña corporación tecnológica inicia una investigación experimental sobre la posibilidad de realizar desplazamientos temporales. El proyecto obtiene algunos resultados prometedores, pero sus costes, dificultades técnicas y escasas aplicaciones comerciales hacen que pierda prioridad frente a otras líneas de desarrollo.

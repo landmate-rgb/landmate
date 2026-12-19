@@ -7,6 +7,8 @@ tags: ["Campañas","Crónicas","D&D","Eberron","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/08/logo_eberron.webp)
+
 Seguimos con las aventuras de una compañía de elfos de [Valenar](http://eberron.wikia.com/wiki/Valenar), y para ello lo siguiente es ver a los protagonistas. En las siguientes entradas publicaré las fichas de los personajes que comenzaron la campaña, con su estadísticas de D&D v3.5.
 
 ## Galenor

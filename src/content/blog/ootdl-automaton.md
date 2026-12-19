@@ -7,6 +7,8 @@ tags: ["5e","Campañas","D&D","OotDL","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/08/odyssey_of_the_dragonlords-e1796679171262.webp)
+
 Automatones o Autómata es el nombre que se le da a una serie de construcciones mágicas de piedra, mármol o bronce que fueron creadas por herreros y sabios para luchar durante la Primera Guerra. Muy pocos autómatas sobrevivieron al conflicto, y la mayoría de los que lo hicieron fueron convertidos en guardianes y centinelas de varias polis.
 
 De vez en cuando, estas maravillas arcanas todavía se pueden ver vagando por Thylea sin un maestro o dirección en busca de un propósito. Los autómatas menos afortunados se han vuelto desquiciados, recordando las últimas órdenes que se les dieron durante la guerra, lo que hace que actúen como máquinas de matar erráticas.

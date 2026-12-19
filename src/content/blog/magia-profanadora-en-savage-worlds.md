@@ -7,6 +7,8 @@ tags: ["Rol","Savage Worlds","Sol Oscuro"]
 comments: [{"author":"AlfonsoG","date":"2017-07-29 10:39:51","content":"Mola. Quizás yo hubiese reducido el modificador de lanzamiento (ML) en vez del tiempo que se tarda en hacerlo, pero al final el resultado es muy parecido. Me gusta mucho."}]
 ---
 
+![](/landmate/uploads/2017/08/logo_soloscuro.webp)
+
 _A raíz de la publicación de una adaptación de Dark Sun a Savage Worlds en otro blog, comenté en G+ que no me gustaba mucho cómo se representaba la magia arcana, especialmente la profanadora._ _Así que me puse  manos a la obra, y he reciclado mis notas de Dark Sun 5e para convertirlas a SW, y tener esta primera versión. Cómo con casi todo en este blog, está abierto a cambios y sugerencias._
 
 * * *

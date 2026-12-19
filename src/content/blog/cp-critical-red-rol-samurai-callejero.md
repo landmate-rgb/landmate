@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 En el asfalto mojado por la lluvia ácida de Night City, la supervivencia no es una coincidencia; es una obra de ingeniería. Y nadie entiende esto mejor que el Samurái Callejero.
 
 _"La calle tiene mil formas de matarte. Yo solo necesito una."_

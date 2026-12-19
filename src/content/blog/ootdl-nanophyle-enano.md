@@ -7,6 +7,8 @@ tags: ["5e","Campañas","D&D","OotDL","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/08/odyssey_of_the_dragonlords-e1796679171262.webp)
+
 Odyssey incluye los enanos, pero sin apenas historia, como el resto de especies del básico. Para darle más trasfondo, y que sean más "helenicas" he adaptado la versión de otros suplementos de 5e  
 
 Los enanos dicen que Talieus los hizo a su imagen. De la piedra tallada y el bronce fundido les dio vida y en ellos vertió lo mejor de él, su fuerza y habilidad perdurables. Dicen que Erebos fue la forja donde nacieron, la forja del puño. Y desde que Talieus les dio esa llama, el fuego de los titanes, nunca se ha enfriado.

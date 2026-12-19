@@ -7,6 +7,8 @@ tags: ["5e","Campañas","D&D","OotDL","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/08/odyssey_of_the_dragonlords-e1796679171262.webp)
+
 Los estigios se derivan de linajes humanos y, en el sentido más amplio posible, todavía parecen humanos. Su origen son las relaciones entre humanos y criaturas del Mar Inferior, generalmente empusai o erinyes. Normalmente estos encuentros proceden de invocaciones y tratos de hechiceros.
 
 Estigios es el nombre que les da la población en general, pero ellos lo consideran un nombre "inferior", prefiriendo Skiakhtes. No se ofenderán (o por lo menos no lo suelen demostrar), pero si lo consideran una falta de respeto, y una mala forma de presentarse.

@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Eres el guerrero entrenado para el asesinato definitivo. Entrenas para tu trabajo, puliendo tus capacidades principales hasta alcanzar la perfección. La mayoría de los profesionales se especializan en una forma de matar, ya sea a corta distancia, de manera sigilosa, o desde distancias largas con un rifle de francotirador. Eres un experto en el sigilo y en el combate a muy corto alcance.
 
 Tras localizar y acechar a un objetivo, debes llegar hasta una distancia en que puedas matarlo y salir de allí, a ser posible sin ser detectado. En tu trabajo, una apariencia afable es una bendición, cuanto más normal parezcas, mejor. Así es más difícil identificarte.

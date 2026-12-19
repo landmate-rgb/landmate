@@ -7,6 +7,8 @@ tags: ["Bestiario","Jernhest","Rol","Savage Worlds"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/08/tree-ent-monster-undead-dead-warrior.webp)
+
 Estos extraños y malvados árboles se encuentran principalmente en los bosques de la Boheme, al noroeste de Frolamburgo, aunque es probable que existan en otros lugares. Estos seres podrían denominarse como árboles muertos vivientes y se encuentran en las partes más profundas de bosques oscuros o lúgubres pantanos. Los árboles retorcidos atrapan con sus ramas a aquellos incautos, tanto personas como animales, que se acercan demasiado.
 
 Parecen haber sido corrompidos por un terrible poder y sólo desean alimentarse de la vida de otras criaturas. Un halo de luz verde espectral ilumina, desde el interior de su oscura corteza, los restos de los que ha ido devorando a lo largo de su existencia.

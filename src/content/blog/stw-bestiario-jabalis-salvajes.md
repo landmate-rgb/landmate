@@ -7,6 +7,8 @@ tags: ["Bestiario","Rol","Savage Worlds","The Witcher"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/07/witcher_jabalis.webp)
+
 _¡Cómo afila sus brillantes colmillos ese pequeño jabalí salvaje!_ _¡Cómo araña la tierra cual rastrillo y cómo arruina el espejo follaje!_ _¡Cuán alegre parece que sonríe!_ _¡Con cuánto cuidado extiende sus garras y a toda pequeña moza recibe con esas mandíbulas delicadas!_
 
 _— Ludwig de Charolle, matemático, escritor y poeta_

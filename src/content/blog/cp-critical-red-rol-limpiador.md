@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Haces desaparecer pruebas: huellas, restos, sangre, cuerpos y todo. Puedes limpiar para la mafia o para operativos gubernamentales ultra secretos, pero lo que haces por el equipo es crucial: haz que parezca que no estaban allí, y cuando eso es imposible, asegúrate de que nadie pueda descubrir la verdad.
 
 Limpias los desordenes y arreglas los problemas. Por una cuota, por supuesto. Los cuerpos, las armas y los efectos personales se envuelven en plástico y se los llevan. La sangre y las salpicaduras de sangre de las paredes se limpian. Los casquillos de los proyectiles se recogen y se eliminan. Las huellas dactilares se limpian con disolvente. Las imágenes de seguridad se eliminan y los archivos sobrantes se trituran y eliminan. Cuando llega la policía, parece que no ha pasado nada. A veces, actúas como consultor, asegurándote de que tus servicios no sean necesarios más adelante.

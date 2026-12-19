@@ -7,6 +7,8 @@ tags: ["Bestiario","Jernhest","Rol","Savage Worlds"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/07/arac3b1a-cangrejo.webp)
+
 Las arañas cangrejo son peligrosos depredadores que viven en densas zonas boscosas, o en ocasiones, en cavernas. Aunque no poseen la capacidad de crear seda y telarañas, son excepcionales escaladoras, circunstancia que aprovecha para trepar a lugares desde donde observar su entorno. No es de extrañar entonces que su táctica favorita consista en colgarse del techo, o las paredes, y saltar sobre su presa. Reciben su nombre de su forma de andar, muy parecida a la de los cangrejos, y lo de gigante es en referencia a su tamaño (en relación a una araña normal), ya que no suele medir aproximadamente 1 metro de longitud.
 
 ### En Korn

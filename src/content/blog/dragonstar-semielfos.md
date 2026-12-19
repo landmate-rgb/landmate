@@ -7,6 +7,8 @@ tags: ["Dragonstar","Rol","Savage Worlds"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/11/savage-dragonstart-logo.webp)
+
 Aunque en mundos primitivos los semielfos sufren al igual que otras razas mestizas, en el Imperio Dragón viven bastante mejor. La sociedad del Imperio es muy tolerante en general con las relaciones interraciales, y gozan una posición de admiración. Muchos encuentran trabajo como intermediarios para los elfos, ya sea con el resto de las especies, o con grupos, corporaciones o sociedades con las que exista tensiones. Aparte de esto, los semielfos no tienen una alianza especial o enemistad con otras especies, y pueden ser encontrados en virtualmente cualquier posición y lugar a lo largo del Imperio. ![blade\_dancer\_half-elf](/landmate/uploads/2015/10/blade_dancer_half-elf.webp) En tiempos recientes se han comenzado a formar comunidades de semielfos en las grandes ciudades del Imperio. Enclaves donde los semielfos se unen para intentar desarrollar una cultura propia, en lugar de adaptar la de alguna de sus progenitores.
 
 ### Semielfos

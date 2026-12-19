@@ -7,6 +7,8 @@ tags: []
 comments: [{"author":"Teotimus","date":"2018-11-17 10:14:52","content":"Ánimo, en esos momentos en que la tecnología se pone contra ti, a veces se te cae el alma a los pies. Pero de todo se acaba saliendo... \n\nEfectivamente, Rol+ es nacional y centrada únicamente en rol. Además está en pleno desarrollo. Apunta buenas maneras pero le falta bastante para consolidarse, aunque la respuesta está siendo muy buena. A mí MeWe no me gusta nada, me parece peor en todo (estética, disposición, interfaz) que G+, pero ciertamente es lo más parecido que hay ahora, y allí sí que tienes comunidades internacionales de todo tipo..."},{"author":"Rafael Pardo","date":"2018-11-19 23:20:27","content":"Si, malo será  que no pueda escribir . El ritmo va a ser más lento, pero algo saldrá,\n\nEn cuanto a las redes, el interfaz de MeWe es como dices, incómodo, Ahora mismo parecen grupos sueltos, a ver si añaden un muro estilo G+\n\nPero aún hay tiempo para que aparezcan más opciones (o que se mejoren las actuales)"}]
 ---
 
+![](/landmate/uploads/2018/11/stand_by.webp)
+
 _Este es un post de explicaciones y quejas, así que avisados estáis_  
 
 Aquellos que leéis regularmente el blog (alguno habrá, imagino..) habréis notado el parón en publicaciones.

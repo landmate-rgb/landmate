@@ -7,6 +7,8 @@ tags: ["Jernhest","Rol","Savage Worlds"]
 comments: [{"author":"Rafael Pardo","date":"2018-04-25 19:58:29","content":"Era mi primera opción, pero no quería pasarme y por eso la reduje. Lo cambiaré en breve\n\nGracias por el comentario"},{"author":"Alfonso García","date":"2018-04-20 20:31:33","content":"Umm, quizás Conjurador versatil sea una pizca flojilla. Yo la mejoraría a quitar, al menos, dos puntos de penalización."}]
 ---
 
+![](/landmate/uploads/2017/12/logo-sw-jernhest.webp)
+
 Seguimos con la lista de ventajas. En esta ocasión veremos dos grupos, las de Liderazgo y las de Poder.
 
 ## De liderazgo

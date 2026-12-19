@@ -7,6 +7,8 @@ tags: ["Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 ## Características
 
 Critical RED emplea únicamente el método de creación de personajes del **paquete completo**. Este método te permite construir a tu personaje desde cero, utilizando una reserva de «puntos de personaje» para «comprar» sus características.

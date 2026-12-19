@@ -7,6 +7,8 @@ tags: ["Rol","Savage Worlds","Silent Möbius"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/06/logo_mobius_salvaje.webp)
+
 La magia está muy presente en el universo de Silent Möbius. Aunque no todo el mundo puede ser mago, hay numerosas personas que sí poseen habilidades arcanas cómo Ganossa Maximilian, Katsumi Liqueur, o Nami Yamigumo. Además, los Siniestros poseen capacidades innatas, en mayor o menor medida. Muchos de los magos se agrupan en sociedades, cómo cábalas y gremios. Fueron muy populares hasta finales del siglo pasado, pero la apertura del portal a Némesis y la aparición de las criaturas hizo que muchos decidieran pasar a un plano más discreto.
 
 ## Practicar la magia en Silent Möbius Salvaje

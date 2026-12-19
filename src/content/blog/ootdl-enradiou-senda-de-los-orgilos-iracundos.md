@@ -7,6 +7,8 @@ tags: ["5e","Campañas","D&D","OotDL","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/08/odyssey_of_the_dragonlords-e1796679171262.webp)
+
 Una vez terminadas las subclases del explorador, y antes de ponerme con la siguiente clase (que ya adelanto que va a ser el Brujo), vamos con una subclase para el bárbaro que no había terminado. Mi idea es que cada versión helenizada tenga 4 subclases "nuevas", y el bárbaro me había quedado con 3, así que toca corregir el "error".
 
 * * *

@@ -7,6 +7,8 @@ tags: ["CDM"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/05/clasicos-del-mazmorreo-logo.webp)
+
 ## Almanaque del Estercolero 2016
 
 Hay que darle un poco de amor a Clásicos del Mazmorreo, que bien lo merece.

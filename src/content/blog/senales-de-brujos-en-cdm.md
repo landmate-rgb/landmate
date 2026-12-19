@@ -7,6 +7,8 @@ tags: ["CDM","The Witcher"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/05/clasicos-del-mazmorreo-logo.webp)
+
 Seguimos con la adaptación de los brujos a CDM.  
   
 Para evitar que la entrada inicial fuera muy larga, he separado la explicación de las señales de Brujos a su propia publicación.  

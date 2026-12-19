@@ -7,6 +7,8 @@ tags: ["Rol","Savage Worlds","Silent Möbius"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/06/logo_mobius_salvaje.webp)
+
 ## ATTACKED MYSTIFICATION POLICE DEPARTMENT
 
 **_Ciudad de Tokio, 2029 DC_** _En Tokio, la megalópolis, la lluvia ácida cae de manera torrencial, la sobrepoblación sigue siendo un problema y la contaminación del medioambiente es más seria que nunca._ _Para empeorar aún más las cosas, desde comienzos del año 2000 se han ido sucediendo una serie de extraños casos. La gente estaba horrorizada por los Monstruos que comenzaban a surgir. La policía llamo a esta serie de casos “La Trampa de Criaturas”._ Para enfrentarse a esta nueva situación, se necesitaba una nueva organización: Attacked Mystification Police Department. _Era el año 2023._

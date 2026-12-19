@@ -7,6 +7,8 @@ tags: ["Crónicas","D&D","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/03/logo_ptolus.webp)
+
 # Personajes jugadores
 
 > Vamos con el último personaje del grupo. Mi idea era empezar por el, porque tenía la convicción de que era la ficha más completa, pero al final ha sido el último.

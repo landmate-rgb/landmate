@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logotipo-jurasia-cyber-warp.webp)
+
 # Black Mesa: El Puerto Temporal
 
 Las instalaciones de Black Mesa, situadas en el desierto de Nuevo México (NUSA), albergan el complejo de la Puerta Temporal y constituyen el principal punto de conexión entre el presente y la colonia de Pangea. Más que un simple centro de investigación, funcionan como un auténtico puerto de transporte entre épocas, bajo la administración y supervisión del Consorcio de Colonización Temporal.

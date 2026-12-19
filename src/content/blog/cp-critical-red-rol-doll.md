@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Esclavas de los deseos de otros, las muñecas, dolls, o marionetas asumen la personalidad que los clientes desean. La inmensa mayoría trabajan para un salón, que además de proporcionar un lugar seguro, se encargan de gestionar las personalidades. El comportamiento de la muñeca se cambia durante la sesión o poco antes de empezar, para adaptarse a los deseos más profundos de sus clientes, y una vez completada la sesión, sus mentes se borran. Durante las sesiones, la personalidad original cae en un estado similar al sueño REM, durante el cual sólo reciben leves estímulos de la actividad de sus cuerpos.
 
 ![](/landmate/uploads/2025/09/cyberpunk-doll-02.webp)

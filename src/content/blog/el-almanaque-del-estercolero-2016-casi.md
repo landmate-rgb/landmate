@@ -7,6 +7,8 @@ tags: ["CDM"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/05/clasicos-del-mazmorreo-logo.webp)
+
 El Almanaque del Estercolero es un fanzine dedicado a Clásicos del Mazmorreo, y que recopilaba artículos escritos por la comunidad de G+ de Dungeon Crawl Classics (DCC). En su comunidad homóloga en castellano, la editorial Otherselves lanzó la iniciativa de traducirla.
 
 Tras su traducción y maquetación, se publicó en PDF, aunque también está en impresión bajo demanda en Lulu (podéis encontrar un enlace a ambas versiones en la página que tengo en este blog dedicado a [Clásicos del Mazmorreo](https://landmate.wordpress.com/clasicos-del-mazmorreo/))

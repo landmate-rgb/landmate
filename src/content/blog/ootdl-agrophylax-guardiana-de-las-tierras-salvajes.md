@@ -7,6 +7,8 @@ tags: ["5e","Campañas","D&D","OotDL","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/08/odyssey_of_the_dragonlords-e1796679171262.webp)
+
 Vamos a comenzar con las subclases nuevas para el explorador. Como otras subclases, los rasgos de la clase se mantienen igual, a menos que se indique lo contrario.
 
 * * *

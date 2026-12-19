@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Los guardaespaldas están muy demandados entre los ricos y poderosos de la sociedad. Un guardaespaldas puede servir de protección para un alto cargo político, una controvertida celebridad de la red o una insigne figura religiosa. Este tipo de profesional de seguridad debe ser despierto, duro y conocedor de técnicas tanto ofensivas como defensivas. Suelen estar bien armados y dispuestos a recibir un balazo por su cliente, pero, a consecuencia, también están bien pagados, al menos si su empleador quiere tener una cierta sensación de lealtad. Los mejores guardaespaldas son apreciados por su atención a la disciplina y su habilidad con las armas y a menudo lideran equipos de seguridad al cargo de convoyes, dignatarios extranjeros e importantes misiones en la frontera.
 
 ![](/landmate/uploads/2025/12/modern-bodyguard-s08-saasiu.webp)

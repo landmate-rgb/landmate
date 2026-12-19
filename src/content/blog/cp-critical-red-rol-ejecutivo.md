@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 En los viejos tiempos te hubieran llamado yuppie. Un joven con su Máster en Administración de Empresas, bregando por subir en el escalafón de su Corporación. Es verdad que has vendido tu alma a la compañía pero reconócelo: las Corporaciones gobiernan el mundo. Compran mercados, negocios, ejércitos y gobiernos. Lo que quieras, y sabes que quien controle las corporaciones controlará el mundo.
 
 ![](https://landmate.wordpress.com/wp-content/landmate/uploads/2025/10/0877f360-fb94-4252-a854-d1ed18318022.webp?w=740)

@@ -7,6 +7,8 @@ tags: ["CDM","The Witcher"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/05/clasicos-del-mazmorreo-logo.webp)
+
 Terminamos con la adaptación de los brujos a CDM.  
    
 Al iguales que la anterior, esta es una mecánica simplificada que intenta reflejar el espíritu del personaje y el juego, y que es una versión beta sin probar.

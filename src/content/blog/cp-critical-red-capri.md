@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 ### Adaptación de CAPRI (Proyecto Capricornio) para _Cyberpunk RED_
 
 En esta entrada traigo una adaptación al sistema Cyberpunk RED de **CAPRI** (Proyecto Capricornio), el constructo digital gestado por Arasaka que vimos en _Cyberpunk: Edgerunners 2_.

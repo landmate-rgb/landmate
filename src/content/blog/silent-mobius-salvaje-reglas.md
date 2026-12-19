@@ -7,6 +7,8 @@ tags: ["Rol","Savage Worlds","Silent Möbius"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/06/logo_mobius_salvaje.webp)
+
 > Para las partidas de Silent Möbius Salvaje emplearé las siguientes reglas:
 
 ## Lluvia ácida

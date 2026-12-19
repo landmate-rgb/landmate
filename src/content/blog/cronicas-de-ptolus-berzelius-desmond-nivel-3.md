@@ -7,6 +7,8 @@ tags: ["Crónicas","D&D","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/03/logo_ptolus.webp)
+
 # Personajes jugadores
 
 > Seguimos con las fichas de los personajes jugadores. En esta ocasión con la del arcano del grupo, que se hizo un Sorcerer. En 3.5 no eran una opción muy escogida, así que fue una pequeña sorpresa que optara por ellos y no por un mago.

@@ -7,6 +7,8 @@ tags: ["Jernhest","Rol","Savage Worlds"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/12/logo-sw-jernhest.webp)
+
 Tras una parada obligada por problemas técnicos (vamos, que se me han muerto primero el PC y después el portátil :-(( lo que ha provocado el parón del blog durante un mes), iremos retomando poco a poco la normalidad. Para ello seguiremos con la lista de ventajas. Para esta entrada abordaremos el grupo de las Profesionales.
 
 ## Profesionales

@@ -7,6 +7,8 @@ tags: ["5e","Campañas","D&D","OotDL","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/08/odyssey_of_the_dragonlords-e1796679171262.webp)
+
 En un mundo donde los dioses, titanes y otras entidades coquetean con los mortales, la mezcla de sangre élfica y humana parece casi intrascendente. Aunque los emparejamientos elfo/humano todavía son considerados un poco irresponsables, los semielfos que surgen de tales uniones no son sometidos a prejuicios porque las culturas de ambas especies aceptar con normalidad la promiscuidad.
 
 ![](/landmate/uploads/2025/03/geryons.webp)

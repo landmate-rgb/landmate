@@ -7,6 +7,8 @@ tags: ["Crónicas","D&D","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/03/logo_ptolus.webp)
+
 _Volvemos a recuperar entradas de etapas anteriores del blog, y que aparecieron inicialmente en otra plataforma. La de hoy fue publicada originalmente el 30 de julio de 2009, y el texto se reproduce de manera íntegra._
 
 > _Como pasa el tiempo, desde el 2007 no he escrito nada sobre Ptolus._

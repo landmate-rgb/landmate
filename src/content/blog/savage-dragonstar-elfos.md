@@ -7,6 +7,8 @@ tags: ["Dragonstar","Rol","Savage Worlds"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/11/savage-dragonstart-logo.webp)
+
 La expansión de las civilizaciones por la galaxia ha sido todo un desafío para los elfos. Su cultura venera la belleza y complejidad de la naturaleza y mantienen vínculos espirituales con sus planetas natales. Por ello en muchas ocasiones se oponen a la industrialización de los mundos del Imperio y abogan por un desarrollo sostenible. ![d6ef3a1e4ab795942080e0e9202727b6-d4k8xia](/landmate/uploads/2015/10/d6ef3a1e4ab795942080e0e9202727b6-d4k8xia.webp)Sus científicos han realizado grandes avances en el campo de la hidroponía, terraformación, ingeniería ambiental y la integración de los seres vivos con la tecnología. De hecho, sus naves de exploración son seres orgánicos creadas mediante la unión de ciencia y tecnología. Los elfos son altos, delgados y con orejas puntiagudas, y muy gráciles. La mayoría de ellos acaban viviendo más de 300 años.
 
 ### Elfos

@@ -7,6 +7,8 @@ tags: ["Rol","The Black Hack"]
 comments: []
 ---
 
+![](/landmate/uploads/2016/11/tbh-banner.webp)
+
 _La furia de la tormenta, la suave fuerza del sol matinal, la astucia del zorro, el poderío del oso; todo esto y más es lo que el druida puede controlar. No obstante, los practicantes de esta senda no afirman ser dueños de la naturaleza; según ellos, tal afirmación no es más que una leyenda contada por los habitantes de las ciudades. El druida no gana su poder controlando la naturaleza, sino fundiéndose con ella. Para los que se ganan la ira de éstos, tal distinción puede ser muy sutil._ Seguimos con la adaptación de clases de personaje de D&D a TBH, en esta ocasión con el druida, basado en una versión de [Ken Baumann](http://kenbaumann.com/).
 
 ## Druida

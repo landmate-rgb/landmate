@@ -7,6 +7,8 @@ tags: ["Dark Sun","Rol","Savage Worlds","Sol Oscuro"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/08/logo_soloscuro.webp)
+
 ![3bc5056](/landmate/uploads/2017/10/3bc5056.webp)Tras las razas disponibles, le toca el turno a las habilidades. Las habilidades de **Ciencia extraña**, **Ordenadores**, **Periodismo** y **Pilotar** no están disponibles. **Conducir** se aplica a los diversos carruajes, caravanas y vagones existentes en Athas. Con respecto a los idiomas, se aplica la regla de ambientación **Múltiples idiomas** (página 137 del manual básico de Savage Worlds). Dado que escribir es un conocimiento prohibido en Athas, todos los personajes comienzan con la desventaja menor de **Analfabeto**, aunque se pueden manejar con las matemáticas básicas (esencialmente, aritmética). La siguiente tabla muestra que idiomas pueden adquirirse, indicándose con un asterisco (\*) aquellos que son poco frecuentes, por lo que el DJ puede restringir su uso. En las ciudades estado existen variedades dialectales, pero en esencia es la lengua común.
 
 | Lenguaje | Usuarios |

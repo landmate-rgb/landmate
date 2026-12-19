@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logotipo-jurasia-cyber-warp.webp)
+
 En 1993, Ediciones Cronópolis publicó _Jurasia Time Warp 1_, un suplemento de _UNIVERSO, el Juego de Rol Multiambiental_. Su propuesta combinaba viajes en el tiempo, exploración prehistórica y supervivencia: una expedición humana había establecido una colonia en el Jurásico, donde la explotación de recursos y la convivencia con los grandes saurios habían dado lugar a una sociedad tan peligrosa como fascinante.
 
 Este suplemento sería el primero de una serie que abordaría los viajes en el tiempo y sus consecuencias, aunque por desgracía no verían la luz

@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Los personajes militares recorren toda la gama que abarca desde soldados profesionales de ejércitos nacionales hasta contratistas militares al servicio de un buen pagador.
 
 Un militar está acostumbrado a la disciplina castrense, a recibir y cumplir órdenes y al orden jerárquico del ejército. Le gusta vivir según una estructura ordenada, y no tiene problemas en acatar las órdenes de tus superiores.

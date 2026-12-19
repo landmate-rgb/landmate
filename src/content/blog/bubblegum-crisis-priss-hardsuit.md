@@ -7,6 +7,8 @@ tags: ["BGC","Bubblegum Crisis","Cyberpunk","Cyberpunk RED","Mecha","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/12/image_5413863d.webp)
+
 > Esta no es una entrada programada, pero me aburría esta tarde, así que me puse a revisar cosas para el blog. Y me dí cuenta que hacía tiempo que no publicaba un mecha. Así que de eso va esta entrada, un mecha (Hardsuit) de una de mis series favoritas, Bubblegum Crisis.
 > 
 > Para el apartado de reglas he escogido el reglamento de ACPAS de Cyberpunk RED, publicado en el suplemento Interface vol. 5

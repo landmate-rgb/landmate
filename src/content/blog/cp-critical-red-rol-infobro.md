@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Los corredores de información (o Info Bro) son uno de los comerciantes de las calles más misteriosos y reputados. Su trabajo es saber cosas. Cosas importantes y no tanto. Cosas actualizadas (el futuro es rápido y lo que sabías ayer puede no tener valor hoy). El negocio requiere de muchos contactos e informadores de alto y medio nivel (nadie paga mucho por saber qué les pasa a los don nadie de barrio) y de una red estructurada de recogida, análisis y búsqueda de info. Que te cuelen un fake puede acabar con tu reputación o incluso algo peor dependiendo de a quién afecte. Los mejores InfoBro se especializan en un tema o región: industria de seguridad, tecnología de vanguardia, política, corporaciones, etc. Los Corredores de información son más parecidos a un Periodista o a un Espía que a un Traficante de drogas.
 
 [![](/landmate/uploads/2026/07/infobro.webp)](/landmate/uploads/2026/07/infobro.webp)

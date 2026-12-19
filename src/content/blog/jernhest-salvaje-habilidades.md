@@ -7,6 +7,8 @@ tags: ["Jernhest","Rol","Savage Worlds"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/12/logo-sw-jernhest.webp)
+
 Tras las razas disponibles, le toca el turno a las habilidades. La habilidades de **Fe, Psiónica** y **Ordenadores** no están disponibles. **Ciencia Extraña** se denomina **Arcanotecnología** (aunque funciona de manera similar).
 
 ### Conocimientos

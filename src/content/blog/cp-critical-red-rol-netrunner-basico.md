@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 A los tres años tus padres te compraron un viejo Apple IV GS con monitor Radius 241 y tu vida cambió. En quinto curso, ya dominabas cualquier problema que pudiera darte la capacidad de la computadora del laboratorio de la escuela. Usabas C y META-LINGUA para penetrar en los ordenadores y cambiar tu nota. Cuando tenías trece años, moviste el dinero suficiente desde cuantas desprotegidas del banco TransAmericano para financiar tus primeros conectores interface.
 
 [![](/landmate/uploads/2026/08/netrunner.webp)](/landmate/uploads/2026/08/netrunner.webp)

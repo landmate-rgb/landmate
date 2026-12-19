@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logotipo-jurasia-cyber-warp.webp)
+
 # Un mundo al borde del colapso
 
 La Cuarta Guerra Corporativa terminó, pero sus consecuencias siguen presentes en todos los rincones del planeta. Las ciudades arrasadas, las infraestructuras destruidas y las regiones contaminadas son solo una parte de su legado. Durante el conflicto, la guerra alcanzó también el espacio cercano a la Tierra. Los enfrentamientos orbitales dejaron tras de sí una enorme cantidad de satélites destruidos, restos de estaciones y fragmentos de armamento que convirtieron la órbita terrestre en un territorio peligroso y prácticamente inutilizable.

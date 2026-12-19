@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Cada día te levantas con un arma en la mano, que seguramente ya no es de carne y hueso. Te levantas un día más para trabajar, ya sea como un guardaespaldas, sicario por cuenta propia o como uno de los cibersoldados de las corporaciones. Sea como sea, eres una de las máquinas de combate de élite de la Era del Rojo.
 
 [![](/landmate/uploads/2026/08/cyberpunk-2077-male-character-v.webp)](/landmate/uploads/2026/08/cyberpunk-2077-male-character-v.webp)

@@ -7,6 +7,8 @@ tags: []
 comments: [{"author":"sayko2k20","date":"2026-11-18 20:07:55","content":"<!-- wp:paragraph -->\n<p>feliz cumplentradas!</p>\n<!-- /wp:paragraph -->"},{"author":"AlfonsoG","date":"2026-11-19 08:26:44","content":"<!-- wp:paragraph -->\n<p>¡Muchas felicidades!</p>\n<!-- /wp:paragraph -->"},{"author":"lobo de piedra","date":"2026-11-19 17:05:08","content":"Felicidades. Un gran blog, mucho contenido util, de muy distintos juegos y muy bien presentado. Uno de los pocos blogs de donde me hago copy pastes a world 🙂 Que nunca desaparezcan los blogs¡¡"},{"author":"Rafael Pardo","date":"2026-11-21 14:51:01","content":"Gracias! He tardado en ver tu comentario un poco porque no estoy acostumbrado a recibirlos!\n\nMe alegra que encuentres algo que te sirva. De vez en cuándo publico documentos de recopilación en la sección de descargas, por su te sirven de ayuda"}]
 ---
 
+![](/landmate/uploads/2026/11/image_92ad3895.webp)
+
 # Celebrando 11 años de rol y el futuro de Cyberpunk RED
 
 Ayer mismo alcancé una cifra redonda y muy especial en el blog: las **700 entradas publicadas**. Hoy, con la **701**, quiero aprovechar el momento para dedicarle una entrada para celebrarlo con vosotros.

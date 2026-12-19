@@ -7,6 +7,8 @@ tags: ["Crónicas","D&D","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/03/logo_ptolus.webp)
+
 _Volvemos a recuperar entradas de etapas anteriores del blog, y que aparecieron inicialmente en otra plataforma. La de hoy fue publicada originalmente el 14 de junio de 2007, y el texto se reproduce de manera íntegra._
 
 > Antes de empezar, he de realizar un apunte: Originalmente la aventura no se jugó en tantas sesiones como parece en un principio. Para evitar que las entradas del blog sea muy grandes, he decidido dividirlas para que la lectura sea más práctica.

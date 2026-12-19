@@ -7,6 +7,8 @@ tags: ["Dark Sun","Rol","Savage Worlds"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/08/logo_soloscuro.webp)
+
 ![shoanti\_female\_by\_nemanja\_s-d86xsnk](/landmate/uploads/2017/10/shoanti_female_by_nemanja_s-d86xsnk.webp)Athas es un mundo fantástico, pero que se puede jugar usando solamente las reglas del manual básico con pocos cambios. En esta entrada veremos que ajustes se deben realizar en las ventajas. También incluyo ventajas nuevas, aunque sin ser excesivas en cantidad, para no complicar demasiado el juego. No todas las ventajas de Trasfondo arcano son adecuadas para Athas, las recomendadas son las siguientes:
 
 *   Trasfondo Arcano: Alquimista

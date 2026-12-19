@@ -7,6 +7,8 @@ tags: ["5e","Campañas","D&D","OotDL","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/08/odyssey_of_the_dragonlords-e1796679171262.webp)
+
 Los elfos son un recuerdo viviente de la era primigenia. Cuando el mundo era joven y los titanes caminaban por la tierra, el esplendor de las grandes civilizaciones élficas coronaba la tierra. Ahora solo quedan ruinas. Las blancas agujas de Escila, joya del mar, se han perdido bajo las olas, mil secretos se ahogaban. Los grandes templos y pirámides de la maldita Nys están secos como huesos bajo el sol, sepultados por la arena y los vientos de un desierto lejano.
 
 ![](/landmate/uploads/2025/09/female-half-elf-sorcerer-white-robes.webp)

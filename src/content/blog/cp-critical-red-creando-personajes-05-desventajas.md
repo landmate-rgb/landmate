@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Un mecanismo para obtener más puntos de habilidad para la creación de personajes es la adquisición de Desventajas, problemas o situaciones de índole social, mental, físico o emocional que definen y encuadran al personaje; tan sólo hay que relacionarlas con sucesos de la vida anterior del PJ. Las Desventajas varían según cada estilo de campaña, pero en general se definen en base a su Frecuencia, Intensidad e Importancia.
 
 ### FRECUENCIA.

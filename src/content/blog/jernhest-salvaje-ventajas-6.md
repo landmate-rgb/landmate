@@ -7,6 +7,8 @@ tags: ["Jernhest","Rol","Savage Worlds"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/12/logo-sw-jernhest.webp)
+
 Llegamos al final de las entradas dedicadas a la ventajas, con el último grupo, las Sociales.
 
 ## Sociales

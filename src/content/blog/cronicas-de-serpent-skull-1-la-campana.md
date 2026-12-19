@@ -7,6 +7,8 @@ tags: ["Campañas","Crónicas","Pathfinder","Rol","Serpent Skull"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/05/serpent_s_skull_banner.webp)
+
 _Seguimos recuperando entradas que permanecían desaparecidas. En esta serie se recogen las crónicas de un grupo de aventureros a lo largo de la Adventure Path: Serpent Skull._
 
 * * *

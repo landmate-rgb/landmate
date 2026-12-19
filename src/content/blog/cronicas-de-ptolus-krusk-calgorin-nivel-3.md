@@ -7,6 +7,8 @@ tags: ["Crónicas","D&D","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/03/logo_ptolus.webp)
+
 # Personajes jugadores
 
 > El druida ha sido siempre una clase de personaje "marginada" en cierta medida. muchos aducen que es un personaje cuya única razón de ser es vivir en los bosques. Por eso me llama la atención que un jugador haya decido darle una oportunidad a esta clase, teniendo en cuenta que la mayor parte de las partidas tendrán lugar en un entorno urbano. Esta decisión puede proporcionar al grupo de juego una experiencia muy rica y gratificante, por lo que espero que contribuya a que la partida sea memorable.

@@ -7,6 +7,8 @@ tags: ["5e","Campañas","D&D","OotDL","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/08/odyssey_of_the_dragonlords-e1796679171262.webp)
+
 _«Los dioses envidian a los mortales porque somos efímeros, y cada momento puede ser el último. Por eso la gloria de quien elige la senda del héroe perdura cuando incluso los imperios y las estrellas se han convertido en polvo.»_ — **Anónimo**
 
 Las tierras de Thylea no conceden su gracia a los transeúntes ni reservan sus leyendas para quienes buscan mera fortuna. Quienes caminan por este mundo no son simples aventureros; son figuras marcadas antes de su primer aliento por el hilo de las Moiras, orquestadas por las profecías del Oráculo y observadas con celo por los Cinco Dioses y los Titanes del pasado.

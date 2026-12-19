@@ -7,6 +7,8 @@ tags: ["Dragonstar","Rol","Savage Worlds"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/11/savage-dragonstart-logo.webp)
+
 _Retomo una conversión que tenía abandonada, Dragonstar. Tengo que decir que con el manual básico de [Savage Worlds](http://htpublishers.es/producto/savage-worlds/) y la [Guía de Género de Ciencia Ficción](http://htpublishers.es/producto/guia-ciencia-ficcion/), se tiene prácticamente todo lo necesario a niveles de reglas, pues esta es una ambientación que emplea el D&D 3.0 de base, con pocos cambios. Pero siempre se puede personalizar un poco más, así que vamos con la principal religión del Imperio Dragón._
 
 ## Religión en el Imperio Dragón

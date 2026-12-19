@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Las Bōsōzoku son una tipo de carreras callejeras ilegales originarias de Japón, pero que han llegado a las principales ciudades de Norteamérica. Se trata de una competición encarnizada que suele implicar el uso de la violencia en una carrera en la que todo vale. Los motoristas bōsōzoku tienen un talento y una audacia extraordinarios. Su vida transcurre entre la fama clandestina, el peligro y la apasionada persecución de la victoria entre los brillantes neones de la ciudad.
 
 ![](/landmate/uploads/2025/03/drun.webp)

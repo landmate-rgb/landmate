@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 En 2018, una Inteligencia Artificial salvaje provocó el descarrilamiento de un supertren a 300 km/h. Este accidente mató o hirió a más de 3.000 personas, y causó daños materiales por un total de 25 millones de euros. A finales de este mismo año, un sabotaje por otra IA causó un apagón del sector Atlantis de la World-Net. Las pérdidas fueron elevadísimas, tanto de datos como en euros. Y esto sólo era el comienzo, ya que las incidencias no hacían más que aumentar.
 
 Para combatir esta amenaza comenzaron a surgir netrunners especializados, primero dentro de las corporaciones y Netwatch, a los que se sumaron operadores independientes, ya que la caza de IAs salvajes se convirtió en un lucrativo negocio en 2020.

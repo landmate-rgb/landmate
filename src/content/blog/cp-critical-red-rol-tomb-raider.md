@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 El DataKrash de 2022 infectó a casi el 80 de la red en pocos meses, paralizando su tráfico, provocando perdidas billonarias a las corporaciones en las bolsas, millones de archivos de datos se corrompieron, y numerosas inteligencias artificiales, incluyendo las militares, se liberaron y se convirtieron en peligrosas entidades.
 
 [![](/landmate/uploads/2026/11/tomb_raider_cp.webp)](/landmate/uploads/2026/11/tomb_raider_cp.webp)

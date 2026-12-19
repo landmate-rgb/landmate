@@ -7,6 +7,8 @@ tags: ["Rol","Savage Worlds","Silent Möbius"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/06/logo_mobius_salvaje.webp)
+
 En el 2029 la ciencia ha mostrado que es capaz de romper barreras que se creían imposibles en las décadas precedentes. El desarrollo de la fusión nuclear proporciona una fuente de energía barata y eficiente que ha eliminado la mayoría de los usos de los combustibles fósiles. La colonización del sistema solar ha dado sus primeros pasos, gracias no solo al acceso a la fusión nuclear, sino al uso extensivo de _megadynes_, androides capaces de realizar enormes esfuerzos y muy empleados en la construcción. De su tecnología se deriva la empleada en miembros prostéticos. Los ordenadores están aún más presentes, con el desarrollo del **Espacio Lógico**, la red que ha reemplazado a Internet, y que permite una interacción absoluta en sus entornos virtuales, ya sea con implantes neuronales o con grandes terminales de inmersión. Un nuevo campo de trabajo es la tecnología de inducción de gravedad. Durante años motivo de estudio teórico, se ha avanzado en la manipulación de esta fuerza elemental hasta el punto que ya hay aplicaciones prácticas. Los spinners de la policía emplean la inducción de gravedad para controlar la altitud (aunque para propulsión recurren a motores convencionales), mientras que los Gravitones han convertido la gravedad en un arma. ![SilentMobiusMovie4](/landmate/uploads/2018/07/silentmobiusmovie4.webp)
 
 ## Cibernética

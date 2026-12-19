@@ -7,6 +7,8 @@ tags: ["5e","Campañas","D&D","OotDL","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/08/odyssey_of_the_dragonlords-e1796679171262.webp)
+
 Los titanes son entidades volubles, caprichosas, especialmente Lutheria, la dama de los sueños. A ella es raro que se le adore, aunque le dedican numerosos festivales, a los que en ocasiones presta atención. Con motivo del solsticio de invierno, una comunidad rural en las lindes del Viejo Bosque celebró un gran festín, que llamó la atención de la Dama de los Sueños. El pueblo era conocido en la comarca por la calidad de los tapices de sus tejedores, algo que Lutheria apreciaría con sus propios ojos. Prendada con la fineza de su trabajo, se presentó al día siguiente al jefe del poblado, al que encargó que realizasen una serie de grandes tapices para decorar un templo de su esposo, Sydon.
 
 ![](/landmate/uploads/2025/03/araknes_00.webp)

@@ -7,6 +7,8 @@ tags: ["Jernhest","Rol","Savage Worlds"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/12/logo-sw-jernhest.webp)
+
 Los goblins suelen ser infravalorados –al igual que los medianos– debido a su escasa fuerza y tamaño, sin embargo suelen compensarlo con un amplio número. Aunque el pensamiento generalizado es que los goblins son una raza autóctona de Malorn, como los orcos y otros humanoides, estos pequeños seres pueden hallarse en territorios tan distantes como Kian Se o Boldak, y sus culturas difieren tanto entre ellas como lo hacen esos mismos territorios. Tras el Ragnarök y la muerte de Molek, los goblins se vieron atrapados entre las diferentes razas y decidieron seguir ocultos en las cavernas mientras el resto de humanoides se asentaban en las llanuras. Poseen una gran destreza manual e inteligencia, lo que les ha permitido sobrevivir en un mundo tan duro como es Korn. Es habitual verlos como comerciantes en todas las regiones, pero no es extraño encontrar un alquimista en Kian Se o un ingeniero goblin boldako. Estos humanoides pueden variar de tonalidad entre un verde brillante a un tono de marrón similar al barro. A menudo presentan protuberancias óseas similares a los callos de otras especies, que protegen su sensible piel del desgaste continuo. ![goblin-1](/landmate/uploads/2018/02/goblin-1.webp)
 
 ## Goblins

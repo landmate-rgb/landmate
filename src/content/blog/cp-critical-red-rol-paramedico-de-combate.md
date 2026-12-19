@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 La atención médica llevaba décadas privatizada, pero el siglo XXI trajo un nuevo servicio al mercado, los médicos de respuesta rápida, sin importar el lugar dónde se encuentre el paciente. Aunque en algunos lugares aún es un servicio público, en la mayoría está privatizados, siendo Trauma Team International (TTI) una de las corporaciones más notables en este campo.
 
 [![](/landmate/uploads/2026/09/paramedic.webp)](/landmate/uploads/2026/09/paramedic.webp)

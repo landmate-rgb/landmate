@@ -7,6 +7,8 @@ tags: ["animé","CP2020","Cyberpunk 2020","Ghost in the Shell","GITS","Interlock
 comments: []
 ---
 
+![](/landmate/uploads/2018/08/gitsschrift.webp)
+
 > A pesar de que todo el planeta este cubierto por galerías comerciales y por luces electrónicas que giran vertiginosamente, este futuro inmediato no está, todavía, tan informatizado como para hacer desaparecer pueblos y naciones...
 > 
 > En un rincón de Asia, existe un extraño amasijo de empresas: Japón

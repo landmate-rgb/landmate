@@ -7,6 +7,8 @@ tags: ["Rol","Savage Worlds","Silent Möbius"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/06/logo_mobius_salvaje.webp)
+
 Silent Möbius es una ambientación de corte ciberpunk, que admite numerosos conceptos de personaje. Sin duda, una elección muy atractiva es ser un miembro del AMP, aunque en las calles de las megalópolis tienen cabida todo tipo de personajes: cínicos mercenarios, corporativos desencantados, traficantes de cualquier cosa (incluso viva), cíborgs en busca de su propia identidad, magos que se venden al mejor postor…
 
 A grandes rasgos la creación de personajes sigue la línea del manual básico de Savage Worlds, con unos pequeños cambios que veremos en este apartado

@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Están manipulando la verdad y tú vas a pararlos. Alguien tienen que hacerlo. Las corporaciones gobiernan el mundo. Vierten residuos tóxicos, desestabilizan economías y cometen todo tipo de delitos con total impunidad. El gobierno no los parará. Ellas controlan al gobierno. Lo único que existe entre las corporaciones y el dominio del mundo son los periodistas… Y tú eres uno de ellos.
 
 [![](/landmate/uploads/2026/10/cyberpunk-reporter.webp)](/landmate/uploads/2026/10/cyberpunk-reporter.webp)

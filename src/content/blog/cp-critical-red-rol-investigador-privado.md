@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Ya trabajes para una gran firma de seguridad profesional, o en una oficina con una sola habitación en un podrido edificio grisáceo, tu trabajo es descubrir cosas que otras personas quieren ocultar. No tienes el apoyo del que dispone la policía, y no tienes apoyo del que dispone la policía, y no tienes ninguna autoridad real, así que tienes que sobrevivir usando tu ingenio, y seguir tus corazonadas. Quizá seas leal a tu cliente, quizá a tus compañeros, quizá al dinero; y quizá te importe de verdad la justicia.
 
 [![](/landmate/uploads/2026/07/spasmolytic-a-cyberpunk-portrait-mike-fudge.webp)](/landmate/uploads/2026/07/spasmolytic-a-cyberpunk-portrait-mike-fudge.webp)

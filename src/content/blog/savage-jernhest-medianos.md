@@ -7,6 +7,8 @@ tags: ["Jernhest","Rol","Savage Worlds"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/12/logo-sw-jernhest.webp)
+
 El progreso aporta mucho a toda sociedad, aunque en ocasiones se construye sobre las espaldas de los más desafortunados. En Alania se puede decir que han sido los medianos los que han llevado la peor parte. Gente de campo, el Ragnarök destruyo su espíritu, y se volvieron vulnerables, recurriendo a los humanos para sobrevivir. Sus comunidades han ido desapareciendo, engullidas por el progreso, y sus habitantes, forzados a trasladarse a ciudades donde viven hacinados cómo conejos. La mayoría son trabajadores de las factorías, virtualmente esclavos, ya que cobran la mitad que un humano, y lo poco que ganan lo gastan para una vida de miseria. Realizan trabajos difíciles o peligrosos, antes reservados para niños. Por ello, muchos recurren a la mendicidad o a la caridad para sobrevivir, o directamente, al robo y una vida de criminales. ![Charles-Dickens-Food-and-Drink](/landmate/uploads/2018/02/charles-dickens-food-and-drink.webp)
 
 ## Medianos

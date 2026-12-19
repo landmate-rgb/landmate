@@ -7,6 +7,8 @@ tags: ["Jernhest","Rol","Savage Worlds"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/12/logo-sw-jernhest.webp)
+
 Tras la lista de Desventajas, le toca a las Ventajas. Por un lado veremos aquellas del manual básico que no están disponibles, y por otro, las nuevas ventajas de la ambientación. Para estas últimas, voy a dividir la lista por grupos, para que las entradas no sean muy extensas. Comenzamos con las de Combate.
 
 ## Ventajas no disponibles

@@ -7,6 +7,8 @@ tags: ["D&D","Eberron","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/08/logo_eberron.webp)
+
 _Tras los personajes de los jugadores, vamos ahora con dos No jugadores que tendrían mucho peso durante la campaña. En primer lugar tenemos una artífice que no figuraba en la aventura original, pero que adquirirá un papel relevante con el paso del tiempo._
 
 # Eladryn d'Cannith

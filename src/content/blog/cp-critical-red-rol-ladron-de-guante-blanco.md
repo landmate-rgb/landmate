@@ -7,6 +7,8 @@ tags: ["Cyberpunk","Cyberpunk RED","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2026/11/logo_critical_cuadrado-e1796299387466.webp)
+
 Eres el chico que de niño siempre robaba de la cartera de papá y te gustaba. A medida que crecías, comenzaste a robar cosas cada vez más grandes: televisores, equipos de música, cubiertos, ordenadores. Simplemente no fue suficiente. Entonces, algún tonto hizo una apuesta para robar un cuadro de la casa de un pez gordo de una empresa y aceptaste. Te escabulliste mientras celebraban una fiesta, te disfrazaste de invitado y te dirigiste silenciosamente al piso superior donde estaba la pintura. Lo bajaste por la ventana y huiste a la noche. Todavía recuerdas la emoción del peligro y el arte de no ser atrapado, lo que te enganchó.
 
 [![](/landmate/uploads/2026/07/ladron_k3u4c32_.webp)](/landmate/uploads/2026/07/ladron_k3u4c32_.webp)

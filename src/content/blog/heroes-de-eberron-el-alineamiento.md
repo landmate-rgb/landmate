@@ -7,6 +7,8 @@ tags: ["D&D","Eberron","Rol"]
 comments: [{"author":"German","date":"2017-10-31 20:19:50","content":"Yo tambien lo veo necesario. De hecho en otros juegos como Warhammer o Stormbringer para saber si te encuentras “en paz” con tu dios tienes que seguir una serie de preceptos mucho mas dificiles de controlar que el alineamiento. En D&amp;D el alineamigeto si es util"}]
 ---
 
+![](/landmate/uploads/2017/08/logo_eberron.webp)
+
 ## Hasta que punto es necesario el Alineamiento
 
 _Definición de alineamiento: La moral y actitud general de un personaje esta representada por su alineamiento: Legal bueno, neutral bueno, caótico bueno, Legal neutral, neutral, caótico neutral, legal malvado, neutral malvado, o caótico malvado._ El Alineamiento es una herramienta para desarrollar la identidad del personaje. no debe tomarse como un corsé para restringir a tu personaje. Cada alineamiento representa un amplio espectro de tipos de personalidad o de filosofías personales, por lo que dos personajes del mismo alineamiento pueden ser completamente diferentes entre si.

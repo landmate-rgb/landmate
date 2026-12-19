@@ -7,6 +7,8 @@ tags: ["Star Wars","The Black Hack"]
 comments: []
 ---
 
+![](/landmate/uploads/2017/02/wookie_mechanic.webp)
+
 _Continuamos con una clase para Star Hack, adaptando y traduciendo la de Tech Specialist publicada en el blog [Wrath of Zombie](https://wrathofzombie.wordpress.com/2016/12/30/the-tech-specialist-sci-fi-or-star-wars-classes-for-black-hack/)_ Los técnicos, también llamados tecnos, techs o mecánicos, son personas hábiles en fabricar, reparar y entender tecnología. Casi todas las áreas urbanas tienen técnicos en fábricas, tiendas y estaciones espaciales, y sólo las civilizaciones más primitivas carecen de ellos.
 
 ## Técnico

@@ -7,6 +7,8 @@ tags: ["13th Age","D&D","Reinos Olvidados","Rol"]
 comments: []
 ---
 
+![](/landmate/uploads/2015/04/logo_reinos_olvidados.gif)
+
 _Hace ya bastante tiempo comencé con una adaptación de los iconos de 13th Age a Reinos Olvidados, con el objetivo de emplearlos en una campaña de D&D 5ed. Dicha campaña no pasó de la primera aventura (The lost mines of Phandelver), por lo que quedó en el aire esta adaptación. A ver si con esta entrada y una futura remediamos esto._
 
 *   _[Reglas e Iconos Heroicos](https://landmate.wordpress.com/2015/04/08/iconos-de-los-reinos-olvidados/)_

@@ -7,6 +7,8 @@ tags: ["CDM","OSR","Pobladores de un Dios Muerto"]
 comments: []
 ---
 
+![](/landmate/uploads/2018/05/clasicos-del-mazmorreo-logo.webp)
+
 Un abejo es un insectoide con aspecto de abeja. Tiene un cuerpo amarillo y negro, dos patas, cuatro brazos, antenas y un aguijón. Aunque parecen tener dos ojos grandes, los abejos tienen en realidad un total de cinco ojos.
 
 Aunque es raro ver a un abejo fuera de su colonia, algunos se atreven a emprender aventuras en la Tierra del Dios Muerto. Sus motivos pueden incluir el ansia de riqueza o fama, cumplir una promesa o sobrevivir tras ser exiliado de su colonia.
