@@ -13,7 +13,7 @@ const catPosts = allPosts.filter(post => post.data.categories.includes("Clásico
     {catPosts.length > 0 && (
       <div class="mosaic-grid">
         {catPosts.map(post => {
-          const imgMatch = post.body.match(/![[^]]*](([^)s]+)/);
+          const imgMatch = post.body.match(/!\[[^\]]*\]\(([^)\s]+)/);
           const thumb = imgMatch ? imgMatch[1] : null;
           return (
             <a href={`/landmate/blog/${post.id}`} class="mosaic-card">
