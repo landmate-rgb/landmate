@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getPublishedPosts } from '../../utils/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPublishedPosts();
+  const map = new Map<string, typeof posts>();
+  for (const post of posts) {
+    const year = String(post.data.pubDate.getFullYear());
+    if (!map.has(year)) map.set(year, []);
+    map.get(year)!.push(post);
+  }
+  return [...map.entries()].map(([year, yearPosts]) => ({
+    params: { year },
+    props: { year, posts: yearPosts },
+  }));
+}
+
+const { year, posts } = Astro.props;
+---
+
+<BaseLayout title={`Archivo ${year} — El rincón del Landmate`}>
+  <div class="post-card">
+    <h2>Archivo del año {year} ({posts.length} entradas)</h2>
+    <ul class="clean-list">
+      {posts.map((p: any) => (
+        <li>
+          <a href={`/landmate/blog/${p.id}`}>{p.data.title}</a>
+          <span class="count">{p.data.pubDate.toLocaleDateString('es-ES')}</span>
+        </li>
+      ))}
+    </ul>
+  </div>
+</BaseLayout>

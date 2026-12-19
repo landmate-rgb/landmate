@@ -1,0 +1,59 @@
+---
+import { render } from 'astro:content';
+import Giscus from '../../components/Giscus.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getPublishedPosts, slugifyTerm } from '../../utils/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPublishedPosts();
+  return posts.map((post) => ({
+    params: { slug: post.id },
+    props: { post },
+  }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+---
+
+<BaseLayout title={`${post.data.title} — El rincón del Landmate`}>
+  <article class="post-card">
+    <h1>{post.data.title}</h1>
+    <div class="post-meta">
+      Publicado el {post.data.pubDate.toLocaleDateString('es-ES', { year: 'numeric', month: 'long', day: 'numeric' })}
+      {post.data.categories.length > 0 && (
+        <> · Categorías: {post.data.categories.map((c, i) => (
+          <><a href={`/landmate/categoria/${slugifyTerm(c)}`}>{c}</a>{i < post.data.categories.length - 1 ? ', ' : ''}</>
+        ))}</>
+      )}
+    </div>
+
+    <div class="prose">
+      <Content />
+    </div>
+
+    {post.data.tags.length > 0 && (
+      <div class="tag-cloud" style="margin-top: 1.5rem;">
+        <strong>Etiquetas:</strong>
+        {post.data.tags.map((t) => (
+          <a href={`/landmate/etiqueta/${slugifyTerm(t)}`} class="tag-pill">{t}</a>
+        ))}
+      </div>
+    )}
+
+    <section class="comments-box">
+      {post.data.comments.length > 0 && (
+        <div>
+          <h3>Comentarios archivados ({post.data.comments.length})</h3>
+          {post.data.comments.map((c) => (
+            <div class="archived-comment">
+              <div class="post-meta"><strong>{c.author}</strong> · {c.date}</div>
+              <p style="margin: 0;">{c.content}</p>
+            </div>
+          ))}
+        </div>
+      )}
+      <Giscus />
+    </section>
+  </article>
+</BaseLayout>

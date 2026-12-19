@@ -1,0 +1,20 @@
+---
+title: "FN Five-SeveN para Rol Negro y First Contact"
+pubDate: 2015-06-09T20:00:00.000Z
+draft: false
+categories: ["First Contact","Sistema Sombra"]
+tags: ["d6","FCX","Rol","Rol Negro"]
+comments: []
+---
+
+La casa belga FN Herstal es la artífice de su diseño y fabricación. Con estructura de polímero y su diseño ergonómico, es una de las armas más ligeras, fiables y fáciles de manejar que el mercado actual nos puede ofrecer. Su nombre viene de su calibre poco común, un 5.7x28 mm. Con un retroceso muy por debajo de la media y una mayor potencia de fuego, con capacidad de penetración en chalecos antibalas clase IIIA hasta 50 metros. \[caption id="" align="aligncenter" width="512"\][![FN5701](//upload.wikimedia.org/wikipedia/commons/thumb/2/23/FN5701.jpg/512px-FN5701.jpg)](http://commons.wikimedia.org/wiki/File%3AFN5701.jpg "By ROG5728 (Own work) [CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0)], via Wikimedia Commons") FN Five-SeveN\[/caption\]Esta arma hace su aparición a finales de los 80 debido a la llamada de la OTAN por encontrar armas con capacidad de penetración de blindaje debido al aumento del uso de estos dispositivos de defensa. Como consecuencia vieron la luz dos armas con idéntico calibre, la FN Five-seveN y el FN P90. El cartucho estándar para este arma es el SS190 con una velocidad de salida de 650 metros por segundo lo que le confiere su capacidad de penetración. El uso de este tipo de munición es exclusivo de fuerzas militares y policíacas. También para uso policial y militar existen los modelos SS191 con bala trazadora y SS193 con proyectil subsónico. Para versiones de uso civil se puede encontrar munición tipo SS195 de punta hueca, SS196 con punta expansiva color rojo y SS197 con punta expansiva color azul. Entre sus partidarios y usuarios encontramos la GNA argentina, múltiples grupos militares y policiales belgas, las fuerzas especiales de Chipre, Fuerzas Armadas españolas, el servicio secreto de EE.UU, equipos SWAT de EE.UU, y multitud de equipos de fuerzas especiales en Latinoamérica. De esta pistola se pueden señalar sus cuatro versiones: la Five-seveN DAO, exclusivamente de doble acción pero sin seguro manual; la Five-seveN Tactical, de doble acción y acción simple y que incluye seguro manual; la Five-seveN IOM (Individual Officer's Model) similar al modelo Tactical, pero con un seguro de cargador, raíl táctico y sistema de miras traseras ajustables; y la Five-seveN USG, similar a la IOM pero con empuñadura mejorada.
+
+### Características técnicas (Rol Negro)
+
+<table><tbody><tr><td width="142"><strong>Nacionalidad</strong></td><td width="331">Belga</td></tr><tr><td width="142"><strong>En servicio</strong></td><td width="331">2000-presente</td></tr><tr><td width="142"><strong>Tipo</strong></td><td width="331">Semiautomática</td></tr><tr><td width="142"><strong>Longitud</strong></td><td width="331">208 mm.</td></tr><tr><td width="142"><strong>Longitud del cañón</strong></td><td width="331">122 mm.</td></tr><tr><td width="142"><strong>Peso</strong></td><td width="331">- Vacía: 617 g.</td></tr><tr><td width="142"><strong>&nbsp;</strong></td><td width="331">- Cargada: 744 g.</td></tr><tr><td width="142"><strong>Munición</strong></td><td width="331">5,7x28 mm.</td></tr><tr><td width="142"><strong>Sistema de disparo</strong></td><td width="331">recarga accionada por acción de retroceso retardado</td></tr><tr><td width="142"><strong>CdF</strong></td><td width="331">2</td></tr><tr><td width="142"><strong>Retroceso</strong></td><td width="331">N</td></tr><tr><td width="142"><strong>Daño</strong></td><td width="331">II+5 (Impacto: -3)</td></tr><tr><td width="142"><strong>Cargador</strong></td><td width="331">10/20/30</td></tr></tbody></table>
+
+### Características técnicas (First Contact)
+
+<table><tbody><tr><td width="142"><strong>Calibre</strong></td><td width="331">5'7 x 28mm</td></tr><tr><td width="142"><strong>Capacidad</strong></td><td width="331">10/20/30</td></tr><tr><td width="142"><strong>Daño</strong></td><td width="331">4D</td></tr><tr><td width="142"><strong>Precio</strong></td><td width="331">Moderado</td></tr></tbody></table>
+
+,

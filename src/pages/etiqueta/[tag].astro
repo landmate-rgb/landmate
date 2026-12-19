@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getPublishedPosts, slugifyTerm } from '../../utils/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPublishedPosts();
+  const map = new Map<string, { name: string; posts: typeof posts }>();
+  for (const post of posts) {
+    for (const t of post.data.tags) {
+      const slug = slugifyTerm(t);
+      if (!map.has(slug)) map.set(slug, { name: t, posts: [] });
+      map.get(slug)!.posts.push(post);
+    }
+  }
+  return [...map.entries()].map(([tag, data]) => ({
+    params: { tag },
+    props: { name: data.name, posts: data.posts },
+  }));
+}
+
+const { name, posts } = Astro.props;
+---
+
+<BaseLayout title={`Etiqueta: ${name} — El rincón del Landmate`}>
+  <div class="post-card">
+    <h2>Etiqueta: {name} ({posts.length})</h2>
+    <ul class="clean-list">
+      {posts.map((p: any) => (
+        <li>
+          <a href={`/landmate/blog/${p.id}`}>{p.data.title}</a>
+          <span class="count">{p.data.pubDate.toLocaleDateString('es-ES')}</span>
+        </li>
+      ))}
+    </ul>
+  </div>
+</BaseLayout>

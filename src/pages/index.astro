@@ -1,0 +1,61 @@
+---
+import { render } from 'astro:content';
+import Giscus from '../components/Giscus.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getPublishedPosts, slugifyTerm } from '../utils/posts';
+
+const allPosts = await getPublishedPosts();
+const latestPost = allPosts[0];
+const { Content } = latestPost ? await render(latestPost) : { Content: null };
+---
+
+<BaseLayout title="El rincón del Landmate">
+  {latestPost && Content && (
+    <article class="post-card">
+      <h1><a href={`/landmate/blog/${latestPost.id}`}>{latestPost.data.title}</a></h1>
+      <div class="post-meta">
+        Publicado el {latestPost.data.pubDate.toLocaleDateString('es-ES', { year: 'numeric', month: 'long', day: 'numeric' })}
+        {latestPost.data.categories.length > 0 && (
+          <> · Categorías: {latestPost.data.categories.map((c, i) => (
+            <><a href={`/landmate/categoria/${slugifyTerm(c)}`}>{c}</a>{i < latestPost.data.categories.length - 1 ? ', ' : ''}</>
+          ))}</>
+        )}
+      </div>
+
+      <div class="prose">
+        <Content />
+      </div>
+
+      {latestPost.data.tags.length > 0 && (
+        <div class="tag-cloud" style="margin-top: 1.5rem;">
+          <strong>Etiquetas:</strong>
+          {latestPost.data.tags.map((t) => (
+            <a href={`/landmate/etiqueta/${slugifyTerm(t)}`} class="tag-pill">{t}</a>
+          ))}
+        </div>
+      )}
+
+      <section class="comments-box">
+        {latestPost.data.comments.length > 0 && (
+          <div>
+            <h3>Comentarios archivados ({latestPost.data.comments.length})</h3>
+            {latestPost.data.comments.map((c) => (
+              <div class="archived-comment">
+                <div class="post-meta"><strong>{c.author}</strong> · {c.date}</div>
+                <p style="margin: 0;">{c.content}</p>
+              </div>
+            ))}
+          </div>
+        )}
+        <Giscus />
+      </section>
+    </article>
+  )}
+
+  {allPosts.length > 1 && (
+    <nav class="pagination">
+      <span>Mostrando la última entrada de {allPosts.length}</span>
+      <a href="/landmate/pagina/1" class="btn">Ver entradas anteriores →</a>
+    </nav>
+  )}
+</BaseLayout>

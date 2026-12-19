@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getPublishedPosts, slugifyTerm } from '../../utils/posts';
+
+export async function getStaticPaths({ paginate }: any) {
+  const allPosts = await getPublishedPosts();
+  return paginate(allPosts, { pageSize: 10 });
+}
+
+const { page } = Astro.props;
+---
+
+<BaseLayout title={`Página ${page.currentPage} — El rincón del Landmate`}>
+  {page.data.map((post: any) => {
+    const cleanExcerpt = post.body.replace(/[#>*_`!\[\]\(\)]/g, '').slice(0, 320).trim();
+    return (
+      <article class="post-card">
+        <h2><a href={`/landmate/blog/${post.id}`}>{post.data.title}</a></h2>
+        <div class="post-meta">
+          {post.data.pubDate.toLocaleDateString('es-ES', { year: 'numeric', month: 'long', day: 'numeric' })}
+          {post.data.categories.length > 0 && (
+            <> · Categorías: {post.data.categories.map((c: string, i: number) => (
+              <><a href={`/landmate/categoria/${slugifyTerm(c)}`}>{c}</a>{i < post.data.categories.length - 1 ? ', ' : ''}</>
+            ))}</>
+          )}
+        </div>
+        <p>{cleanExcerpt}...</p>
+        <a href={`/landmate/blog/${post.id}`} class="btn">Leer entrada completa →</a>
+      </article>
+    );
+  })}
+
+  <nav class="pagination">
+    {page.url.prev ? <a href={page.currentPage === 2 ? '/' : page.url.prev} class="btn">← Entradas más recientes</a> : <span />}
+    <span>Página {page.currentPage} de {page.lastPage}</span>
+    {page.url.next ? <a href={page.url.next} class="btn">Entradas anteriores →</a> : <span />}
+  </nav>
+</BaseLayout>
