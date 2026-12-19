@@ -1,47 +1,63 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { getPublishedPosts } from '../utils/posts';
+const allPosts = await getPublishedPosts();
+const catPosts = [];
 ---
-<BaseLayout title="Descargas">
+<BaseLayout title="Descargas — El rincón del Landmate">
   <article class="post-card">
     <h1>Descargas</h1>
-    <div class="prose">
-En esta página podrás encontrar los archivos que cuelgue en las entradas y que no tengan su propia página.
-
-## Cyberpunk Critical Red
-
-Mi versión de Cyberpunk Red ya tiene su propia sección, pero es un proyecto que aún no he concluido. Por eso publicaré aquí los documentos en versión alfa, esto es, documentos con una maquetación básica, pero completos. Pueden tener erratas menores, e indicaciones para revisiones posteriores.
-
-*   [Capítulo 1 Creación de personajes](/landmate/uploads/2026/07/cpcr_1_creacion_personajes.pdf)
-
-## Eirendor
-
-*   [Libro 1 indexado (Versión HD)](https://goo.gl/be3CFp)
-*   [Libro 2 indexado (Versión HD)](https://goo.gl/ZSxVh4)
-
-## Estrellas Errantes
-
-*   [Manual básico indexado](https://goo.gl/HUAn7D)
-
-## Fantasy AGE
-
-*   [Ficha de personaje en castellano](https://1drv.ms/b/s!AkTkeASVF9jFzHjZBeY3LZClVo6U) (con logotipo de Titans Grave)
-
-## First Contact X-Corps
-
-*   [Ficha rellenable](http://1drv.ms/1FjE3gx)
-*   [V-22 Osprey](http://1drv.ms/1QnA0WM)
-
-## Ghost in the Shell
-
-Esta es una versión incompleta de la adaptación del universo de GITS al sistema Silhouette. El documento incluye la descripción del mundo y las reglas de creación de personajes, pero no las de equipo
-
-*   [GITS Silcore](/landmate/uploads/2020/11/gits-silcore-cap.-1-4.pdf)
-
-## Z-Corps
-
-*   [Ficha rellenable](https://dl.dropboxusercontent.com/u/2391131/ZCorps_ficha_personaje_rellenable_v2.pdf)
-
-,
-    </div>
+    <div class="prose"><p>En esta página podrás encontrar los archivos que cuelgue en las entradas y que no tengan su propia página.</p>
+<h2>Cyberpunk Critical Red</h2>
+<p>Mi versión de Cyberpunk Red ya tiene su propia sección, pero es un proyecto que aún no he concluido. Por eso publicaré aquí los documentos en versión alfa, esto es, documentos con una maquetación básica, pero completos. Pueden tener erratas menores, e indicaciones para revisiones posteriores.</p>
+<ul>
+<li><a href="/landmate/wp-contentuploads/2026/07/cpcr_1_creacion_personajes.pdf">Capítulo 1 Creación de personajes</a></li>
+</ul>
+<h2>Eirendor</h2>
+<ul>
+<li><a href="https://goo.gl/be3CFp">Libro 1 indexado (Versión HD)</a></li>
+<li><a href="https://goo.gl/ZSxVh4">Libro 2 indexado (Versión HD)</a></li>
+</ul>
+<h2>Estrellas Errantes</h2>
+<ul>
+<li><a href="https://goo.gl/HUAn7D">Manual básico indexado</a></li>
+</ul>
+<h2>Fantasy AGE</h2>
+<ul>
+<li><a href="https://1drv.ms/b/s!AkTkeASVF9jFzHjZBeY3LZClVo6U">Ficha de personaje en castellano</a> (con logotipo de Titans Grave)</li>
+</ul>
+<h2>First Contact X-Corps</h2>
+<ul>
+<li><a href="http://1drv.ms/1FjE3gx">Ficha rellenable</a></li>
+<li><a href="http://1drv.ms/1QnA0WM">V-22 Osprey</a></li>
+</ul>
+<h2>Ghost in the Shell</h2>
+<p>Esta es una versión incompleta de la adaptación del universo de GITS al sistema Silhouette. El documento incluye la descripción del mundo y las reglas de creación de personajes, pero no las de equipo</p>
+<ul>
+<li><a href="/landmate/wp-contentuploads/2020/11/gits-silcore-cap.-1-4.pdf">GITS Silcore</a></li>
+</ul>
+<h2>Z-Corps</h2>
+<ul>
+<li><a href="https://dl.dropboxusercontent.com/u/2391131/ZCorps_ficha_personaje_rellenable_v2.pdf">Ficha rellenable</a></li>
+</ul>
+<p>,</p>
+</div>
+    {catPosts.length > 0 && (
+      <div class="mosaic-grid">
+        {catPosts.map(post => {
+          const imgMatch = post.body.match(/![[^]]*](([^)s]+)/);
+          const thumb = imgMatch ? imgMatch[1] : null;
+          return (
+            <a href={`/landmate/blog/${post.id}`} class="mosaic-card">
+              {thumb && <img src={thumb} alt={post.data.title} loading="lazy" />}
+              <div class="mosaic-info">
+                <h4>{post.data.title}</h4>
+                <span>{post.data.pubDate.toLocaleDateString('es-ES')}</span>
+              </div>
+            </a>
+          );
+        })}
+      </div>
+    )}
   </article>
 </BaseLayout>

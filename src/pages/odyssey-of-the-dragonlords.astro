@@ -1,13 +1,31 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { getPublishedPosts } from '../utils/posts';
+const allPosts = await getPublishedPosts();
+const catPosts = allPosts.filter(post => post.data.categories.includes("D&D: Odyssey"));
 ---
-<BaseLayout title="Odyssey of the Dragonlords">
+<BaseLayout title="Odyssey of the Dragonlords — El rincón del Landmate">
   <article class="post-card">
     <h1>Odyssey of the Dragonlords</h1>
-    <div class="prose">
-En esta página podéis encontrar todas las entradas dedicadas a mi versión personalizada de la campaña para D&D 5e (o cualquier clon suyo), ambientado en un continente inspirado por la Grecia mitólogica.
-
-,
-    </div>
+    <div class="prose"><p>En esta página podéis encontrar todas las entradas dedicadas a mi versión personalizada de la campaña para D&amp;D 5e (o cualquier clon suyo), ambientado en un continente inspirado por la Grecia mitólogica.</p>
+<p>,</p>
+</div>
+    {catPosts.length > 0 && (
+      <div class="mosaic-grid">
+        {catPosts.map(post => {
+          const imgMatch = post.body.match(/![[^]]*](([^)s]+)/);
+          const thumb = imgMatch ? imgMatch[1] : null;
+          return (
+            <a href={`/landmate/blog/${post.id}`} class="mosaic-card">
+              {thumb && <img src={thumb} alt={post.data.title} loading="lazy" />}
+              <div class="mosaic-info">
+                <h4>{post.data.title}</h4>
+                <span>{post.data.pubDate.toLocaleDateString('es-ES')}</span>
+              </div>
+            </a>
+          );
+        })}
+      </div>
+    )}
   </article>
 </BaseLayout>

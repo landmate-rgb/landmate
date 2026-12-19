@@ -1,66 +1,75 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { getPublishedPosts } from '../utils/posts';
+const allPosts = await getPublishedPosts();
+const catPosts = [];
 ---
-<BaseLayout title="Almanaque del Estercolero">
+<BaseLayout title="Almanaque del Estercolero — El rincón del Landmate">
   <article class="post-card">
     <h1>Almanaque del Estercolero</h1>
-    <div class="prose">
-El Almanaque del Estercolero es un fanzine dedicado a Clásicos del Mazmorreo, y que recopilaba artículos escritos por la comunidad de G+ de Dungeon Crawl Classics (DCC). En su comunidad homóloga en castellano, la editorial [Other Selves](https://www.other-selves.com/) lanzó la iniciativa de traducirla.
-
-Por comodidad, y dado que tienen documentos asociados, las entradas de este proyecto están recogidas en esta página, aunque puedes ver todas las que le dedique a Clásicos del Mazmorreo [en esta página.](https://landmate.wordpress.com/clasicos-del-mazmorreo/)
-
-Tras su traducción y maquetación, se publicó en PDF, aunque también está en impresión bajo demanda en Lulu.
-
-### Almanaque 2015
-
-[Almanaque del Estercolero PDF](https://1drv.ms/b/s!AmVSx1YtoOq6ldcOcnugDzNw0JB7Xw)
-
-[Copia en impresión bajo demanda (en Lulu)](https://www.lulu.com/shop/comunidad-de-cdm-de-gplus/el-almanaque-del-estercolero/paperback/product-23628659.html)
-
-[![](/landmate/uploads/2022/06/dcc-001.webp)](/landmate/uploads/2022/06/dcc-001.webp)
-
-* * *
-
-### Almanaque 2016
-
-Artículos en versión beta para su revisión. Cuando esté terminada la traducción del almanaque, y tras su maquetación, estos artículos se irán eliminando paulatinamente del blog.
-
-**Creación de personajes**
-
-*   [Clase: Bárbaro](/landmate/uploads/2022/06/01-clase-barbaro-v01.pdf)
-*   [Clase: Lanzador mediano](/landmate/uploads/2022/06/01-clase-lanzador-halfling-v01.pdf)
-*   [Clase: Traje Hot Dog](/landmate/uploads/2022/06/01-clase-traje-hot-dog-v01.pdf)
-
-**Equipo**
-
-*   [Flechas de Anra](https://landmate.wordpress.com/2023/07/25/flechas-de-anra/)
-*   [Anillo de forma gelatinosa](https://landmate.wordpress.com/2024/03/16/anillo-de-forma-gelatinosa/)
-*   [Mano ladrona](/landmate/uploads/2025/04/05-mano-ladrona.pdf)
-
-**Magia**
-
-*   [Consunción Arcana ampliada](/landmate/uploads/2022/07/02-consuncion-arcana.pdf)
-*   [Familiares fantásticos](/landmate/uploads/2022/07/02-familiares-fantasticos.pdf)
-*   [Conjuro: Pila de huesos](/landmate/uploads/2022/07/02-pila-de-huesos.pdf)
-
-**Reglas**
-
-*   [La suerte del borracho](/landmate/uploads/2022/07/03-la-suerte-del-borracho.pdf)
-*   [Generador de tabernas](/landmate/uploads/2022/07/03-generador-tabernas.pdf)
-*   [Comida de fantasía](/landmate/uploads/2022/08/03-comida-de-fantasia.pdf)
-*   [Compañero aventurero](/landmate/uploads/2022/08/03-companero-aventurero.pdf)
-*   [Lucha cerrada](/landmate/uploads/2022/08/03-lucha-cerrada.pdf)
-*   [Pon la Ley dónde se merece](https://landmate.wordpress.com/2023/03/26/ley-merece/)
-
-**Patrones** **interdimensionales**
-
-*   [Cire](/landmate/uploads/2022/09/04-cire-patron.pdf)
-*   [Sisssnagagarrasssh](/landmate/uploads/2023/01/04-sisssnagagarrasssh-patron.pdf)
-*   [Hijos de Ibyk](/landmate/uploads/2023/02/04-hijos-ibyk-patron.pdf)
-*   [Torvak](/landmate/uploads/2023/02/04-torvak-patron.pdf)
-*   [Crom](/landmate/uploads/2023/03/04-crom-patron.pdf)
-
-,
-    </div>
+    <div class="prose"><p>El Almanaque del Estercolero es un fanzine dedicado a Clásicos del Mazmorreo, y que recopilaba artículos escritos por la comunidad de G+ de Dungeon Crawl Classics (DCC). En su comunidad homóloga en castellano, la editorial <a href="https://www.other-selves.com/">Other Selves</a> lanzó la iniciativa de traducirla.</p>
+<p>Por comodidad, y dado que tienen documentos asociados, las entradas de este proyecto están recogidas en esta página, aunque puedes ver todas las que le dedique a Clásicos del Mazmorreo <a href="/landmate/clasicos-del-mazmorreo">en esta página.</a></p>
+<p>Tras su traducción y maquetación, se publicó en PDF, aunque también está en impresión bajo demanda en Lulu.</p>
+<h3>Almanaque 2015</h3>
+<p><a href="https://1drv.ms/b/s!AmVSx1YtoOq6ldcOcnugDzNw0JB7Xw">Almanaque del Estercolero PDF</a></p>
+<p><a href="https://www.lulu.com/shop/comunidad-de-cdm-de-gplus/el-almanaque-del-estercolero/paperback/product-23628659.html">Copia en impresión bajo demanda (en Lulu)</a></p>
+<p><a href="/landmate/wp-contentuploads/2022/06/dcc-001.jpg"><img src="/landmate/wp-contentuploads/2022/06/dcc-001.jpg?w=650" alt=""></a></p>
+<hr>
+<h3>Almanaque 2016</h3>
+<p>Artículos en versión beta para su revisión. Cuando esté terminada la traducción del almanaque, y tras su maquetación, estos artículos se irán eliminando paulatinamente del blog.</p>
+<p><strong>Creación de personajes</strong></p>
+<ul>
+<li><a href="/landmate/wp-contentuploads/2022/06/01-clase-barbaro-v01.pdf">Clase: Bárbaro</a></li>
+<li><a href="/landmate/wp-contentuploads/2022/06/01-clase-lanzador-halfling-v01.pdf">Clase: Lanzador mediano</a></li>
+<li><a href="/landmate/wp-contentuploads/2022/06/01-clase-traje-hot-dog-v01.pdf">Clase: Traje Hot Dog</a></li>
+</ul>
+<p><strong>Equipo</strong></p>
+<ul>
+<li><a href="/landmate/blog/flechas-de-anra">Flechas de Anra</a></li>
+<li><a href="/landmate/blog/anillo-de-forma-gelatinosa">Anillo de forma gelatinosa</a></li>
+<li><a href="/landmate/wp-contentuploads/2025/04/05-mano-ladrona.pdf">Mano ladrona</a></li>
+</ul>
+<p><strong>Magia</strong></p>
+<ul>
+<li><a href="/landmate/wp-contentuploads/2022/07/02-consuncion-arcana.pdf">Consunción Arcana ampliada</a></li>
+<li><a href="/landmate/wp-contentuploads/2022/07/02-familiares-fantasticos.pdf">Familiares fantásticos</a></li>
+<li><a href="/landmate/wp-contentuploads/2022/07/02-pila-de-huesos.pdf">Conjuro: Pila de huesos</a></li>
+</ul>
+<p><strong>Reglas</strong></p>
+<ul>
+<li><a href="/landmate/wp-contentuploads/2022/07/03-la-suerte-del-borracho.pdf">La suerte del borracho</a></li>
+<li><a href="/landmate/wp-contentuploads/2022/07/03-generador-tabernas.pdf">Generador de tabernas</a></li>
+<li><a href="/landmate/wp-contentuploads/2022/08/03-comida-de-fantasia.pdf">Comida de fantasía</a></li>
+<li><a href="/landmate/wp-contentuploads/2022/08/03-companero-aventurero.pdf">Compañero aventurero</a></li>
+<li><a href="/landmate/wp-contentuploads/2022/08/03-lucha-cerrada.pdf">Lucha cerrada</a></li>
+<li><a href="/landmate/blog/ley-merece">Pon la Ley dónde se merece</a></li>
+</ul>
+<p><strong>Patrones</strong> <strong>interdimensionales</strong></p>
+<ul>
+<li><a href="/landmate/wp-contentuploads/2022/09/04-cire-patron.pdf">Cire</a></li>
+<li><a href="/landmate/wp-contentuploads/2023/01/04-sisssnagagarrasssh-patron.pdf">Sisssnagagarrasssh</a></li>
+<li><a href="/landmate/wp-contentuploads/2023/02/04-hijos-ibyk-patron.pdf">Hijos de Ibyk</a></li>
+<li><a href="/landmate/wp-contentuploads/2023/02/04-torvak-patron.pdf">Torvak</a></li>
+<li><a href="/landmate/wp-contentuploads/2023/03/04-crom-patron.pdf">Crom</a></li>
+</ul>
+<p>,</p>
+</div>
+    {catPosts.length > 0 && (
+      <div class="mosaic-grid">
+        {catPosts.map(post => {
+          const imgMatch = post.body.match(/![[^]]*](([^)s]+)/);
+          const thumb = imgMatch ? imgMatch[1] : null;
+          return (
+            <a href={`/landmate/blog/${post.id}`} class="mosaic-card">
+              {thumb && <img src={thumb} alt={post.data.title} loading="lazy" />}
+              <div class="mosaic-info">
+                <h4>{post.data.title}</h4>
+                <span>{post.data.pubDate.toLocaleDateString('es-ES')}</span>
+              </div>
+            </a>
+          );
+        })}
+      </div>
+    )}
   </article>
 </BaseLayout>

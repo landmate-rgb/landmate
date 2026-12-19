@@ -1,68 +1,135 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { getPublishedPosts } from '../utils/posts';
+const allPosts = await getPublishedPosts();
+const catPosts = allPosts.filter(post => post.data.categories.includes("Savage The Witcher"));
 ---
-<BaseLayout title="Savage Worlds: The Witcher">
+<BaseLayout title="Savage Worlds: The Witcher — El rincón del Landmate">
   <article class="post-card">
     <h1>Savage Worlds: The Witcher</h1>
-    <div class="prose">
-![logo\_witcher\_savage\_peq](/landmate/uploads/2015/06/logo_witcher_savage_peq.webp) The Witcher es el nombre que se le da a la saga de fantasía del escritor polaco Andrzej Sapkowski. Su protagonista, Geralt de Rivia, es un brujo, un mutante con la misión de cazar los monstruos que acechan en las sombras. Su mundo es un lugar oscuro y siniestro, muy interesante para una partida, de ahí que lo haya adaptado para [Savage Worlds](https://www.peginc.com/product-category/savage-worlds/), un sistema ágil y sencillo. En la primera partida usé exclusivamente el Savage Worlds Deluxe Edition, aunque desde aquella he ampliado las notas originales para reflejar mejor el mundo de Geralt. En diversas entradas iré presentando la conversión del mundo de Geralt a las reglas de Savage Worlds, y aquí las tenéis recopiladas para localizarlas con mayor facilidad.
-
-### Actualización
-
-Finalmente, he redactado una versión recopilada en PDF que podéis consultar en el siguiente [enlace](https://wp.me/p2laI-3L8)
-
-*   [Introducción](https://wp.me/p2laI-3L8) (modificada el 12/07/2015)
-*   Razas:
-    *   [Elfos](https://landmate.wordpress.com/2015/05/08/the-witcher-elfos/) - [Enanos](https://landmate.wordpress.com/2015/05/15/the-witcher-enanos/) - [Gnomos](https://landmate.wordpress.com/2015/05/22/the-witcher-gnomos/) - [Humanos](https://landmate.wordpress.com/2015/05/29/the-witcher-humanos/) - [Medianos](https://landmate.wordpress.com/2015/06/12/the-witcher-medianos/) - [Medioelfos](https://landmate.wordpress.com/2015/06/19/the-witcher-medioelfos/)
-    *   [Brujos](https://landmate.wordpress.com/2015/06/26/the-witcher-brujos/)
-*   [Habilidades](https://landmate.wordpress.com/2015/07/03/the-witcher-habilidades/)
-*   [Ventajas y Desventajas](https://landmate.wordpress.com/2015/07/10/savage-the-witcher-ventajas-desventajas/) (modificada el 12/07/2015)
-*   [Magia](https://landmate.wordpress.com/2015/07/17/savage-the-witcher-magia/) (modificada el 19/03/2018)
-*   [Cultos y Religiones](https://landmate.wordpress.com/2015/07/24/savage-the-witcher-cultos-y-religiones/)
-*   [Equipamiento](https://landmate.wordpress.com/2015/07/31/savage-the-witcher-equipamiento/)
-*   Bestiario: Las criaturas comodín se señalarán con la imagen de un cuervo:
-    *   **A**![silueta-cuervo-300px](/landmate/uploads/2015/06/silueta-cuervo-300px.webp)
-        *   [Alghul](https://landmate.wordpress.com/2015/08/25/savage-the-witcher-bestiario-alghul/) - [Alpa](https://landmate.wordpress.com/2015/10/23/savage-the-witcher-bestiario-alpa/) - [Anegado](https://landmate.wordpress.com/2015/09/18/savage-the-witcher-bestiario-anegado/) - [Aparición nocturna](https://landmate.wordpress.com/2015/12/11/savage-the-witcher-bestiario-aparicion-nocturna/) - [Arpía](https://landmate.wordpress.com/2016/11/11/stw-bestiario-arpia/) - [Arquespora](https://landmate.wordpress.com/2015/12/18/savage-the-witcher-bestiario-arquespora/)
-    *   **B**
-        *   [Banshee](https://landmate.wordpress.com/2017/03/24/stw-bestiario-banshee/) - [Barghest](https://landmate.wordpress.com/2015/12/25/savage-the-witcher-bestiario-barghest/) - [Basilisco](https://landmate.wordpress.com/2016/01/01/savage-the-witcher-basilisco/) - [Berserker](https://landmate.wordpress.com/2017/03/03/stw-bestiario-berserker/) - [Bloedzuiger](https://landmate.wordpress.com/2016/01/22/savage-the-witcher-bestiario-bloedzuiger/) - [Brujas del agua](https://landmate.wordpress.com/2017/06/02/stw-bestiario-brujas-del-agua/) - [Bruja sepulcral](https://landmate.wordpress.com/2017/07/14/stw-bestiario-bruja-espectral/) - [Bruxa](https://landmate.wordpress.com/2016/01/29/savage-the-witcher-bestiariobruxa/)
-    *   **C**
-        *   [Cacería Salvaje](https://landmate.wordpress.com/2016/02/12/savage-worlds-bestiario-caceria-salvaje/) - [Cíclope](https://landmate.wordpress.com/2017/04/14/stw-bestiario-ciclope/) - [Ciempiés gigante](https://landmate.wordpress.com/2016/03/18/savage-the-witcher-ciempies-gigante/) - [Colihendido](https://landmate.wordpress.com/2017/05/05/stw-bestiario-colihendidos/) - [Cuernocabra](https://landmate.wordpress.com/2016/12/23/stw-bestiario-cuernocabra/)
-    *   **D**
-        *   [Dama del mediodía](https://landmate.wordpress.com/2016/03/04/savage-the-witcher-dama-del-mediodia/) - [Demonibestias](https://landmate.wordpress.com/2016/12/16/stw-bestiario-demonibestias/) - [Demonio putrefacto](https://landmate.wordpress.com/2017/03/10/stw-bestiario-demonio-putrefacto/) - [Devorador](https://landmate.wordpress.com/2016/04/01/sw-the-witcher-devorador/) - [Doncella de plaga](https://landmate.wordpress.com/2017/06/23/stw-bestiario-doncella-de-plaga/) - [Doppler](https://landmate.wordpress.com/2017/06/30/stw-bestiario-doppler/) - [Draug](https://landmate.wordpress.com/2017/03/31/stw-bestiario-draug/) - [Dríada](https://landmate.wordpress.com/2016/10/14/stw-bestiario-driada/)
-    *   **E**
-        *   [Elemental de fuego](https://landmate.wordpress.com/2017/04/28/stw-bestiario-elemental-de-fuego/) - [Equinopes](https://landmate.wordpress.com/2016/04/08/stw-bestiario-equinopes/) - [Estriga](https://landmate.wordpress.com/2016/04/22/sw-the-witcher-estriga/)
-    *   **F**
-        *   [Fleder](https://landmate.wordpress.com/2016/05/06/sw-the-witcher-fleder/)
-    *   **G**
-        *   [Gallotriz](https://landmate.wordpress.com/2016/02/19/stw-bestiario-gallotriz/) - [Gárgola](https://landmate.wordpress.com/2016/12/02/stw-bestiario-gargola/) - [Garkain](https://landmate.wordpress.com/2016/05/20/stw-bestiario-garkain/) - [Ghul](https://landmate.wordpress.com/2016/06/03/sw-the-witcher-ghul/) - [Gigante de hielo](https://landmate.wordpress.com/2016/10/21/stw-bestiario-gigante-de-hielo/) - [Golems](https://landmate.wordpress.com/2016/06/24/sw-the-witcher-bestiario-golems/)
-    *   **H**
-        *   [Hermanos Mayores](https://landmate.wordpress.com/2016/07/01/sw-the-witcher-bestiario-hermanos-mayores/) - [Hym](https://landmate.wordpress.com/2017/05/26/stw-bestiario-hym/)
-    *   **I**
-        *   [Ifrit](https://landmate.wordpress.com/2016/08/05/stw-bestiario-ifrit/)
-    *   **K**
-        *   [Kayran](https://landmate.wordpress.com/2017/01/27/stw-bestiario-kayran/) - [Kikimora](https://landmate.wordpress.com/2016/06/10/stw-bestiario-kikimora/) - [Kobold](https://landmate.wordpress.com/2017/03/17/stw-bestiario-kobold/) - [Koshchey](https://landmate.wordpress.com/2016/08/12/sw-the-witcher-bestiario-koshchey/)
-    *   **L**
-        *   [Lamia](https://landmate.wordpress.com/2017/04/07/sw-the-witcher-bestiario-lamia/) - [Leshens](https://landmate.wordpress.com/2017/02/17/stw-bestiario-leshens/) - [Lobisome](https://landmate.wordpress.com/2016/09/30/sw-the-witcher-lobisome/)
-    *   **M**
-        *   [Malogrados](https://landmate.wordpress.com/2017/02/03/stw-bestiario-malogrados/) - [Mamut](https://landmate.wordpress.com/2016/11/04/stw-bestiario-mamuts/)
-    *   **N**
-        *   [Nebulor](https://landmate.wordpress.com/2016/12/09/stw-bestiario-nebulor/) - [Nekker](https://landmate.wordpress.com/2017/05/19/stw-bestiario-nekker/)
-    *   **S**
-        *   [Shaelmar](https://landmate.wordpress.com/2017/02/24/stw-bestiario-shaelmar/) - [Sirena](https://landmate.wordpress.com/2016/11/18/stw-bestiario-sirenas-2/) - [Sirena arpía](https://landmate.wordpress.com/2016/11/25/stw-bestiario-sirenas/) - [Súcubo](https://landmate.wordpress.com/2016/12/30/stw-bestiario-sucubo/)
-    *   **T**
-        *   [Troll](https://landmate.wordpress.com/2017/02/10/stw-bestiario-troll/) - [Troll de roca](https://landmate.wordpress.com/2017/05/12/stw-bestiario-troll-de-roca/)
-    *   **U**
-        *   [Ulfhedinn](https://landmate.wordpress.com/2017/04/21/stw-bestiario-ulfhedinn/) - [Unicornio](https://landmate.wordpress.com/2017/06/09/stw-bestiario-unicornios/)
-    *   **V**
-        *   [Vran](https://landmate.wordpress.com/2017/06/16/stw-bestiario-vran/) - [Vodyanoi](https://landmate.wordpress.com/2016/06/17/stw-bestiario-vodyanoi/)
-    *   **W**
-        *   [Wyverno](https://landmate.wordpress.com/2016/10/28/stw-bestiario-wywerno/)
-    *   **Z**
-        *   [Zeugel](https://landmate.wordpress.com/2016/10/07/sw-the-witcher-bestiario-zeugel/)
-
-*   [Personajes secundarios: Iolanthe de Novigrado](https://landmate.wordpress.com/2015/04/10/savage-the-witcher-iolanthe-de-novigrado/)
-
-,
-    </div>
+    <div class="prose"><p><img src="/landmate/wp-contentuploads/2015/06/logo_witcher_savage_peq.png" alt="logo_witcher_savage_peq"> The Witcher es el nombre que se le da a la saga de fantasía del escritor polaco Andrzej Sapkowski. Su protagonista, Geralt de Rivia, es un brujo, un mutante con la misión de cazar los monstruos que acechan en las sombras. Su mundo es un lugar oscuro y siniestro, muy interesante para una partida, de ahí que lo haya adaptado para <a href="https://www.peginc.com/product-category/savage-worlds/">Savage Worlds</a>, un sistema ágil y sencillo. En la primera partida usé exclusivamente el Savage Worlds Deluxe Edition, aunque desde aquella he ampliado las notas originales para reflejar mejor el mundo de Geralt. En diversas entradas iré presentando la conversión del mundo de Geralt a las reglas de Savage Worlds, y aquí las tenéis recopiladas para localizarlas con mayor facilidad.</p>
+<h3>Actualización</h3>
+<p>Finalmente, he redactado una versión recopilada en PDF que podéis consultar en el siguiente <a href="https://wp.me/p2laI-3L8">enlace</a></p>
+<ul>
+<li><p><a href="https://wp.me/p2laI-3L8">Introducción</a> (modificada el 12/07/2015)</p>
+</li>
+<li><p>Razas:</p>
+<ul>
+<li><a href="/landmate/blog/the-witcher-elfos">Elfos</a> - <a href="/landmate/blog/the-witcher-enanos">Enanos</a> - <a href="/landmate/blog/the-witcher-gnomos">Gnomos</a> - <a href="/landmate/blog/the-witcher-humanos">Humanos</a> - <a href="/landmate/blog/the-witcher-medianos">Medianos</a> - <a href="/landmate/blog/the-witcher-medioelfos">Medioelfos</a></li>
+<li><a href="/landmate/blog/the-witcher-brujos">Brujos</a></li>
+</ul>
+</li>
+<li><p><a href="/landmate/blog/the-witcher-habilidades">Habilidades</a></p>
+</li>
+<li><p><a href="/landmate/blog/savage-the-witcher-ventajas-desventajas">Ventajas y Desventajas</a> (modificada el 12/07/2015)</p>
+</li>
+<li><p><a href="/landmate/blog/savage-the-witcher-magia">Magia</a> (modificada el 19/03/2018)</p>
+</li>
+<li><p><a href="/landmate/blog/savage-the-witcher-cultos-y-religiones">Cultos y Religiones</a></p>
+</li>
+<li><p><a href="/landmate/blog/savage-the-witcher-equipamiento">Equipamiento</a></p>
+</li>
+<li><p>Bestiario: Las criaturas comodín se señalarán con la imagen de un cuervo:</p>
+<ul>
+<li><strong>A</strong><img src="/landmate/wp-contentuploads/2015/06/silueta-cuervo-300px.png" alt="silueta-cuervo-300px"><ul>
+<li><a href="/landmate/blog/savage-the-witcher-bestiario-alghul">Alghul</a> - <a href="/landmate/blog/savage-the-witcher-bestiario-alpa">Alpa</a> - <a href="/landmate/blog/savage-the-witcher-bestiario-anegado">Anegado</a> - <a href="/landmate/blog/savage-the-witcher-bestiario-aparicion-nocturna">Aparición nocturna</a> - <a href="/landmate/blog/stw-bestiario-arpia">Arpía</a> - <a href="/landmate/blog/savage-the-witcher-bestiario-arquespora">Arquespora</a></li>
+</ul>
+</li>
+<li><strong>B</strong><ul>
+<li><a href="/landmate/blog/stw-bestiario-banshee">Banshee</a> - <a href="/landmate/blog/savage-the-witcher-bestiario-barghest">Barghest</a> - <a href="/landmate/blog/savage-the-witcher-basilisco">Basilisco</a> - <a href="/landmate/blog/stw-bestiario-berserker">Berserker</a> - <a href="/landmate/blog/savage-the-witcher-bestiario-bloedzuiger">Bloedzuiger</a> - <a href="/landmate/blog/stw-bestiario-brujas-del-agua">Brujas del agua</a> - <a href="/landmate/blog/stw-bestiario-bruja-espectral">Bruja sepulcral</a> - <a href="/landmate/blog/savage-the-witcher-bestiariobruxa">Bruxa</a></li>
+</ul>
+</li>
+<li><strong>C</strong><ul>
+<li><a href="/landmate/blog/savage-worlds-bestiario-caceria-salvaje">Cacería Salvaje</a> - <a href="/landmate/blog/stw-bestiario-ciclope">Cíclope</a> - <a href="/landmate/blog/savage-the-witcher-ciempies-gigante">Ciempiés gigante</a> - <a href="/landmate/blog/stw-bestiario-colihendidos">Colihendido</a> - <a href="/landmate/blog/stw-bestiario-cuernocabra">Cuernocabra</a></li>
+</ul>
+</li>
+<li><strong>D</strong><ul>
+<li><a href="/landmate/blog/savage-the-witcher-dama-del-mediodia">Dama del mediodía</a> - <a href="/landmate/blog/stw-bestiario-demonibestias">Demonibestias</a> - <a href="/landmate/blog/stw-bestiario-demonio-putrefacto">Demonio putrefacto</a> - <a href="/landmate/blog/sw-the-witcher-devorador">Devorador</a> - <a href="/landmate/blog/stw-bestiario-doncella-de-plaga">Doncella de plaga</a> - <a href="/landmate/blog/stw-bestiario-doppler">Doppler</a> - <a href="/landmate/blog/stw-bestiario-draug">Draug</a> - <a href="/landmate/blog/stw-bestiario-driada">Dríada</a></li>
+</ul>
+</li>
+<li><strong>E</strong><ul>
+<li><a href="/landmate/blog/stw-bestiario-elemental-de-fuego">Elemental de fuego</a> - <a href="/landmate/blog/stw-bestiario-equinopes">Equinopes</a> - <a href="/landmate/blog/sw-the-witcher-estriga">Estriga</a></li>
+</ul>
+</li>
+<li><strong>F</strong><ul>
+<li><a href="/landmate/blog/sw-the-witcher-fleder">Fleder</a></li>
+</ul>
+</li>
+<li><strong>G</strong><ul>
+<li><a href="/landmate/blog/stw-bestiario-gallotriz">Gallotriz</a> - <a href="/landmate/blog/stw-bestiario-gargola">Gárgola</a> - <a href="/landmate/blog/stw-bestiario-garkain">Garkain</a> - <a href="/landmate/blog/sw-the-witcher-ghul">Ghul</a> - <a href="/landmate/blog/stw-bestiario-gigante-de-hielo">Gigante de hielo</a> - <a href="/landmate/blog/sw-the-witcher-bestiario-golems">Golems</a></li>
+</ul>
+</li>
+<li><strong>H</strong><ul>
+<li><a href="/landmate/blog/sw-the-witcher-bestiario-hermanos-mayores">Hermanos Mayores</a> - <a href="/landmate/blog/stw-bestiario-hym">Hym</a></li>
+</ul>
+</li>
+<li><strong>I</strong><ul>
+<li><a href="/landmate/blog/stw-bestiario-ifrit">Ifrit</a></li>
+</ul>
+</li>
+<li><strong>K</strong><ul>
+<li><a href="/landmate/blog/stw-bestiario-kayran">Kayran</a> - <a href="/landmate/blog/stw-bestiario-kikimora">Kikimora</a> - <a href="/landmate/blog/stw-bestiario-kobold">Kobold</a> - <a href="/landmate/blog/sw-the-witcher-bestiario-koshchey">Koshchey</a></li>
+</ul>
+</li>
+<li><strong>L</strong><ul>
+<li><a href="/landmate/blog/sw-the-witcher-bestiario-lamia">Lamia</a> - <a href="/landmate/blog/stw-bestiario-leshens">Leshens</a> - <a href="/landmate/blog/sw-the-witcher-lobisome">Lobisome</a></li>
+</ul>
+</li>
+<li><strong>M</strong><ul>
+<li><a href="/landmate/blog/stw-bestiario-malogrados">Malogrados</a> - <a href="/landmate/blog/stw-bestiario-mamuts">Mamut</a></li>
+</ul>
+</li>
+<li><strong>N</strong><ul>
+<li><a href="/landmate/blog/stw-bestiario-nebulor">Nebulor</a> - <a href="/landmate/blog/stw-bestiario-nekker">Nekker</a></li>
+</ul>
+</li>
+<li><strong>S</strong><ul>
+<li><a href="/landmate/blog/stw-bestiario-shaelmar">Shaelmar</a> - <a href="/landmate/blog/stw-bestiario-sirenas-2">Sirena</a> - <a href="/landmate/blog/stw-bestiario-sirenas">Sirena arpía</a> - <a href="/landmate/blog/stw-bestiario-sucubo">Súcubo</a></li>
+</ul>
+</li>
+<li><strong>T</strong><ul>
+<li><a href="/landmate/blog/stw-bestiario-troll">Troll</a> - <a href="/landmate/blog/stw-bestiario-troll-de-roca">Troll de roca</a></li>
+</ul>
+</li>
+<li><strong>U</strong><ul>
+<li><a href="/landmate/blog/stw-bestiario-ulfhedinn">Ulfhedinn</a> - <a href="/landmate/blog/stw-bestiario-unicornios">Unicornio</a></li>
+</ul>
+</li>
+<li><strong>V</strong><ul>
+<li><a href="/landmate/blog/stw-bestiario-vran">Vran</a> - <a href="/landmate/blog/stw-bestiario-vodyanoi">Vodyanoi</a></li>
+</ul>
+</li>
+<li><strong>W</strong><ul>
+<li><a href="/landmate/blog/stw-bestiario-wywerno">Wyverno</a></li>
+</ul>
+</li>
+<li><strong>Z</strong><ul>
+<li><a href="/landmate/blog/sw-the-witcher-bestiario-zeugel">Zeugel</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><p><a href="/landmate/blog/savage-the-witcher-iolanthe-de-novigrado">Personajes secundarios: Iolanthe de Novigrado</a></p>
+</li>
+</ul>
+<p>,</p>
+</div>
+    {catPosts.length > 0 && (
+      <div class="mosaic-grid">
+        {catPosts.map(post => {
+          const imgMatch = post.body.match(/![[^]]*](([^)s]+)/);
+          const thumb = imgMatch ? imgMatch[1] : null;
+          return (
+            <a href={`/landmate/blog/${post.id}`} class="mosaic-card">
+              {thumb && <img src={thumb} alt={post.data.title} loading="lazy" />}
+              <div class="mosaic-info">
+                <h4>{post.data.title}</h4>
+                <span>{post.data.pubDate.toLocaleDateString('es-ES')}</span>
+              </div>
+            </a>
+          );
+        })}
+      </div>
+    )}
   </article>
 </BaseLayout>

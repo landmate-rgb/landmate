@@ -1,19 +1,34 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { getPublishedPosts } from '../utils/posts';
+const allPosts = await getPublishedPosts();
+const catPosts = allPosts.filter(post => post.data.categories.includes("Savage Dragonstar"));
 ---
-<BaseLayout title="Savage Worlds: Dragonstar">
+<BaseLayout title="Savage Worlds: Dragonstar — El rincón del Landmate">
   <article class="post-card">
     <h1>Savage Worlds: Dragonstar</h1>
-    <div class="prose">
-[![](/landmate/uploads/2017/11/savage-dragonstart-logo.webp)](/landmate/uploads/2017/11/savage-dragonstart-logo.webp)
-
-Dragonstar es una ambientación de [fantasía espacial](https://es.wikipedia.org/wiki/Ciencia_ficci%C3%B3n_fant%C3%A1stica) publicada por FFG para bajo la licencia d20 OGL. Su idea era trasladar los elementos clásicos de Dungeons & Dragons a un universo de ciencia ficción. La premisa básica es que la tecnología avanzada es suficiente para manejar la mayoría de las tareas, pero las cosas que se consideran imposibles de nuestra comprensión actual de la física (o de la futura), como viajar más rápido que la luz, campos de fuerza, y la teleportación, se llevan a cabo mediante la magia.
-
-En diversas entradas iré presentando la adaptación de este universo a las reglas de Savage Worlds, y aquí las tenéis recopiladas para localizarlas con mayor facilidad.
-
-[![](/landmate/uploads/2017/11/artwork-1511388530334-1153.webp)](/landmate/uploads/2017/11/artwork-1511388530334-1153.webp)
-
-,
-    </div>
+    <div class="prose"><p><a href="/landmate/wp-contentuploads/2017/11/savage-dragonstart-logo.png"><img src="/landmate/wp-contentuploads/2017/11/savage-dragonstart-logo.png" alt=""></a></p>
+<p>Dragonstar es una ambientación de <a href="https://es.wikipedia.org/wiki/Ciencia_ficci%C3%B3n_fant%C3%A1stica">fantasía espacial</a> publicada por FFG para bajo la licencia d20 OGL. Su idea era trasladar los elementos clásicos de Dungeons &amp; Dragons a un universo de ciencia ficción. La premisa básica es que la tecnología avanzada es suficiente para manejar la mayoría de las tareas, pero las cosas que se consideran imposibles de nuestra comprensión actual de la física (o de la futura), como viajar más rápido que la luz, campos de fuerza, y la teleportación, se llevan a cabo mediante la magia.</p>
+<p>En diversas entradas iré presentando la adaptación de este universo a las reglas de Savage Worlds, y aquí las tenéis recopiladas para localizarlas con mayor facilidad.</p>
+<p><a href="/landmate/wp-contentuploads/2017/11/artwork-1511388530334-1153.jpg"><img src="/landmate/wp-contentuploads/2017/11/artwork-1511388530334-1153.jpg?w=788" alt=""></a></p>
+<p>,</p>
+</div>
+    {catPosts.length > 0 && (
+      <div class="mosaic-grid">
+        {catPosts.map(post => {
+          const imgMatch = post.body.match(/![[^]]*](([^)s]+)/);
+          const thumb = imgMatch ? imgMatch[1] : null;
+          return (
+            <a href={`/landmate/blog/${post.id}`} class="mosaic-card">
+              {thumb && <img src={thumb} alt={post.data.title} loading="lazy" />}
+              <div class="mosaic-info">
+                <h4>{post.data.title}</h4>
+                <span>{post.data.pubDate.toLocaleDateString('es-ES')}</span>
+              </div>
+            </a>
+          );
+        })}
+      </div>
+    )}
   </article>
 </BaseLayout>

@@ -1,19 +1,34 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { getPublishedPosts } from '../utils/posts';
+const allPosts = await getPublishedPosts();
+const catPosts = allPosts.filter(post => post.data.categories.includes("Savage Jernhest"));
 ---
-<BaseLayout title="Savage Worlds: Jernhest">
+<BaseLayout title="Savage Worlds: Jernhest — El rincón del Landmate">
   <article class="post-card">
     <h1>Savage Worlds: Jernhest</h1>
-    <div class="prose">
-![LOGO-SW-Jernhest](/landmate/uploads/2017/12/logo-sw-jernhest.webp)
-
-Jernhest es una nueva ambientación de fantasía para steampunk, [Aventuras en la Marca del Este](http://www.lamarcadeleste.com/).  Al igual que el juego original, es producto de la iniciativa de unos aficionados que han conseguido un producto fantástico. Al ser una ambientación para Aventuras en la Marca, su reglamento es un retroclon de D&D 1e, una edición a la que jugaba hace más de 20 años.
-
-A día de hoy es un conjunto de reglas que se me han quedado anticuadas por lo que hice un intento de adaptarlo a las mecánicas de _The Black Hack (TBH)_, que es otro retroclon de 1e, pero de carácter “más moderno”. En varias entradas adapté varias de las razas a TBH, pero tras ellas, me di cuenta de que podía tener un mejor resultado con [Savage Worlds](https://www.peginc.com/product-category/savage-worlds/), un sistema ágil y sencillo.
-
-En diversas entradas iré presentando la adaptación a las reglas de Savage Worlds, mientras que en esta página las tenéis recopiladas para localizarlas con mayor facilidad.
-
-,
-    </div>
+    <div class="prose"><p><img src="/landmate/wp-contentuploads/2017/12/logo-sw-jernhest.png?w=788" alt="LOGO-SW-Jernhest"></p>
+<p>Jernhest es una nueva ambientación de fantasía para steampunk, <a href="http://www.lamarcadeleste.com/">Aventuras en la Marca del Este</a>.  Al igual que el juego original, es producto de la iniciativa de unos aficionados que han conseguido un producto fantástico. Al ser una ambientación para Aventuras en la Marca, su reglamento es un retroclon de D&amp;D 1e, una edición a la que jugaba hace más de 20 años.</p>
+<p>A día de hoy es un conjunto de reglas que se me han quedado anticuadas por lo que hice un intento de adaptarlo a las mecánicas de <em>The Black Hack (TBH)</em>, que es otro retroclon de 1e, pero de carácter “más moderno”. En varias entradas adapté varias de las razas a TBH, pero tras ellas, me di cuenta de que podía tener un mejor resultado con <a href="https://www.peginc.com/product-category/savage-worlds/">Savage Worlds</a>, un sistema ágil y sencillo.</p>
+<p>En diversas entradas iré presentando la adaptación a las reglas de Savage Worlds, mientras que en esta página las tenéis recopiladas para localizarlas con mayor facilidad.</p>
+<p>,</p>
+</div>
+    {catPosts.length > 0 && (
+      <div class="mosaic-grid">
+        {catPosts.map(post => {
+          const imgMatch = post.body.match(/![[^]]*](([^)s]+)/);
+          const thumb = imgMatch ? imgMatch[1] : null;
+          return (
+            <a href={`/landmate/blog/${post.id}`} class="mosaic-card">
+              {thumb && <img src={thumb} alt={post.data.title} loading="lazy" />}
+              <div class="mosaic-info">
+                <h4>{post.data.title}</h4>
+                <span>{post.data.pubDate.toLocaleDateString('es-ES')}</span>
+              </div>
+            </a>
+          );
+        })}
+      </div>
+    )}
   </article>
 </BaseLayout>
