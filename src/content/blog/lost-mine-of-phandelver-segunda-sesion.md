@@ -7,7 +7,7 @@ tags: ["5e","D&D","Phandelver","Reinos Olvidados","Rol"]
 comments: []
 ---
 
-[![logo\_reinos\_olvidados](/landmate/uploads/2015/04/logo_reinos_olvidados.gif)](/landmate/uploads/2015/04/logo_reinos_olvidados.gif)Seguimos con la partida de 5e. Tras una primera [sesión](/landmate/uploads/2015/04/lost-mine-of-phandelver-primera-sesion "Lost mine of Phandelver: Primera sesión") de presentación, retomamos las aventuras del grupo de inexpertos aventureros. Lo primero fue terminar de rellenar los detalles de trasfondo (defectos, objetivos, etc), que en este caso prefirieron escoger del _PHB_. El grupo se compone de:
+[![logo\_reinos\_olvidados](/landmate/uploads/2015/04/logo_reinos_olvidados.gif)](/landmate/uploads/2015/04/logo_reinos_olvidados.gif)Seguimos con la partida de 5e. Tras una primera [sesión](/landmate/blog/lost-mine-of-phandelver-primera-sesion "Lost mine of Phandelver: Primera sesión") de presentación, retomamos las aventuras del grupo de inexpertos aventureros. Lo primero fue terminar de rellenar los detalles de trasfondo (defectos, objetivos, etc), que en este caso prefirieron escoger del _PHB_. El grupo se compone de:
 
 *   Un viejo soldado del Norte, que ha abrazado la religión de Tempus (Clérigo de nivel 1, personaje de Jorge)
 *   Un sabio procedente la cosmopolita ciudad de Aguaprofunda (Warlock de nivel 1, personaje de David).
