@@ -13,7 +13,7 @@ En 1993, Ediciones Cronópolis publicó _Jurasia Time Warp 1_, un suplemento de 
 
 Este suplemento sería el primero de una serie que abordaría los viajes en el tiempo y sus consecuencias, aunque por desgracía no verían la luz
 
-[![](https://landmate.wordpress.com/wp-content/landmate/uploads/2026/11/pic3352207.webp?w=633)](https://landmate.wordpress.com/wp-content/landmate/uploads/2026/11/pic3352207.webp)
+[![](/landmate/uploads/2026/11/pic3352207.webp)](/landmate/uploads/2026/11/pic3352207.webp)
 
 Más de treinta años después, recupero aquel escenario con **Jurasia Cyber Warp**, una adaptación para _Cyberpunk RED_ que traslada la ambientación al universo de Cyberpunk.
 

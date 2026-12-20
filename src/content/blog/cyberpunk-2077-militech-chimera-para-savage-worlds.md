@@ -62,6 +62,6 @@ _Esta es mi interpretación personal del Chimera Para las estadísticas he emple
 *   Cañón láser PAN-12 Furia (Cañón laser medio, pág. 31)
 *   Lanzamisiles Ligero x2 (Fijo, pág 32)
 
-[![](https://landmate.wordpress.com/wp-content/landmate/uploads/2025/05/militech_chimera_cp2077pl_01.webp?w=1024)](https://landmate.wordpress.com/wp-content/landmate/uploads/2025/05/militech_chimera_cp2077pl_01.webp)
+[![](/landmate/uploads/2025/05/militech_chimera_cp2077pl_01.webp)](/landmate/uploads/2025/05/militech_chimera_cp2077pl_01.webp)
 
 ,En la ciudad de Newport en el año 2010, en un intento desesperado por combatir una oleada de crímenes y terrorismo urbano que azotan a la ciudad, el consejo de gobierno ha formado la Policía Blindada

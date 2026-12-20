@@ -19,7 +19,7 @@ Pero es un poco complicado en el caso de The Witcher, ya que en su universo no e
 
 Los zombis son cadáveres reanimados mediante magia oscura, rituales de nigromancia o la acumulación de energía sobrenatural en campos de batalla, criptas y fosas comunes. Carecen de alma, voluntad e instinto de conservación. Avanzan sin descanso sobre cualquier criatura viva, impulsados únicamente por una imitación grotesca de la vida.
 
-[![](https://landmate.wordpress.com/wp-content/landmate/uploads/2026/10/zombie_z_gry.webp?w=367)](https://landmate.wordpress.com/wp-content/landmate/uploads/2026/10/zombie_z_gry.webp)
+[![](/landmate/uploads/2026/10/zombie_z_gry.webp)](/landmate/uploads/2026/10/zombie_z_gry.webp)
 
 ### Supersticiones de Profanos (DO de Cultura 14)
 

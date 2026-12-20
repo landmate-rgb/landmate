@@ -29,7 +29,7 @@ El Fuego de Supresión en _Cyberpunk Red_ obliga a todos los enemigos en un áre
 *   **La Tirada de Concentración:** Los defensores tiran su Concentración de forma estándar usando **3d10 (Dado Medio)** para intentar superar el DV.
 *   _Nota:_ Un defensor puede gastar **1 Punto de Suerte** para usar su **Dado Mayor** en esta tirada de salvación y evitar quedar suprimido bajo el fuego enemigo.
 
-[![](https://landmate.wordpress.com/wp-content/landmate/uploads/2026/10/edgerunners-update.webp?w=788)](https://landmate.wordpress.com/wp-content/landmate/uploads/2026/10/edgerunners-update.webp)
+[![](/landmate/uploads/2026/10/edgerunners-update.webp)](/landmate/uploads/2026/10/edgerunners-update.webp)
 
 ## Ventaja Única: Maestría Suprema
 
