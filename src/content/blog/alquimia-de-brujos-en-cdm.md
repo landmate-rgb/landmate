@@ -68,6 +68,6 @@ A medida que el Brujo sube de nivel, mejora su conocimento de la alquimia, los i
 *   Reduce el tiempo de creación en un 10 % a nivel 5, que pasa a ser un 25% menos a nivel 10. 
 *   Acceso a recetas alquímicas adicionales.
 
-[![](https://landmate.wordpress.com/wp-content/landmate/uploads/2025/04/geralt_ciri_campfire-2.jpg?w=1024)](https://landmate.wordpress.com/wp-content/landmate/uploads/2025/04/geralt_ciri_campfire-2.jpg)
+[![](/landmate/uploads/2025/04/geralt_ciri_campfire-2.webp)](/landmate/uploads/2025/04/geralt_ciri_campfire-2.webp)
 
 ,Nueva entrada dedicada a CDM de @Other\_Selves, una adaptación libre de los Brujos de Witcher. #CDM #clasicosdelmazmorreo #OSR #Witcher

@@ -17,7 +17,7 @@ Esta vez toca un conjunto de reglas para introducir uno de los tropos de la fant
 
 [La suerte del borracho](/landmate/uploads/2022/07/03-la-suerte-del-borracho.pdf)
 
-[![](/landmate/uploads/2022/07/pd43-0604-213-jj-edited.webp)](https://landmate.wordpress.com/wp-content/landmate/uploads/2022/07/pd43-0604-213-jj.jpg)
+[![](/landmate/uploads/2022/07/pd43-0604-213-jj-edited.webp)](/landmate/uploads/2022/07/pd43-0604-213-jj.webp)
 
 [Alcohol bottles vintage design](https://www.rawpixel.com/image/572927/alcohol-bottles-vintage-design) by The British Library is licensed under [CC-CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 

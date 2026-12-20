@@ -15,7 +15,7 @@ comments: []
 
 Seguimos con el Almanaque de 2016 de CDM. Al igual que con las entradas anteriores, es una versión beta sin maquetación ni ilustraciones.
 
-Podéis encontrar los artículos anteriores en la página del blog dedicada a Clásicos del Mazmorreo, en el menú o siguiendo este [enlace](https://landmate.wordpress.com/clasicos-del-mazmorreo/).
+Podéis encontrar los artículos anteriores en la página del blog dedicada a Clásicos del Mazmorreo, en el menú o siguiendo este [enlace](/landmate/uploads/otros/00/clasicos-del-mazmorreo).
 
 Al igual que en las últimas entradas, seguimos con un nuevo Patrón para los hechiceros, pero en este caso no está completo, siendo un borrador para que los jueces y jugadores puedan introducir a esta mítica deidad en CDM.
 

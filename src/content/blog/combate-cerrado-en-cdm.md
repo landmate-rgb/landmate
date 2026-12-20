@@ -13,7 +13,7 @@ comments: []
 
 Después de ceder un poco de tiempo a mis mediocres aportaciones como escritor, volvemos con la traducción del Almanaque de 2016 de CDM, y como los anteriores, es una versión beta sin maquetación ni ilustraciones.
 
-Podéis encontrar los artículos anteriores en la página del blog dedicada a Clásicos del Mazmorreo, en el menú o siguiendo este [enlace](https://landmate.wordpress.com/clasicos-del-mazmorreo/).
+Podéis encontrar los artículos anteriores en la página del blog dedicada a Clásicos del Mazmorreo, en el menú o siguiendo este [enlace](/landmate/uploads/otros/00/clasicos-del-mazmorreo).
 
 Repetimos con un conjunto de reglas, en esta ocasión con un sistema de combate o lucha cerrada que emplea el dado de acción. Para sacarles todo el provecho, sería necesario disponer de una copia del suplemento _[Steel and Fury](https://www.drivethrurpg.com/product/147952/Steel-and-Fury-DCC)_, de Purple Duck Games, pero no es imprescindible.
 

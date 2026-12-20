@@ -33,7 +33,7 @@ Licencia (Médico), Estómago fuerte
 
 * * *
 
-Desde <[https://sayko2k20.wordpress.com/2018/11/04/rol-para-cp2020-paramedicos-tecnicos-sanitarios-y-otras-especialidades-medicas/](https://sayko2k20.wordpress.com/2018/11/04/rol-para-cp2020-paramedicos-tecnicos-sanitarios-y-otras-especialidades-medicas/)\>  
+Desde <[/landmate/uploads/2018/11/](/landmate/uploads/2018/11/rol-para-cp2020-paramedicos-tecnicos-sanitarios-y-otras-especialidades-medicas)\>  
 
 Desde <[https://forums.sufficientvelocity.com/threads/medic-trauma-team-quest-a-cyberpunk-2020-medtech-adventure.108801/#post-25477944](https://forums.sufficientvelocity.com/threads/medic-trauma-team-quest-a-cyberpunk-2020-medtech-adventure.108801/#post-25477944)\>  
 
