@@ -35,7 +35,7 @@ Levantó con cuidado su arma, y con delicadeza, ternura incluso, la apoyó en la
 
 Después el silencio, sólo interrumpido por el tintineo del ardiente casquillo metálico al tocar el suelo.
 
-[![](/landmate/uploads/2022/08/pexels-photo-2128042-edited.webp)](https://landmate.wordpress.com/wp-content/landmate/uploads/2022/08/pexels-photo-2128042.jpeg)
+[![](/landmate/uploads/2022/08/pexels-photo-2128042-edited.webp)](/landmate/uploads/2022/08/pexels-photo-2128042.webp)
 
 Photo by Ethan Brooke on [Pexels.com](https://www.pexels.com/es-es/foto/letreros-de-varios-colores-2128042/)
 

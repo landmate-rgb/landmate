@@ -7,7 +7,7 @@ tags: ["Rol","The Black Hack"]
 comments: []
 ---
 
-Si algo caracteriza al juego The Black Hack es que su sencillez le permite introducir nuevas reglas, o cambiar las existentes. En este caso, su autor, David  Black nos propone usar las reglas de **Dado de Uso** con las armaduras. Estas reglas son similares a las aparecidas en Cosas adicionales (que podéis encontrar en la página del blog dedicada a [The Black Hack](https://landmate.wordpress.com/the-black-hack/)), aunque un poco simplificadas.
+Si algo caracteriza al juego The Black Hack es que su sencillez le permite introducir nuevas reglas, o cambiar las existentes. En este caso, su autor, David  Black nos propone usar las reglas de **Dado de Uso** con las armaduras. Estas reglas son similares a las aparecidas en Cosas adicionales (que podéis encontrar en la página del blog dedicada a [The Black Hack](/landmate/uploads/otros/00/the-black-hack)), aunque un poco simplificadas.
 
 ## Hack de Armaduras
 

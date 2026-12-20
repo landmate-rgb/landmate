@@ -17,7 +17,7 @@ Para mantener el espíritu del juego, he optado por emplear para el _Spellware_ 
 
 ### Instalación y retirada
 
-Para instalar, reparar y retirar implantes spellware se emplea la [habilidad](https://landmate.wordpress.com/2016/02/26/savage-dragonstar-habilidades/) de **Arcatecnología**, que depende de Astucia.
+Para instalar, reparar y retirar implantes spellware se emplea la [habilidad](/landmate/uploads/2016/02/savage-dragonstar-habilidades) de **Arcatecnología**, que depende de Astucia.
 
 ### Tensión y Esencia
 

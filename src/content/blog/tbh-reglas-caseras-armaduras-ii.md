@@ -9,7 +9,7 @@ comments: []
 
 ![](/landmate/uploads/2016/11/tbh-banner.webp)
 
-No me canso de decir siempre que puedo que la simplicidad de The Black Hack es uno de sus grandes meritos. Y esa simplicidad le permite mutarse y adaptarse a géneros diversos, y ser modificado con facilidad. En esta entrada os traigo otra [variante](https://landmate.wordpress.com/2016/09/23/tbh-reglas-caseras-armaduras/) para las armaduras, que he probado en una ocasión. La experiencia no fue mala, y con toda su simplicidad, añade un cierto grado de estrategia.  Espero que os guste En esta versión, publicada por Dave Black en su [blog](http://dngnsndrgns.blogspot.com.es), se mantienen los **Puntos de Armadura (PA)**, pero se cambia su uso, eliminando su Dado de Uso. El objetivo es quitar complejidad y que los PA tengan un cierto sabor _old school_.
+No me canso de decir siempre que puedo que la simplicidad de The Black Hack es uno de sus grandes meritos. Y esa simplicidad le permite mutarse y adaptarse a géneros diversos, y ser modificado con facilidad. En esta entrada os traigo otra [variante](/landmate/uploads/2016/09/tbh-reglas-caseras-armaduras) para las armaduras, que he probado en una ocasión. La experiencia no fue mala, y con toda su simplicidad, añade un cierto grado de estrategia.  Espero que os guste En esta versión, publicada por Dave Black en su [blog](http://dngnsndrgns.blogspot.com.es), se mantienen los **Puntos de Armadura (PA)**, pero se cambia su uso, eliminando su Dado de Uso. El objetivo es quitar complejidad y que los PA tengan un cierto sabor _old school_.
 
 ### Reglas
 

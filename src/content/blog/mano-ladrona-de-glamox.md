@@ -15,7 +15,7 @@ Que abandonado tenía esto
 
 Seguimos con el Almanaque de 2016 de CDM. Al igual que con las entradas anteriores, es una versión beta sin maquetación ni ilustraciones.
 
-Podéis encontrar los artículos anteriores en la página del blog dedicada al Calendario del Estercolero, en el menú o siguiendo este [enlace](https://landmate.wordpress.com/clasicos-del-mazmorreo/).
+Podéis encontrar los artículos anteriores en la página del blog dedicada al Calendario del Estercolero, en el menú o siguiendo este [enlace](/landmate/uploads/otros/00/clasicos-del-mazmorreo).
 
 Tras cambiar de volumen del Almanaque de 2016 en la anterior entrada, seguimos con otro objeto mágico.
 

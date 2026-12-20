@@ -27,4 +27,4 @@ Cuando tires para ver si se incrementa un atributo, tira dos veces por **CON** y
 
 * * *
 
-EDITADO: podéis encontrar los archivos en la página del blog dedicada a [The Black Hack](https://landmate.wordpress.com/the-black-hack/),
+EDITADO: podéis encontrar los archivos en la página del blog dedicada a [The Black Hack](/landmate/uploads/otros/00/the-black-hack),

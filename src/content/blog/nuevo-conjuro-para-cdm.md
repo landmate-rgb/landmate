@@ -17,7 +17,7 @@ Esta vez toca un nuevo conjuro para magos (y ladrones) con unas cuantas referenc
 
 [Pila de huesos](/landmate/uploads/2022/07/02-pila-de-huesos.pdf)
 
-[![](/landmate/uploads/2022/07/pexels-photo-2747893-edited-1.webp)](https://landmate.wordpress.com/wp-content/landmate/uploads/2022/07/pexels-photo-2747893.jpeg)
+[![](/landmate/uploads/2022/07/pexels-photo-2747893-edited-1.webp)](/landmate/uploads/2022/07/pexels-photo-2747893.webp)
 
 Photo by Felipe Hueb on [Pexels.com](https://www.pexels.com/es-es/foto/pila-de-craneos-humanos-2747893/)
 

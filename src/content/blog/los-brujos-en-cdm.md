@@ -9,7 +9,7 @@ comments: []
 
 ![](/landmate/uploads/2018/05/clasicos-del-mazmorreo-logo.webp)
 
-Esta es una entrada bastante peculiar, una adaptación libre de los brujos de las novelas de Andrzej Sapkowski. Hay un par de motivos por lo que digo esto. Para empezar, ya he dedicado unas cuantas entradas a otra adaptación de The Witcher, aunque a _[Savage Worlds](https://landmate.wordpress.com/savage-worlds-the-witcher/)_.  
+Esta es una entrada bastante peculiar, una adaptación libre de los brujos de las novelas de Andrzej Sapkowski. Hay un par de motivos por lo que digo esto. Para empezar, ya he dedicado unas cuantas entradas a otra adaptación de The Witcher, aunque a _[Savage Worlds](/landmate/uploads/otros/00/savage-worlds-the-witcher)_.  
   
 Otra de las razones que toca un punto de CDM de las que no soy muy fan, el hecho de que las razas no humanas sean clases de personaje. Aunque por teniendo que los brujos, al ser mutantes, solo pueden asumir este papel.  
   

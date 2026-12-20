@@ -13,7 +13,7 @@ comments: []
 
 *   Trasfondo Arcano: Alquimista
 *   Trasfondo Arcano: Druida
-*   [Trasfondo Arcano: Magia Arcana](https://landmate.wordpress.com/2017/07/28/magia-profanadora-en-savage-worlds/)
+*   [Trasfondo Arcano: Magia Arcana](/landmate/uploads/2017/07/magia-profanadora-en-savage-worlds)
 *   Trasfondo Arcano: Magia Elemental
 *   Trasfondo Arcano: Psiónica
 *   Trasfondo Arcano: Templarios

@@ -13,7 +13,7 @@ comments: []
 
 Seguimos con el Almanaque de 2016 de CDM. Al igual que con las entradas anteriores, es una versión beta sin maquetación ni ilustraciones.
 
-Podéis encontrar los artículos anteriores en la página del blog dedicada a Clásicos del Mazmorreo, en el menú o siguiendo este [enlace](https://landmate.wordpress.com/clasicos-del-mazmorreo/).
+Podéis encontrar los artículos anteriores en la página del blog dedicada a Clásicos del Mazmorreo, en el menú o siguiendo este [enlace](/landmate/uploads/otros/00/clasicos-del-mazmorreo).
 
 Llegamos al final del volumen 2 del Almanaque de 2016, con un artículo sobre como potenciar a la Ley y hacerla tan interesante como el Caos. Un cambio de contenido después de tanto patrón. Tengo que decir que posiblemente sea el que menos me convence en cuanto a mi traducción, por lo que es posible que la acabe revisando
 

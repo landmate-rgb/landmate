@@ -13,7 +13,7 @@ comments: []
 
 Si que ha costado traducir este artículo, si... Entre trabajo y otras complicaciones nos hemos ido a un mes largo (vale, puede que también haya influido por el medio una Switch). Pero superados los obstáculos, seguimos con el Almanaque de 2016 de CDM. Al igual que con las entradas anteriores, es una versión beta sin maquetación ni ilustraciones.
 
-Podéis encontrar los artículos anteriores en la página del blog dedicada a Clásicos del Mazmorreo, en el menú o siguiendo este [enlace](https://landmate.wordpress.com/clasicos-del-mazmorreo/).
+Podéis encontrar los artículos anteriores en la página del blog dedicada a Clásicos del Mazmorreo, en el menú o siguiendo este [enlace](/landmate/uploads/otros/00/clasicos-del-mazmorreo).
 
 Cambiamos de capítulo, con un nuevo Patrón para los hechiceros, completo con sus respectivas tablas y conjuros específicos.
 

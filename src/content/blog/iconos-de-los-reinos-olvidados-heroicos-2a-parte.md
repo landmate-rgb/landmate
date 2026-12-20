@@ -7,7 +7,7 @@ tags: ["13th Age","D&D","Reinos Olvidados","Rol"]
 comments: []
 ---
 
-[![logo\_reinos\_olvidados](/landmate/uploads/2015/04/logo_reinos_olvidados.gif)](/landmate/uploads/2015/04/logo_reinos_olvidados.gif) _Seguimos con los Iconos de los Reinos Olvidados, con la segunda parte de los heroicos. (Puedes leer la primera [aquí](https://landmate.wordpress.com/2015/04/08/iconos-de-los-reinos-olvidados/ "Iconos de los Reinos Olvidados: Heroicos (1ª parte)"))_
+[![logo\_reinos\_olvidados](/landmate/uploads/2015/04/logo_reinos_olvidados.gif)](/landmate/uploads/2015/04/logo_reinos_olvidados.gif) _Seguimos con los Iconos de los Reinos Olvidados, con la segunda parte de los heroicos. (Puedes leer la primera [aquí](/landmate/uploads/2015/04/iconos-de-los-reinos-olvidados "Iconos de los Reinos Olvidados: Heroicos (1ª parte)"))_
 
 ## Heroicos
 
