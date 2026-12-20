@@ -4,7 +4,7 @@ pubDate: 2015-04-03T20:00:00.000Z
 draft: false
 categories: ["Relatos"]
 tags: ["Cadaver exquisito","Creatividad","Relato"]
-comments: [{"author":"Yolanda García Seoane","date":"2015-04-04 14:14:31","content":"Reblogueó esto en <a href=\"/landmate/uploads/2015/04/en-costas-extranas-2" rel=\"nofollow\">Remolinos</a>y comentado: \nIlusionada con esta colaboración con El rincón del Landmate."},{"author":"Rafael Pardo","date":"2015-04-04 21:22:39","content":"Ahora le toca a Remolinos recoger el testigo ;)"}]
+comments: [{"author":"Yolanda García Seoane","date":"2015-04-04 14:14:31","content":"Reblogueó esto en Remolinosy comentado: \nIlusionada con esta colaboración con El rincón del Landmate."},{"author":"Rafael Pardo","date":"2015-04-04 21:22:39","content":"Ahora le toca a Remolinos recoger el testigo ;)"}]
 ---
 
 _Un [cadáver exquisito](http://es.wikipedia.org/wiki/Cad%C3%A1ver_exquisito) es una manera de crear de manera colaborativa una obra artística. Aunque originalmente eran dibujos o pinturas, se extendió el término para otras expresiones cómo la poesía._ _En este caso, en colaboración con el blog Remolinos, estamos creando un relato de corte fantástico, y cuya primera parte podéis leer siguiendo este [enlace](/landmate/uploads/2015/03/en-costas-extranas)._
